@@ -1,0 +1,42 @@
+estabcountry_code,country_name,country_type2,country_type
+AL,Albania,Other,Non-EU
+AT,Austria,Member,EU
+BE,Belgium,Member,EU
+BA,Bosnia and Herzegovina,Other,Non-EU
+BG,Bulgaria,Member,EU
+HR,Croatia,Member,EU
+CY,Cyprus,Member,EU
+CZ,Czechia,Member,EU
+DK,Denmark,Member,EU
+EE,Estonia,Member,EU
+FO,Faeroe Islands,Other,Non-EU
+FI,Finland,Member,EU
+FR,France,Member,EU
+DE,Germany,Member,EU
+EL,Greece,Member,EU
+HU,Hungary,Member,EU
+IS,Iceland,EFTA,Non-EU
+IE,Ireland,Member,EU
+IT,Italy,Member,EU
+XK,Kosovo,Other,Non-EU
+LV,Latvia,Member,EU
+LI,Liechtenstein,Other,Non-EU
+LT,Lithuania,Member,EU
+LU,Luxembourg,Member,EU
+MT,Malta,Member,EU
+MD,Moldova,Other,Non-EU
+NL,Netherlands,Member,EU
+MK,North Macedonia,Candidate,Non-EU
+NO,Norway,EFTA,Non-EU
+PL,Poland,Member,EU
+PT,Portugal,Member,EU
+RO,Romania,Member,EU
+RS,Serbia,Other,Non-EU
+SK,Slovakia,Member,EU
+SI,Slovenia,Member,EU
+ES,Spain,Member,EU
+SE,Sweden,Member,EU
+CH,Switzerland,EFTA,Non-EU
+TR,Türkiye,Other,Non-EU
+UA,Ukraine,Other,Non-EU
+GB,United Kingdom,Other,Non-EU

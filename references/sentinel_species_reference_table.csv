@@ -1,0 +1,425 @@
+animal_species,scientific_name,common_name,common_name_sentinel,order,family_sentinel,genus_sentinel,species_group
+Acridotheres tristis,Acridotheres tristis,Common Myna,Common Myna,Passeriformes,Sturnidae,Acridotheres,Other
+Anas platyrhynchos hybr.,Anas platyrhynchos,Mallard,Hybrid Mallard Duck,Anseriformes,Anatidae,Anas,Waterfowl
+Anas platyrhynchos var. domestica,Anas platyrhynchos,Mallard,Domestic Mallard,Anseriformes,Anatidae,Anas,Waterfowl
+Anas querquedula,Spatula querquedula,Garganey,Garganey,Anseriformes,Anatidae,Spatula,Waterfowl
+Anas sp.,Anas spp.,Anas spp.,Anas,Anseriformes,Anatidae,Anas,Waterfowl
+Anser fabalis (Taiga subspecies),Anser fabalis, Bean Goose,Taiga Bean Goose,Anseriformes,Anatidae,Anser,Waterfowl
+Canis aureus,Canis aureus,Jackals,Jackals,Carnivora,Canidae,Canis,Mammals
+Canis lupus,Canis lupus,Wolf,Wolf,Carnivora,Canidae,Canis,Mammals
+Canis lupus familiaris,Canis familiaris,Dog,Domestic dog,Carnivora,Canidae,Canis,Mammals
+Capreolus capreolus,Capreolus capreolus,Roe deer,Roe deer,Artiodactyla,Cervidae,Capreolus,Mammals
+Castor sp.,Castor spp.,Castor spp.,Beavers,Rodentia,Castoridae,Castor,Mammals
+Cavia porcellus,Cavia porcellus,Guinea pig,Guinea pig,Rodentia,Caviidae,Cavia,Mammals
+Anser fabalis fabalis,Anser fabalis, Bean Goose,Taiga Bean Goose,Anseriformes,Anatidae,Anser,Waterfowl
+Anser fabalis rossicus,Anser fabalis, Bean Goose,Tundra Bean Goose,Anseriformes,Anatidae,Anser,Waterfowl
+Aythya nyroca x Anas platyrhynchos,Anatidae,Anatidae,Hybrid Mallard x Ferruginous Duck,Anseriformes,Anatidae,Hybrid,Waterfowl
+Branta leucopsis - Branta canadensis HYBRID,Branta spp.,Branta spp.,Hybrid Canada x Barnacle Goose,Anseriformes,Anatidae,Branta,Waterfowl
+Bucorvus abyssinicus,Bucorvus abyssinicus,Abyssinian Ground Hornbill,Abyssinian Ground Hornbill,Bucerotiformes,Bucorvidae,Bucorvus,Other
+Charadrius sp.,Charadrius spp.,Charadrius spp.,Plover,Charadriiformes,Charadriidae,Charadrius,Other
+Columba livia (domestica),Columba livia,Rock Pigeon,Pigeon,Columbiformes,Columbidae,Columba,Other
+Columba livia domestica,Columba livia,Rock Pigeon,Domestic Pigeon,Columbiformes,Columbidae,Columba,Other
+Felis catus,Felis catus,Cat,Domestic cat,Carnivora,Felidae,Felis,Mammals
+Felis silvestris,Felis catus,Cat,Wildcat,Carnivora,Felidae,Felis,Mammals
+Columba livia livia,Columba livia,Rock Pigeon,Rock Pigeon (nominate),Columbiformes,Columbidae,Columba,Other
+Corvus corone corone,Corvus corone,Carrion Crow ,Carrion Crow (nominate),Passeriformes,Corvidae,Corvus,Other
+Corvus monedula,Corvus monedula,Jackdaw,Jackdaw,Passeriformes,Corvidae,Corvus,Other
+Cyanopica cyanus or Cyanopica cooki,Cyanopica spp.,Cyanopica spp.,Azure-winged Magpie,Passeriformes,Corvidae,Cyanopica,Other
+Cygnus columbianus bewickii,Cygnus columbianus,Tundra Swan,Bewick's Swan,Anseriformes,Anatidae,Cygnus,Waterfowl
+Cygnus columbianus bewickii (Bewick's Swan),Cygnus columbianus,Tundra Swan,Tundra swan,Anseriformes,Anatidae,Cygnus,Waterfowl
+Egretta sp.,Egretta spp.,Egretta spp.,Egret,Pelecaniformes,Ardeidae,Egretta,Other
+Female Calidris pugnax (Ruff species),Calidris pugnax,Reeve,Reeve,Charadriiformes,Scolopacidae,Calidris,Other
+Gallus gallus domesticus,Gallus gallus,Chicken,Gallus gallus,Galliformes,Phasianidae,Gallus,Other
+Gulosus aristotelis (formerly Phalacrocorax),Gulosus aristotelis,European Shag,European Shag,Suliformes,Phalacrocoracidae,Gulosus,Colony-breeding seabirds
+"Includes Phalacrocorax carbo, P. aristotelis",Phalacrocorax spp.,Phalacrocorax spp.,Cormorants and Shags,Suliformes,Phalacrocoracidae,Phalacrocorax,Colony-breeding seabirds
+Laridae sp.,Laridae,Laridae,"Gulls, Terns and Skimmers",Charadriiformes,Laridae,NA,Colony-breeding seabirds
+Lutra lutra,Lutra lutra,Eurasian otter,Eurasian otter,Carnivora,Mustelidae,Lutra,Mammals
+Lynx lynx,Lynx lynx,Lynx,Lynx,Carnivora,Felidae,Lynx,Mammals
+Macaca mulatta,Macaca mulatta,Rhesus monkey,Rhesus monkey,Primates,Cercopithecidae,Macaca,Mammals
+Larus argentatus (nominate ssp. for Europe),Larus argentatus,European Herring Gull,European Herring Gull (European),Charadriiformes,Laridae,Larus,Colony-breeding seabirds
+Martes foina,Martes foina,Beech marten,Beech marten,Carnivora,Mustelidae,Martes,Mammals
+Martes martes,Martes martes,European pine marten,European pine marten,Carnivora,Mustelidae,Martes,Mammals
+Meles meles,Meles meles,European badger,European badger,Carnivora,Mustelidae,Meles,Mammals
+Merops superciliosus,Merops superciliosus,Olive bee-eater,Olive bee-eater,Coraciiformes,Meropidae,Merops,Other
+Larus argentatus (Scandinavian ssp. argentatus),Larus argentatus,European Herring Gull,European Herring Gull (Scandinavian),Charadriiformes,Laridae,Larus,Colony-breeding seabirds
+Larus argentatus / L. cachinnans / L. michahellis,Larus spp.,Larus spp.,Herring/ Caspian/ Yellow-legged Gull,Charadriiformes,Laridae,Larus,Colony-breeding seabirds
+Mustela erminea,Mustela erminea,Stoat,Stoat,Carnivora,Mustelidae,Mustela,Mammals
+Mustela nivalis,Mustela nivalis,Weasel,Weasel,Carnivora,Mustelidae,Mustela,Mammals
+Mustela putorius,Mustela putorius,Ferret,Ferret,Carnivora,Mustelidae,Mustela,Mammals
+Neogale vison,Neogale vison,American Mink,American Mink,Carnivora,Mustelidae,Neogale,Mammals
+Nyctereutes procyonoides,Nyctereutes procyonoides,Raccoon dog,Raccoon dog,Carnivora,Canidae,Nyctereutes,Mammals
+Ovis aries,Ovis aries,Sheep,Sheep,Artiodactyla,Bovidae,Ovis,Mammals
+Phoca vitulina,Phoca vitulina,Harbour seal,Harbour seal,Carnivora,Phocidae,Phoca,Mammals
+Larus argentatus argentatus,Larus argentatus,European Herring Gull,European Herring Gull (argentatus ssp.),Charadriiformes,Laridae,Larus,Colony-breeding seabirds
+Larus argentatus sensu lato,Larus argentatus,European Herring Gull,European Herring Gull,Charadriiformes,Laridae,Larus,Colony-breeding seabirds
+Phyllostomus discolor,Phyllostomus discolor,Pale spear-nosed bat,Pale spear-nosed bat,Chiroptera,Phyllostomidae,Phyllostomus,Mammals
+Larus michahellis atlantis (sottospecie),Larus michahellis,Yellow-legged Gull,Yellow-legged Gull (atlantis),Charadriiformes,Laridae,Larus,Colony-breeding seabirds
+Larus minutus,Hydrocoloeus minutus,Little Gull,Little Gull,Charadriiformes,Laridae,Hydrocoloeus,Colony-breeding seabirds
+Larus ridibundus,Chroicocephalus ridibundus,Black-headed Gull,Black-headed Gull,Charadriiformes,Laridae,Larus,Colony-breeding seabirds
+Procyon lotor,Procyon lotor,Raccoon,Raccoon,Carnivora,Procyonidae,Procyon,Mammals
+Mareca clypeata,Spatula clypeata,Northern Shoveler,Northern Shoveler,Anseriformes,Anatidae,Spatula,Waterfowl
+Motacilla alba (esempio comune),Motacilla alba,Wagtail,Wagtail,Passeriformes,Motacillidae,Motacilla,Other
+Musophaga violacea,Musophaga violacea,Violet Turaco,Violet Turaco,Musophagiformes,Musophagidae,Musophaga,Other
+Numenius sp.,Numenius spp.,Numenius spp.,Curlews,Charadriiformes,Scolopacidae,Numenius,Other
+Sus scrofa,Sus scrofa,Boar,Wild boar,Artiodactyla,Suidae,Sus,Mammals
+Phoenicopterus roseus (es. europeo),Phoenicopterus roseus,Greater Flamingo,Flamingos,Phoenicopteriformes,Phoenicopteridae,Phoenicopterus,Other
+Phylloscopus collybita collybita,Phylloscopus collybita,Common Chiffchaff,Common Chiffchaff (collybita),Passeriformes,Phylloscopidae,Phylloscopus,Other
+Porphyrio porphyrio (sensu lato),Porphyrio porphyrio,Western Swamphen,Western Swamphen,Gruiformes,Rallidae,Porphyrio,Other
+Ursus arctos,Ursus arctos,Brown bear,Brown bear,Carnivora,Ursidae,Ursus,Mammals
+Vulpes lagopus,Vulpes lagopus,Arctic fox,Arctic fox,Carnivora,Canidae,Vulpes,Mammals
+Vulpes vulpes,Vulpes vulpes,Red fox,Red fox,Carnivora,Canidae,Vulpes,Mammals
+Porzana parva,Zapornia parva,Little Crake,Little Crake,Gruiformes,Rallidae,Porzana,Other
+Porzana pusilla,Zapornia pusilla,Baillon's Crake,Baillon's Crake,Gruiformes,Rallidae,Porzana,Other
+Psaltriparus minimus (esempio americano),Psaltriparus minimus,Bushtits,Bushtits,Passeriformes,Aegithalidae,Psaltriparus,Other
+Puffinus assimilis,Puffinus assimilis,Little Shearwater,Little Shearwater,Procellariiformes,Procellariidae,Puffinus,Colony-breeding seabirds
+Puffinus spp. (varies),Puffinus spp.,Puffinus spp.,Puffinus,Procellariiformes,Procellariidae,Puffinus,Colony-breeding seabirds
+Sturnus vulgaris (if intended as starling),Sturnus vulgaris,Sturnus,Sturnus,Passeriformes,Sturnidae,Sturnus,Other
+Tachybaptus dominicus,Tachybaptus dominicus,Least Grebe,Least Grebe,Podicipediformes,Podicipedidae,Tachybaptus,Other
+Unidentified duck,Anatidae,Duck,Duck,Anseriformes,Anatidae,Unspecified,Waterfowl
+Unknown species,Unspecified,Unspecified,Bird,Unspecified,Unspecified,Unspecified,Other
+Acanthis flammea,Acanthis flammea,Common Redpoll,Common Redpoll,Passeriformes,Fringillidae,Acanthis,Other
+Accipiter gentilis,Accipiter gentilis,Eurasian Goshawk,Eurasian Goshawk,Accipitriformes,Accipitridae,Accipiter,Raptors
+Accipiter nisus,Accipiter nisus,Eurasian Sparrowhawk,Eurasian Sparrowhawk,Accipitriformes,Accipitridae,Accipiter,Raptors
+Acrocephalus arundinaceus,Acrocephalus arundinaceus,Great Reed Warbler,Great Reed Warbler,Passeriformes,Acrocephalidae,Acrocephalus,Other
+Acrocephalus palustris,Acrocephalus palustris,Marsh Warbler,Marsh Warbler,Passeriformes,Acrocephalidae,Acrocephalus,Other
+Acrocephalus schoenobaenus,Acrocephalus schoenobaenus,Sedge Warbler,Sedge Warbler,Passeriformes,Acrocephalidae,Acrocephalus,Other
+Acrocephalus scirpaceus,Acrocephalus scirpaceus,Common Reed Warbler,Common Reed Warbler,Passeriformes,Acrocephalidae,Acrocephalus,Other
+Actitis hypoleucos,Actitis hypoleucos,Common Sandpiper,Common Sandpiper,Charadriiformes,Scolopacidae,Actitis,Other
+Aegithalos caudatus,Aegithalos caudatus,Long-tailed Tit,Long-tailed Tit,Passeriformes,Aegithalidae,Aegithalos,Other
+Aegolius funereus,Aegolius funereus,Boreal Owl,Boreal Owl,Strigiformes,Strigidae,Aegolius,Raptors
+Aegypius monachus,Aegypius monachus,Cinereous Vulture,Cinereous Vulture,Accipitriformes,Accipitridae,Aegypius,Raptors
+Agropsar sturninus,Agropsar sturninus,Daurian Starling,Daurian Starling,Passeriformes,Sturnidae,Agropsar,Other
+Aix galericulata,Aix galericulata,Mandarin Duck,Mandarin Duck,Anseriformes,Anatidae,Aix,Waterfowl
+Aix sponsa,Aix sponsa,Wood Duck,Wood Duck,Anseriformes,Anatidae,Aix,Waterfowl
+Alauda arvensis,Alauda arvensis,Eurasian Skylark,Eurasian Skylark,Passeriformes,Alaudidae,Alauda,Other
+Alca torda,Alca torda,Razorbill,Razorbill,Charadriiformes,Alcidae,Alca,Colony-breeding seabirds
+Alcedo atthis,Alcedo atthis,Common Kingfisher,Common Kingfisher,Coraciiformes,Alcedinidae,Alcedo,Other
+Alectoris chukar,Alectoris chukar,Chukar Partridge,Chukar Partridge,Galliformes,Phasianidae,Alectoris,Other
+Alectoris graeca,Alectoris graeca,Rock Partridge,Rock Partridge,Galliformes,Phasianidae,Alectoris,Other
+Alectoris rufa,Alectoris rufa,Red-legged Partridge,Red-legged Partridge,Galliformes,Phasianidae,Alectoris,Other
+Alle alle,Alle alle,Little Auk,Little Auk,Charadriiformes,Alcidae,Alle,Colony-breeding seabirds
+Alopochen aegyptiaca,Alopochen aegyptiaca,Egyptian Goose,Egyptian Goose,Anseriformes,Anatidae,Alopochen,Waterfowl
+Anas acuta,Anas acuta,Northern Pintail,Northern Pintail,Anseriformes,Anatidae,Anas,Waterfowl
+Anas crecca,Anas crecca,Common Teal,Common Teal,Anseriformes,Anatidae,Anas,Waterfowl
+Anas platyrhynchos,Anas platyrhynchos,Mallard,Mallard (platyrhynchos),Anseriformes,Anatidae,Anas,Waterfowl
+Anas undulata,Anas undulata,Yellow-billed Duck,Yellow-billed Duck,Anseriformes,Anatidae,Anas,Waterfowl
+Anser albifrons,Anser albifrons,Greater White-fronted Goose,Greater White-fronted Goose,Anseriformes,Anatidae,Anser,Waterfowl
+Anser anser,Anser anser,Greylag Goose,Greylag Goose,Anseriformes,Anatidae,Anser,Waterfowl
+Anser brachyrhynchus,Anser brachyrhynchus,Pink-footed Goose,Pink-footed Goose,Anseriformes,Anatidae,Anser,Waterfowl
+Anser caerulescens,Anser caerulescens,Snow Goose,Snow Goose,Anseriformes,Anatidae,Anser,Waterfowl
+Anser cygnoides,Anser cygnoides,Swan Goose,Swan Goose,Anseriformes,Anatidae,Anser,Waterfowl
+Anser erythropus,Anser erythropus,Lesser White-fronted Goose,Lesser White-fronted Goose,Anseriformes,Anatidae,Anser,Waterfowl
+Anser fabalis,Anser fabalis,Bean Goose,Bean Goose,Anseriformes,Anatidae,Anser,Waterfowl
+Anser indicus,Anser indicus,Bar-headed Goose,Bar-headed Goose,Anseriformes,Anatidae,Anser,Waterfowl
+Anthus campestris,Anthus campestris,Tawny Pipit,Tawny Pipit,Passeriformes,Motacillidae,Anthus,Other
+Anthus trivialis,Anthus trivialis,Tree Pipit,Tree Pipit,Passeriformes,Motacillidae,Anthus,Other
+Apus apus,Apus apus,Common Swift,Common Swift,Apodiformes,Apodidae,Apus,Other
+Apus pallidus,Apus pallidus,Pallid Swift,Pallid Swift,Apodiformes,Apodidae,Apus,Other
+Aquila adalberti,Aquila adalberti,Spanish Imperial Eagle,Spanish Imperial Eagle,Accipitriformes,Accipitridae,Aquila,Raptors
+Aquila chrysaetos,Aquila chrysaetos,Golden Eagle,Golden Eagle,Accipitriformes,Accipitridae,Aquila,Raptors
+Aquila fasciata,Aquila fasciata,Bonelli's Eagle,Bonelli's Eagle,Accipitriformes,Accipitridae,Aquila,Raptors
+Aquila heliaca,Aquila heliaca,Eastern Imperial Eagle,Eastern Imperial Eagle,Accipitriformes,Accipitridae,Aquila,Raptors
+Ardea alba,Ardea alba,Great White Egret,Great White Egret,Pelecaniformes,Ardeidae,Ardea,Other
+Ardea cinerea,Ardea cinerea,Grey Heron,Grey Heron,Pelecaniformes,Ardeidae,Ardea,Other
+Ardea purpurea,Ardea purpurea,Purple Heron,Purple Heron,Pelecaniformes,Ardeidae,Ardea,Other
+Ardenna gravis,Ardenna gravis,Great Shearwater,Great Shearwater,Procellariiformes,Procellariidae,Ardenna,Colony-breeding seabirds
+Ardenna grisea,Ardenna grisea,Sooty Shearwater,Sooty Shearwater,Procellariiformes,Procellariidae,Ardenna (ex Puffinus),Colony-breeding seabirds
+Arenaria interpres,Arenaria interpres,Ruddy Turnstone,Ruddy Turnstone,Charadriiformes,Scolopacidae,Arenaria,Other
+Asio flammeus,Asio flammeus,Short-eared Owl,Short-eared Owl,Strigiformes,Strigidae,Asio,Raptors
+Asio otus,Asio otus,Long-eared Owl,Long-eared Owl,Strigiformes,Strigidae,Asio,Raptors
+Athene noctua,Athene noctua,Little Owl,Little Owl,Strigiformes,Strigidae,Athene,Raptors
+Aythya americana,Aythya americana,Redhead,Redhead,Anseriformes,Anatidae,Aythya,Waterfowl
+Aythya ferina,Aythya ferina,Common Pochard,Common Pochard,Anseriformes,Anatidae,Aythya,Waterfowl
+Aythya fuligula,Aythya fuligula,Tufted Duck,Tufted Duck,Anseriformes,Anatidae,Aythya,Waterfowl
+Aythya marila,Aythya marila,Greater Scaup,Greater Scaup,Anseriformes,Anatidae,Aythya,Waterfowl
+Aythya nyroca,Aythya nyroca,Ferruginous Duck,Ferruginous Duck,Anseriformes,Anatidae,Aythya,Waterfowl
+Bombycilla garrulus,Bombycilla garrulus,Bohemian Waxwing,Bohemian Waxwing,Passeriformes,Bombycillidae,Bombycilla,Other
+Botaurus stellaris,Botaurus stellaris,Great Bittern,Great Bittern,Pelecaniformes,Ardeidae,Botaurus,Other
+Branta bernicla,Branta bernicla,Brant Goose,Brant Goose,Anseriformes,Anatidae,Branta,Waterfowl
+Branta canadensis,Branta canadensis,Canada Goose,Canada Goose,Anseriformes,Anatidae,Branta,Waterfowl
+Branta leucopsis,Branta leucopsis,Barnacle Goose,Barnacle Goose,Anseriformes,Anatidae,Branta,Waterfowl
+Branta ruficollis,Branta ruficollis,Red-breasted Goose,Red-breasted Goose,Anseriformes,Anatidae,Branta,Waterfowl
+Bubo bubo,Bubo bubo,Eurasian Eagle-Owl,Eurasian Eagle-Owl,Strigiformes,Strigidae,Bubo,Raptors
+Bubo scandiacus,Bubo scandiacus,Snowy Owl,Snowy Owl,Strigiformes,Strigidae,Bubo,Raptors
+Bubulcus ibis,Bubulcus ibis,Cattle Egret,Cattle Egret,Pelecaniformes,Ardeidae,Bubulcus,Other
+Bucephala clangula,Bucephala clangula,Common Goldeneye,Common Goldeneye,Anseriformes,Anatidae,Bucephala,Waterfowl
+Bulweria bulwerii,Bulweria bulwerii,Bulwer's Petrel,Bulwer's Petrel,Procellariiformes,Procellariidae,Bulweria,Colony-breeding seabirds
+Burhinus oedicnemus,Burhinus oedicnemus,Eurasian Stone-curlew,Eurasian Stone-curlew,Charadriiformes,Burhinidae,Burhinus,Other
+Buteo buteo,Buteo buteo,Common Buzzard,Common Buzzard,Accipitriformes,Accipitridae,Buteo,Raptors
+Buteo lagopus,Buteo lagopus,Rough-legged Buzzard,Rough-legged Buzzard,Accipitriformes,Accipitridae,Buteo,Raptors
+Buteo rufinus,Buteo rufinus,Long-legged Buzzard,Long-legged Buzzard,Accipitriformes,Accipitridae,Buteo,Raptors
+Butorides striata,Butorides striata,Striated Heron,Striated Heron,Pelecaniformes,Ardeidae,Butorides,Other
+Cairina moschata,Cairina moschata,Muscovy Duck,Muscovy Duck,Anseriformes,Anatidae,Cairina,Waterfowl
+Calidris alba,Calidris alba,Sanderling,Sanderling,Charadriiformes,Scolopacidae,Calidris,Other
+Calidris alpina,Calidris alpina,Dunlin,Dunlin,Charadriiformes,Scolopacidae,Calidris,Other
+Calidris canutus,Calidris canutus,Red Knot,Red Knot,Charadriiformes,Scolopacidae,Calidris,Other
+Calidris maritima,Calidris maritima,Purple Sandpiper,Purple Sandpiper,Charadriiformes,Scolopacidae,Calidris,Other
+Calonectris diomedea,Calonectris diomedea,Scopoli's Shearwater,Scopoli's Shearwater,Procellariiformes,Procellariidae,Calonectris,Colony-breeding seabirds
+Caprimulgus europaeus,Caprimulgus europaeus,European Nightjar,European Nightjar,Caprimulgiformes,Caprimulgidae,Caprimulgus,Other
+Carduelis carduelis,Carduelis carduelis,European Goldfinch,European Goldfinch,Passeriformes,Fringillidae,Carduelis,Other
+Cathartes aura,Cathartes aura,Turkey Vulture,Turkey Vulture,Cathartiformes,Cathartidae,Cathartes,Other
+Cepphus grylle,Cepphus grylle,Black Guillemot,Black Guillemot,Charadriiformes,Alcidae,Cepphus,Colony-breeding seabirds
+Certhia brachydactyla,Certhia brachydactyla,Short-toed Treecreeper,Short-toed Treecreeper,Passeriformes,Certhiidae,Certhia,Other
+Certhia familiaris,Certhia familiaris,Eurasian Treecreeper,Eurasian Treecreeper,Passeriformes,Certhiidae,Certhia,Other
+Cettia cetti,Cettia cetti,Cetti's Warbler,Cetti's Warbler,Passeriformes,Cettiidae,Cettia,Other
+Charadrius alexandrinus,Charadrius alexandrinus,Kentish Plover,Kentish Plover,Charadriiformes,Charadriidae,Charadrius,Other
+Charadrius dubius,Charadrius dubius,Little Ringed Plover,Little Ringed Plover,Charadriiformes,Charadriidae,Charadrius,Other
+Charadrius hiaticula,Charadrius hiaticula,Common Ringed Plover,Common Ringed Plover,Charadriiformes,Charadriidae,Charadrius,Other
+Chlidonias hybrida,Chlidonias hybrida,Whiskered Tern,Whiskered Tern,Charadriiformes,Laridae,Chlidonias,Colony-breeding seabirds
+Chlidonias niger,Chlidonias niger,Black Tern,Black Tern,Charadriiformes,Laridae,Chlidonias,Colony-breeding seabirds
+Chloris chloris,Chloris chloris,European greenfinch,European greenfinch,Passeriformes,Fringillidae,Chloris,Other
+Chroicocephalus genei,Chroicocephalus genei,Slender-billed Gull,Slender-billed Gull,Charadriiformes,Laridae,Chroicocephalus,Colony-breeding seabirds
+Chroicocephalus ridibundus,Chroicocephalus ridibundus,Black-headed Gull,Black-headed Gull,Charadriiformes,Laridae,Chroicocephalus,Colony-breeding seabirds
+Ciconia ciconia,Ciconia ciconia,White Stork,White Stork,Ciconiiformes,Ciconiidae,Ciconia,Other
+Ciconia nigra,Ciconia nigra,Black Stork,Black Stork,Ciconiiformes,Ciconiidae,Ciconia,Other
+Circaetus gallicus,Circaetus gallicus,Short-toed Snake Eagle,Short-toed Snake Eagle,Accipitriformes,Accipitridae,Circaetus,Raptors
+Circus aeruginosus,Circus aeruginosus,Western Marsh Harrier,Western Marsh Harrier,Accipitriformes,Accipitridae,Circus,Raptors
+Circus cyaneus,Circus cyaneus,Hen Harrier,Hen Harrier,Accipitriformes,Accipitridae,Circus,Raptors
+Circus pygargus,Circus pygargus,Montagu's Harrier,Montagu's Harrier,Accipitriformes,Accipitridae,Circus,Raptors
+Cisticola juncidis,Cisticola juncidis,Zitting Cisticola,Zitting Cisticola,Passeriformes,Cisticolidae,Cisticola,Other
+Clamator glandarius,Clamator glandarius,Great Spotted Cuckoo,Great Spotted Cuckoo,Cuculiformes,Cuculidae,Clamator,Other
+Clangula hyemalis,Clangula hyemalis,Long-tailed Duck,Long-tailed Duck,Anseriformes,Anatidae,Clangula,Waterfowl
+Coccothraustes coccothraustes,Coccothraustes coccothraustes,Hawfinch,Hawfinch,Passeriformes,Fringillidae,Coccothraustes,Other
+Columba oenas,Columba oenas,Stock Dove,Stock Dove,Columbiformes,Columbidae,Columba,Other
+Columba palumbus,Columba palumbus,Common Wood Pigeon,Common Wood Pigeon,Columbiformes,Columbidae,Columba,Other
+Corvus corax,Corvus corax,Northern Raven,Northern Raven,Passeriformes,Corvidae,Corvus,Other
+Corvus cornix,Corvus cornix,Hooded crow,Hooded crow,Passeriformes,Corvidae,Corvus,Other
+Corvus corone,Corvus corone,Carrion Crow,Carrion Crow,Passeriformes,Corvidae,Corvus,Other
+Corvus frugilegus,Corvus frugilegus,Rook,Rook,Passeriformes,Corvidae,Corvus,Other
+Coturnix coturnix,Coturnix coturnix,Common Quail,Common Quail,Galliformes,Phasianidae,Coturnix,Other
+Crex crex,Crex crex,Corn Crake,Corn Crake,Gruiformes,Rallidae,Crex,Other
+Cuculus canorus,Cuculus canorus,Common Cuckoo,Common Cuckoo,Cuculiformes,Cuculidae,Cuculus,Other
+Curruca communis,Curruca communis,Common Whitethroat,Common Whitethroat,Passeriformes,Sylviidae (Currucidae),Curruca,Other
+Curruca melanocephala,Curruca melanocephala,Sardinian Warbler,Sardinian Warbler,Passeriformes,Sylviidae,Curruca,Other
+Cyanistes caeruleus,Cyanistes caeruleus,Blue Tit,Blue Tit,Passeriformes,Paridae,Cyanistes,Other
+Cyanocorax yncas,Cyanocorax yncas,Inca jay,Inca jay,Passeriformes,Corvidae,Cyanocorax,Other
+Cygnus atratus,Cygnus atratus,Black Swan,Black Swan,Anseriformes,Anatidae,Cygnus,Waterfowl
+Cygnus cygnus,Cygnus cygnus,Whooper Swan,Whooper Swan,Anseriformes,Anatidae,Cygnus,Waterfowl
+Cygnus olor,Cygnus olor,Mute Swan,Mute Swan,Anseriformes,Anatidae,Cygnus,Waterfowl
+Delichon urbicum,Delichon urbicum,House Martin,House Martin,Passeriformes,Hirundinidae,Delichon,Other
+Dendrocopos leucotos,Dendrocopos leucotos,White-backed Woodpecker,White-backed Woodpecker,Piciformes,Picidae,Dendrocopos,Other
+Dendrocopos major,Dendrocopos major,Great Spotted Woodpecker,Great Spotted Woodpecker,Piciformes,Picidae,Dendrocopos,Other
+Dendrocopos syriacus,Dendrocopos syriacus,Syrian Woodpecker,Syrian Woodpecker,Piciformes,Picidae,Dendrocopos,Other
+Dendrocoptes medius,Dendrocoptes medius,Middle Spotted Woodpecker,Middle Spotted Woodpecker,Piciformes,Picidae,Dendrocoptes,Other
+Dendrocygna bicolor,Dendrocygna bicolor,Fulvous Whistling Duck,Fulvous Whistling Duck,Anseriformes,Anatidae,Dendrocygna,Waterfowl
+Dryobates minor,Dryobates minor,Lesser Spotted Woodpecker,Lesser Spotted Woodpecker,Piciformes,Picidae,Dryobates,Other
+Dryocopus martius,Dryocopus martius,Black Woodpecker,Black Woodpecker,Piciformes,Picidae,Dryocopus,Other
+Egretta garzetta,Egretta garzetta,Little Egret,Little Egret,Pelecaniformes,Ardeidae,Egretta,Other
+Elanus caeruleus,Elanus caeruleus,Black-winged Kite,Black-winged Kite,Accipitriformes,Accipitridae,Elanus,Raptors
+Emberiza calandra,Emberiza calandra,Corn Bunting,Corn Bunting,Passeriformes,Emberizidae,Emberiza,Other
+Emberiza cirlus,Emberiza cirlus,Cirl Bunting,Cirl Bunting,Passeriformes,Emberizidae,Emberiza,Other
+Emberiza citrinella,Emberiza citrinella,Yellowhammer,Yellowhammer,Passeriformes,Emberizidae,Emberiza,Other
+Erithacus rubecula,Erithacus rubecula,European robin,European robin,Passeriformes,Muscicapidae,Erithacus,Other
+Eudocimus ruber,Eudocimus ruber,Scarlet Ibis,Scarlet Ibis,Pelecaniformes,Threskiornithidae,Eudocimus,Other
+Falco cherrug,Falco cherrug,Saker Falcon,Saker Falcon,Falconiformes,Falconidae,Falco,Raptors
+Falco columbarius,Falco columbarius,Merlin,Merlin,Falconiformes,Falconidae,Falco,Raptors
+Falco eleonorae,Falco eleonorae,Eleonora's Falcon,Eleonora's Falcon,Falconiformes,Falconidae,Falco,Raptors
+Falco naumanni,Falco naumanni,Lesser Kestrel,Lesser Kestrel,Falconiformes,Falconidae,Falco,Raptors
+Falco peregrinus,Falco peregrinus,Peregrine Falcon,Peregrine Falcon,Falconiformes,Falconidae,Falco,Raptors
+Falco rusticolus,Falco rusticolus,Gyrfalcon,Gyrfalcon,Falconiformes,Falconidae,Falco,Raptors
+Falco subbuteo,Falco subbuteo,Eurasian Hobby,Eurasian Hobby,Falconiformes,Falconidae,Falco,Raptors
+Falco tinnunculus,Falco tinnunculus,Common Kestrel,Common Kestrel,Falconiformes,Falconidae,Falco,Raptors
+Falco vespertinus,Falco vespertinus,Red-footed Falcon,Red-footed Falcon,Falconiformes,Falconidae,Falco,Raptors
+Ficedula hypoleuca,Ficedula hypoleuca,European Pied Flycatcher,European Pied Flycatcher,Passeriformes,Muscicapidae,Ficedula,Other
+Francolinus francolinus,Francolinus francolinus,Black Francolin,Black Francolin,Galliformes,Phasianidae,Francolinus,Other
+Fratercula arctica,Fratercula arctica,Atlantic Puffin,Atlantic Puffin,Charadriiformes,Alcidae,Fratercula,Colony-breeding seabirds
+Fringilla coelebs,Fringilla coelebs,Eurasian Chaffinch,Eurasian Chaffinch,Passeriformes,Fringillidae,Fringilla,Other
+Fringilla montifringilla,Fringilla montifringilla,Brambling,Brambling,Passeriformes,Fringillidae,Fringilla,Other
+Fulica atra,Fulica atra,Eurasian Coot,Eurasian Coot,Gruiformes,Rallidae,Fulica,Other
+Fulica cristata,Fulica cristata,Red-knobbed Coot,Red-knobbed Coot,Gruiformes,Rallidae,Fulica,Other
+Fulmarus glacialis,Fulmarus glacialis,Northern Fulmar,Northern Fulmar,Procellariiformes,Procellariidae,Fulmarus,Colony-breeding seabirds
+Gallinago gallinago,Gallinago gallinago,Common Snipe,Common Snipe,Charadriiformes,Scolopacidae,Gallinago,Other
+Gallinago media,Gallinago media,Great Snipe,Great Snipe,Charadriiformes,Scolopacidae,Gallinago,Other
+Gallinula chloropus,Gallinula chloropus,Common Moorhen,Common Moorhen,Gruiformes,Rallidae,Gallinula,Other
+Gallus gallus,Gallus gallus,Gallus gallus,Gallus gallus,Galliformes,Phasianidae,Gallus,Other
+Garrulus glandarius,Garrulus glandarius,Eurasian Jay,Eurasian Jay,Passeriformes,Corvidae,Garrulus,Other
+Gavia arctica,Gavia arctica,Black-throated Loon,Black-throated Loon,Gaviiformes,Gaviidae,Gavia,Other
+Gavia immer,Gavia immer,Common Loon,Common Loon,Gaviiformes,Gaviidae,Gavia,Other
+Gavia stellata,Gavia stellata,Red-throated Loon,Red-throated Loon,Gaviiformes,Gaviidae,Gavia,Other
+Gelochelidon nilotica,Gelochelidon nilotica,Gull-billed Tern,Gull-billed Tern,Charadriiformes,Laridae,Gelochelidon,Colony-breeding seabirds
+Geronticus eremita,Geronticus eremita,Northern Bald Ibis,Northern Bald Ibis,Pelecaniformes,Threskiornithidae,Geronticus,Other
+Glareola pratincola,Glareola pratincola,Collared Pratincole,Collared Pratincole,Charadriiformes,Glareolidae,Glareola,Other
+Glaucidium passerinum,Glaucidium passerinum,Eurasian Pygmy Owl,Eurasian Pygmy Owl,Strigiformes,Strigidae,Glaucidium,Raptors
+Grus grus,Grus grus,Common Crane,Common Crane,Gruiformes,Gruidae,Grus,Other
+Gypaetus barbatus,Gypaetus barbatus,Bearded Vulture,Bearded Vulture,Accipitriformes,Accipitridae,Gypaetus,Raptors
+Gyps africanus,Gyps africanus,White-backed Vulture,White-backed Vulture,Accipitriformes,Accipitridae,Gyps,Raptors
+Gyps fulvus,Gyps fulvus,Griffon Vulture,Griffon Vulture,Accipitriformes,Accipitridae,Gyps,Raptors
+Haematopus ostralegus,Haematopus ostralegus,Eurasian Oystercatcher,Eurasian Oystercatcher,Charadriiformes,Haematopodidae,Haematopus,Other
+Haematopus spp.,Haematopus spp.,Oystercatchers,Oystercatchers,Charadriiformes,Haematopodidae,Haematopus,Other
+Haliaeetus albicilla,Haliaeetus albicilla,White-tailed Eagle,White-tailed Eagle,Accipitriformes,Accipitridae,Haliaeetus,Raptors
+Haliaeetus leucoryphus,Haliaeetus leucoryphus,Pallas's Fish Eagle,Pallas's Fish Eagle,Accipitriformes,Accipitridae,Haliaeetus,Raptors
+Hieraaetus pennatus,Hieraaetus pennatus,Booted Eagle,Booted Eagle,Accipitriformes,Accipitridae,Hieraaetus,Raptors
+Himantopus himantopus,Himantopus himantopus,Black-winged Stilt,Black-winged Stilt,Charadriiformes,Recurvirostridae,Himantopus,Other
+Hippolais icterina,Hippolais icterina,Icterine Warbler,Icterine Warbler,Passeriformes,Acrocephalidae,Hippolais,Other
+Hirundo rustica,Hirundo rustica,Barn swallow,Barn swallow,Passeriformes,Hirundinidae,Hirundo,Other
+Hydrobates leucorhous,Hydrobates leucorhous,Leach's Storm Petrel,Leach's Storm Petrel,Procellariiformes,Hydrobatidae,Hydrobates,Colony-breeding seabirds
+Hydrobates pelagicus,Hydrobates pelagicus,European Storm Petrel,European Storm Petrel,Procellariiformes,Hydrobatidae,Hydrobates,Colony-breeding seabirds
+Hydrocoloeus minutus,Hydrocoloeus minutus,Little Gull,Little Gull,Charadriiformes,Laridae,Hydrocoloeus,Colony-breeding seabirds
+Hydroprogne caspia,Hydroprogne caspia,Caspian Tern,Caspian Tern,Charadriiformes,Laridae,Hydroprogne,Colony-breeding seabirds
+Ichthyaetus audouinii,Ichthyaetus audouinii,Audouin's Gull,Audouin's Gull,Charadriiformes,Laridae,Ichthyaetus,Colony-breeding seabirds
+Ichthyaetus melanocephalus,Ichthyaetus melanocephalus,Mediterranean Gull,Mediterranean Gull,Charadriiformes,Laridae,Ichthyaetus,Colony-breeding seabirds
+Ixobrychus minutus,Ixobrychus minutus,Little Bittern,Little Bittern,Pelecaniformes,Ardeidae,Ixobrychus,Other
+Jynx torquilla,Jynx torquilla,Eurasian Wryneck,Eurasian Wryneck,Piciformes,Picidae,Jynx,Other
+Lagopus lagopus,Lagopus lagopus,Willow Ptarmigan,Willow Ptarmigan,Galliformes,Phasianidae,Lagopus,Other
+Lagopus muta,Lagopus muta,Rock Ptarmigan,Rock Ptarmigan,Galliformes,Phasianidae,Lagopus,Other
+Lanius collurio,Lanius collurio,Red-backed Shrike,Red-backed Shrike,Passeriformes,Laniidae,Lanius,Other
+Lanius excubitor,Lanius excubitor,Great Grey Shrike,Great Grey Shrike,Passeriformes,Laniidae,Lanius,Other
+Larus argentatus,Larus argentatus,European Herring Gull,European Herring Gull,Charadriiformes,Laridae,Larus,Colony-breeding seabirds
+Larus cachinnans,Larus cachinnans,Caspian Gull,Caspian Gull,Charadriiformes,Laridae,Larus,Colony-breeding seabirds
+Larus canus,Larus canus,Common Gull,Common Gull,Charadriiformes,Laridae,Larus,Colony-breeding seabirds
+Larus fuscus,Larus fuscus,Lesser Black-backed Gull,Lesser Black-backed Gull,Charadriiformes,Laridae,Larus,Colony-breeding seabirds
+Larus hyperboreus,Larus hyperboreus,Glaucous Gull,Glaucous Gull,Charadriiformes,Laridae,Larus,Colony-breeding seabirds
+Larus marinus,Larus marinus,Great Black-backed Gull,Great Black-backed Gull,Charadriiformes,Laridae,Larus,Colony-breeding seabirds
+Larus michahellis,Larus michahellis,Yellow-legged Gull,Yellow-legged Gull (Mediterranean),Charadriiformes,Laridae,Larus,Colony-breeding seabirds
+Leiothrix lutea,Leiothrix lutea,Red-billed Leiothrix,Red-billed Leiothrix,Passeriformes,Leiothrichidae,Leiothrix,Other
+Limosa lapponica,Limosa lapponica,Bar-tailed Godwit,Bar-tailed Godwit,Charadriiformes,Scolopacidae,Limosa,Other
+Limosa limosa,Limosa limosa,Black-tailed Godwit,Black-tailed Godwit,Charadriiformes,Scolopacidae,Limosa,Other
+Linaria cannabina,Linaria cannabina,Common Linnet,Common Linnet,Passeriformes,Fringillidae,Linaria,Other
+Linaria flavirostris,Linaria flavirostris,Twite,Twite,Passeriformes,Fringillidae,Linaria,Other
+Locustella naevia,Locustella naevia,Common Grasshopper Warbler,Common Grasshopper Warbler,Passeriformes,Locustellidae,Locustella,Other
+Lophodytes cucullatus,Lophodytes cucullatus,Hooded Merganser,Hooded Merganser,Anseriformes,Anatidae,Lophodytes,Waterfowl
+Loxia curvirostra,Loxia curvirostra,Red Crossbill,Red Crossbill,Passeriformes,Fringillidae,Loxia,Other
+Luscinia luscinia,Luscinia luscinia,Thrush Nightingale,Thrush Nightingale,Passeriformes,Muscicapidae,Luscinia,Other
+Luscinia megarhynchos,Luscinia megarhynchos,Common Nightingale,Common Nightingale,Passeriformes,Muscicapidae,Luscinia,Other
+Luscinia svecica,Luscinia svecica,Bluethroat,Bluethroat,Passeriformes,Muscicapidae,Luscinia,Other
+Lymnocryptes minimus,Lymnocryptes minimus,Jack Snipe,Jack Snipe,Charadriiformes,Scolopacidae,Lymnocryptes,Other
+Lyrurus tetrix,Lyrurus tetrix,Black Grouse,Black Grouse,Galliformes,Phasianidae,Lyrurus,Other
+Mareca penelope,Mareca penelope,Eurasian Wigeon,Eurasian Wigeon,Anseriformes,Anatidae,Mareca,Waterfowl
+Mareca strepera,Mareca strepera,Gadwall,Gadwall,Anseriformes,Anatidae,Mareca,Waterfowl
+Marmaronetta angustirostris,Marmaronetta angustirostris,Marbled Duck,Marbled Duck,Anseriformes,Anatidae,Marmaronetta,Waterfowl
+Melanitta fusca,Melanitta fusca,Velvet Scoter,Velvet Scoter,Anseriformes,Anatidae,Melanitta,Waterfowl
+Melanitta nigra,Melanitta nigra,Common Scoter,Common Scoter,Anseriformes,Anatidae,Melanitta,Waterfowl
+Meleagris gallopavo,Meleagris gallopavo,Turkey,Turkey,Galliformes,Phasianidae,Meleagris,Other
+Melopsittacus undulatus,Melopsittacus undulatus,Budgerigar,Budgerigar,Psittaciformes,Psittaculidae,Melopsittacus,Other
+Mergellus albellus,Mergellus albellus,Smew,Smew,Anseriformes,Anatidae,Mergellus,Waterfowl
+Mergus merganser,Mergus merganser,Common Merganser,Common Merganser,Anseriformes,Anatidae,Mergus,Waterfowl
+Mergus serrator,Mergus serrator,Red-breasted Merganser,Red-breasted Merganser,Anseriformes,Anatidae,Mergus,Waterfowl
+Merops apiaster,Merops apiaster,European Bee-eater,European Bee-eater,Coraciiformes,Meropidae,Merops,Other
+Microcarbo pygmaeus,Microcarbo pygmaeus,Pygmy Cormorant,Pygmy Cormorant,Suliformes,Phalacrocoracidae,Microcarbo,Colony-breeding seabirds
+Milvus migrans,Milvus migrans,Black Kite,Black Kite,Accipitriformes,Accipitridae,Milvus,Raptors
+Milvus milvus,Milvus milvus,Red Kite,Red Kite,Accipitriformes,Accipitridae,Milvus,Raptors
+Morus bassanus,Morus bassanus,Northern Gannet,Northern Gannet,Suliformes,Sulidae,Morus,Colony-breeding seabirds
+Morus capensis,Morus capensis,Cape Gannet,Cape Gannet,Suliformes,Sulidae,Morus,Colony-breeding seabirds
+Motacilla alba,Motacilla alba,White Wagtail,White Wagtail,Passeriformes,Motacillidae,Motacilla,Other
+Motacilla cinerea,Motacilla cinerea,Grey Wagtail,Grey Wagtail,Passeriformes,Motacillidae,Motacilla,Other
+Motacilla flava,Motacilla flava,Western Yellow Wagtail,Western Yellow Wagtail,Passeriformes,Motacillidae,Motacilla,Other
+Muscicapa striata,Muscicapa striata,Spotted Flycatcher,Spotted Flycatcher,Passeriformes,Muscicapidae,Muscicapa,Other
+Myiopsitta monachus,Myiopsitta monachus,Monk Parakeet,Monk Parakeet,Psittaciformes,Psittacidae,Myiopsitta,Other
+Neophron percnopterus,Neophron percnopterus,Egyptian Vulture,Egyptian Vulture,Accipitriformes,Accipitridae,Neophron,Raptors
+Netta rufina,Netta rufina,Red-crested Pochard,Red-crested Pochard,Anseriformes,Anatidae,Netta,Waterfowl
+Nucifraga caryocatactes,Nucifraga caryocatactes,Spotted Nutcracker,Spotted Nutcracker,Passeriformes,Corvidae,Nucifraga,Other
+Numenius arquata,Numenius arquata,Eurasian Curlew,Eurasian Curlew,Charadriiformes,Scolopacidae,Numenius,Other
+Numida meleagris,Numida meleagris,Guineafowl,Guineafowl,Galliformes,Numididae,Numida,Other
+Nycticorax nycticorax,Nycticorax nycticorax,Black-crowned Night Heron,Black-crowned Night Heron,Pelecaniformes,Ardeidae,Nycticorax,Other
+Oenanthe oenanthe,Oenanthe oenanthe,Northern Wheatear,Northern Wheatear,Passeriformes,Muscicapidae,Oenanthe,Other
+Oriolus oriolus,Oriolus oriolus,Eurasian Golden Oriole,Eurasian Golden Oriole,Passeriformes,Oriolidae,Oriolus,Other
+Otis tarda,Otis tarda,Great Bustard,Great Bustard,Otidiformes,Otididae,Otis,Other
+Otus scops,Otus scops,Eurasian Scops Owl,Eurasian Scops Owl,Strigiformes,Strigidae,Otus,Raptors
+Oxyura leucocephala,Oxyura leucocephala,White-headed Duck,White-headed Duck,Anseriformes,Anatidae,Oxyura,Waterfowl
+Pandion haliaetus,Pandion haliaetus,Osprey,Osprey,Accipitriformes,Pandionidae,Pandion,Raptors
+Panurus biarmicus,Panurus biarmicus,Bearded Reedling,Bearded Reedling,Passeriformes,Panuridae,Panurus,Other
+Parabuteo unicinctus,Parabuteo unicinctus,Harris's Hawk,Harris's Hawk,Accipitriformes,Accipitridae,Parabuteo,Raptors
+Parus major,Parus major,Great Tit,Great Tit,Passeriformes,Paridae,Parus,Other
+Passer domesticus,Passer domesticus,House Sparrow,House Sparrow,Passeriformes,Passeridae,Passer,Other
+Passer hispaniolensis,Passer hispaniolensis,Spanish Sparrow,Spanish Sparrow,Passeriformes,Passeridae,Passer,Other
+Passer montanus,Passer montanus,Eurasian Tree Sparrow,Eurasian Tree Sparrow,Passeriformes,Passeridae,Passer,Other
+Pastor roseus,Pastor roseus,Rosy starling,Rosy starling,Passeriformes,Sturnidae,Pastor,Other
+Pavo cristatus,Pavo cristatus,Indian Peafowl,Indian Peafowl,Galliformes,Phasianidae,Pavo,Other
+Pelecanus crispus,Pelecanus crispus,Dalmatian Pelican,Dalmatian Pelican,Pelecaniformes,Pelecanidae,Pelecanus,Colony-breeding seabirds
+Pelecanus onocrotalus,Pelecanus onocrotalus,Great White Pelican,Great White Pelican,Pelecaniformes,Pelecanidae,Pelecanus,Colony-breeding seabirds
+Perdix perdix,Perdix perdix,Grey Partridge,Grey Partridge,Galliformes,Phasianidae,Perdix,Other
+Periparus ater,Periparus ater,Coal Tit,Coal Tit,Passeriformes,Paridae,Periparus,Other
+Pernis apivorus,Pernis apivorus,European Honey Buzzard,European Honey Buzzard,Accipitriformes,Accipitridae,Pernis,Raptors
+Phaethon aethereus,Phaethon aethereus,Tropicbirds,Tropicbirds,Phaethontiformes,Phaethontidae,Phaethon,Other
+Phalacrocorax carbo,Phalacrocorax carbo,Great Cormorant,Great Cormorant,Suliformes,Phalacrocoracidae,Phalacrocorax,Colony-breeding seabirds
+Phalaropus fulicarius,Phalaropus fulicarius,Red phalarope,Red phalarope,Charadriiformes,Scolopacidae,Phalaropus,Other
+Phasianus colchicus,Phasianus colchicus,Pheasant,Pheasant,Galliformes,Phasianidae,Phasianus,Other
+Phoenicopterus chilensis,Phoenicopterus chilensis,Chilean Flammingo,Chilean Flammingo,Phoenicopteriformes,Phoenicopteridae,Phoenicopterus,Other
+Phoenicopterus roseus,Phoenicopterus roseus,Greater Flamingo,Greater Flamingo,Phoenicopteriformes,Phoenicopteridae,Phoenicopterus,Other
+Phoenicopterus ruber,Phoenicopterus ruber,American Flamingo,American Flamingo,Phoenicopteriformes,Phoenicopteridae,Phoenicopterus,Other
+Phoenicurus ochruros,Phoenicurus ochruros,Black Redstart,Black Redstart,Passeriformes,Muscicapidae,Phoenicurus,Other
+Phoenicurus phoenicurus,Phoenicurus phoenicurus,Common Redstart,Common Redstart,Passeriformes,Muscicapidae,Phoenicurus,Other
+Phylloscopus collybita,Phylloscopus collybita,Common Chiffchaff,Common Chiffchaff,Passeriformes,Phylloscopidae,Phylloscopus,Other
+Phylloscopus sibilatrix,Phylloscopus sibilatrix,Wood Warbler,Wood Warbler,Passeriformes,Phylloscopidae,Phylloscopus,Other
+Phylloscopus trochilus,Phylloscopus trochilus,Willow Warbler,Willow Warbler,Passeriformes,Phylloscopidae,Phylloscopus,Other
+Pica pica,Pica pica,Eurasian Magpie,Eurasian Magpie,Passeriformes,Corvidae,Pica,Other
+Picus canus,Picus canus,Grey-headed Woodpecker,Grey-headed Woodpecker,Piciformes,Picidae,Picus,Other
+Picus viridis,Picus viridis,European Green Woodpecker,European Green Woodpecker,Piciformes,Picidae,Picus,Other
+Pinicola enucleator,Pinicola enucleator,Pine Grosbeak,Pine Grosbeak,Passeriformes,Fringillidae,Pinicola,Other
+Platalea leucorodia,Platalea leucorodia,Eurasian Spoonbill,Eurasian Spoonbill,Pelecaniformes,Threskiornithidae,Platalea,Other
+Plectrophenax nivalis,Plectrophenax nivalis,Snow Bunting,Snow Bunting,Passeriformes,Calcariidae,Plectrophenax,Other
+Plegadis falcinellus,Plegadis falcinellus,Glossy Ibis,Glossy Ibis,Pelecaniformes,Threskiornithidae,Plegadis,Other
+Pluvialis apricaria,Pluvialis apricaria,European Golden Plover,European Golden Plover,Charadriiformes,Charadriidae,Pluvialis,Other
+Pluvialis squatarola,Pluvialis squatarola,Grey Plover,Grey Plover,Charadriiformes,Charadriidae,Pluvialis,Other
+Podiceps cristatus,Podiceps cristatus,Great Crested Grebe,Great Crested Grebe,Podicipediformes,Podicipedidae,Podiceps,Other
+Podiceps grisegena,Podiceps grisegena,Red-necked Grebe,Red-necked Grebe,Podicipediformes,Podicipedidae,Podiceps,Other
+Podiceps nigricollis,Podiceps nigricollis,Black-necked Grebe,Black-necked Grebe,Podicipediformes,Podicipedidae,Podiceps,Other
+Porzana porzana,Porzana porzana,Spotted Crake,Spotted Crake,Gruiformes,Rallidae,Porzana,Other
+Prunella modularis,Prunella modularis,Dunnock,Dunnock,Passeriformes,Prunellidae,Prunella,Other
+Psittacula krameri,Psittacula krameri,Rose-ringed parakeet,Rose-ringed parakeet,Psittaciformes,Psittaculidae,Psittacula,Other
+Psittacus erithacus,Psittacus erithacus,Grey Parrot,Grey Parrot,Psittaciformes,Psittacidae,Psittacus,Other
+Ptyonoprogne rupestris,Ptyonoprogne rupestris,Eurasian Crag Martin,Eurasian Crag Martin,Passeriformes,Hirundinidae,Ptyonoprogne,Other
+Puffinus puffinus,Puffinus puffinus,Manx Shearwater,Manx Shearwater,Procellariiformes,Procellariidae,Puffinus,Colony-breeding seabirds
+Pyrrhula pyrrhula,Pyrrhula pyrrhula,Eurasian Bullfinch,Eurasian Bullfinch,Passeriformes,Fringillidae,Pyrrhula,Other
+Rallus aquaticus,Rallus aquaticus,Water Rail,Water Rail,Gruiformes,Rallidae,Rallus,Other
+Recurvirostra avosetta,Recurvirostra avosetta,Pied Avocet,Pied Avocet,Charadriiformes,Recurvirostridae,Recurvirostra,Other
+Regulus ignicapilla,Regulus ignicapilla,Common Firecrest,Common Firecrest,Passeriformes,Regulidae,Regulus,Other
+Regulus regulus,Regulus regulus,Goldcrest,Goldcrest,Passeriformes,Regulidae,Regulus,Other
+Rhea americana,Rhea americana,Greater Rhea,Greater Rhea,Rheiformes,Rheidae,Rhea,Other
+Rissa tridactyla,Rissa tridactyla,Black-legged Kittiwake,Black-legged Kittiwake,Charadriiformes,Laridae,Rissa,Colony-breeding seabirds
+Scolopax rusticola,Scolopax rusticola,Eurasian Woodcock,Eurasian Woodcock,Charadriiformes,Scolopacidae,Scolopax,Other
+Serinus serinus,Serinus serinus,European Serin,European Serin,Passeriformes,Fringillidae,Serinus,Other
+Sitta europaea,Sitta europaea,Eurasian Nuthatch,Eurasian Nuthatch,Passeriformes,Sittidae,Sitta,Other
+Somateria mollissima,Somateria mollissima,Common Eider,Common Eider,Anseriformes,Anatidae,Somateria,Waterfowl
+Spatula clypeata,Spatula clypeata,Northern Shoveler,Northern Shoveler,Anseriformes,Anatidae,Spatula,Waterfowl
+Spatula querquedula,Spatula querquedula,Garganey,Garganey,Anseriformes,Anatidae,Spatula,Waterfowl
+Spinus spinus,Spinus spinus,Eurasian Siskin,Eurasian Siskin,Passeriformes,Fringillidae,Spinus,Other
+Stercorarius parasiticus,Stercorarius parasiticus,Parasitic Jaeger,Parasitic Jaeger,Charadriiformes,Stercorariidae,Stercorarius,Colony-breeding seabirds
+Stercorarius pomarinus,Stercorarius pomarinus,Pomarine Jaeger,Pomarine Jaeger,Charadriiformes,Stercorariidae,Stercorarius,Colony-breeding seabirds
+Stercorarius skua,Stercorarius skua,Great Skua,Great Skua,Charadriiformes,Stercorariidae,Stercorarius,Colony-breeding seabirds
+Sterna dougallii,Sterna dougallii,Roseate Tern,Roseate Tern,Charadriiformes,Laridae,Sterna,Colony-breeding seabirds
+Sterna hirundinacea,Sterna hirundinacea,South American Tern,South American Tern,Charadriiformes,Laridae,Sterna,Colony-breeding seabirds
+Sterna hirundo,Sterna hirundo,Common Tern,Common Tern,Charadriiformes,Laridae,Sterna,Colony-breeding seabirds
+Sterna paradisaea,Sterna paradisaea,Arctic Tern,Arctic Tern,Charadriiformes,Laridae,Sterna,Colony-breeding seabirds
+Sternula albifrons,Sternula albifrons,Little Tern,Little Tern,Charadriiformes,Laridae,Sternula,Colony-breeding seabirds
+Streptopelia decaocto,Streptopelia decaocto,Eurasian Collared Dove,Eurasian Collared Dove,Columbiformes,Columbidae,Streptopelia,Other
+Streptopelia turtur,Streptopelia turtur,European Turtle Dove,European Turtle Dove,Columbiformes,Columbidae,Streptopelia,Other
+Strix aluco,Strix aluco,Tawny Owl,Tawny Owl,Strigiformes,Strigidae,Strix,Raptors
+Strix nebulosa,Strix nebulosa,Great Grey Owl,Great Grey Owl,Strigiformes,Strigidae,Strix,Raptors
+Strix uralensis,Strix uralensis,Ural Owl,Ural Owl,Strigiformes,Strigidae,Strix,Raptors
+Struthio camelus,Struthio camelus,Ostrich,Ostrich,Struthioniformes,Struthionidae,Struthio,Other
+Sturnus unicolor,Sturnus unicolor,Spotless Starling,Spotless Starling,Passeriformes,Sturnidae,Sturnus,Other
+Sturnus vulgaris,Sturnus vulgaris,Common Starling,Common Starling,Passeriformes,Sturnidae,Sturnus,Other
+Sula sula,Sula sula,Red-footed Booby,Red-footed Booby,Suliformes,Sulidae,Sula,Colony-breeding seabirds
+Surnia ulula,Surnia ulula,Northern Hawk-Owl,Northern Hawk-Owl,Strigiformes,Strigidae,Surnia,Raptors
+Sylvia atricapilla,Sylvia atricapilla,Eurasian Blackcap,Eurasian Blackcap,Passeriformes,Sylviidae,Sylvia,Other
+Sylvia borin,Sylvia borin,Garden Warbler,Garden Warbler,Passeriformes,Sylviidae,Sylvia,Other
+Tachybaptus ruficollis,Tachybaptus ruficollis,Little Grebe,Little Grebe,Podicipediformes,Podicipedidae,Tachybaptus,Other
+Tachymarptis melba,Tachymarptis melba,Alpine Swift,Alpine Swift,Apodiformes,Apodidae,Tachymarptis,Other
+Tadorna ferruginea,Tadorna ferruginea,Ruddy Shelduck,Ruddy Shelduck,Anseriformes,Anatidae,Tadorna,Waterfowl
+Tadorna tadorna,Tadorna tadorna,Common Shelduck,Common Shelduck,Anseriformes,Anatidae,Tadorna,Waterfowl
+Tetrao urogallus,Tetrao urogallus,Western Capercaillie,Western Capercaillie,Galliformes,Phasianidae,Tetrao,Other
+Tetrastes bonasia,Tetrastes bonasia,Hazel Grouse,Hazel Grouse,Galliformes,Phasianidae,Tetrastes,Other
+Thalasseus sandvicensis,Thalasseus sandvicensis,Sandwich Tern,Sandwich Tern,Charadriiformes,Laridae,Thalasseus,Colony-breeding seabirds
+Threskiornis aethiopicus,Threskiornis aethiopicus,African Sacred Ibis,African Sacred Ibis,Pelecaniformes,Threskiornithidae,Threskiornis,Other
+Tringa erythropus,Tringa erythropus,Spotted Redshank,Spotted Redshank,Charadriiformes,Scolopacidae,Tringa,Other
+Tringa glareola,Tringa glareola,Wood Sandpiper,Wood Sandpiper,Charadriiformes,Scolopacidae,Tringa,Other
+Tringa nebularia,Tringa nebularia,Common Greenshank,Common Greenshank,Charadriiformes,Scolopacidae,Tringa,Other
+Tringa totanus,Tringa totanus,Common Redshank,Common Redshank,Charadriiformes,Scolopacidae,Tringa,Other
+Turdus iliacus,Turdus iliacus,Redwing,Redwing,Passeriformes,Turdidae,Turdus,Other
+Turdus merula,Turdus merula,Common blackbird,Common blackbird,Passeriformes,Turdidae,Turdus,Other
+Turdus philomelos,Turdus philomelos,Song Thrush,Song Thrush,Passeriformes,Turdidae,Turdus,Other
+Turdus pilaris,Turdus pilaris,Fieldfare,Fieldfare,Passeriformes,Turdidae,Turdus,Other
+Turdus viscivorus,Turdus viscivorus,Mistle Thrush,Mistle Thrush,Passeriformes,Turdidae,Turdus,Other
+Tyto alba,Tyto alba,Western Barn Owl,Western Barn Owl,Strigiformes,Tytonidae,Tyto,Raptors
+Upupa epops,Upupa epops,Eurasian Hoopoe,Eurasian Hoopoe,Bucerotiformes,Upupidae,Upupa,Other
+Uria aalge,Uria aalge,Common Murre,Common Murre,Charadriiformes,Alcidae,Uria,Colony-breeding seabirds
+Uria lomvia,Uria lomvia,Thick-billed Murre,Thick-billed Murre,Charadriiformes,Alcidae,Uria,Colony-breeding seabirds
+Vanellus spinosus,Vanellus spinosus,Spur-winged Lapwing,Spur-winged Lapwing,Charadriiformes,Charadriidae,Vanellus,Other
+Vanellus vanellus,Vanellus vanellus,Northern Lapwing,Northern Lapwing,Charadriiformes,Charadriidae,Vanellus,Other
+Larus armenicus,Larus armenicus,Armenian Gull,Armenian Gull,Charadriiformes,Laridae,Larus,Colony-breeding seabirds
+Calidris ferruginea,Calidris ferruginea,Curlew Sandpiper,Curlew Sandpiper,Charadriiformes,Scolopacidae,Calidris,Other
+Tringa ochropus,Tringa ochropus,Green Sandpiper,Green Sandpiper,Charadriiformes,Scolopacidae,Tringa,Other
+Calidris temminckii,Calidris temminckii,Temminck Stint ,Temminck Stint ,Charadriiformes,Scolopacidae,Calidris,Other
+Calidris pugnax,Calidris pugnax,Ruff,Ruff,Charadriiformes,Scolopacidae,Calidris,Other
+Numenius phaeopus,Numenius phaeopus,Eurasian whimbrel,Eurasian whimbrel,Charadriiformes,Scolopacidae,Numenius,Other

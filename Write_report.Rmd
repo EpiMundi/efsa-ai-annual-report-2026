@@ -1,0 +1,3371 @@
+---
+title: "Annual Report on surveillance for Avian Influenza in 2025"
+author: "EFSA"
+date: "`r paste0('created on the ', format(Sys.time(), '%d-%m-%Y'))`"
+output: 
+  bookdown::word_document2:
+    reference_docx: Technical_report.docx
+    fig_caption: yes
+    tab_caption: yes
+bibliography: efsa_report_2025.bib 
+editor_options: 
+  markdown: 
+    wrap: 72
+---
+
+```{r setup, include=FALSE}
+library(bookdown)
+library(knitr)
+library(officer)
+opts_chunk$set(echo = FALSE)
+opts_chunk$set(warning=FALSE, message=FALSE) 
+opts_chunk$set(tab.cap.style = "EFSA_Table title")
+#opts_chunk$set(fig.cap.style = "EFSA_Figure title")
+#knit_hooks$set(inline = function(x) {prettyNum(x,big.mark=",")})
+
+year <- analysis_year 
+reporting_year <- analysis_year 
+```
+
+\newpage
+
+::: {custom-style="EFSA_Body text"}
+**Acknowledgement:** [EFSA] wishes to thank the following for the
+support provided to this scientific output: **staff members or others
+who made a contribution but are not eligible as authors**. The Panel
+[EFSA] wishes to acknowledge all European competent institutions, Member
+State bodies and other organisations that provided data for this
+scientific output.
+
+**Suggested citation:** EFSA (European Food Safety Authority),
+**Individual authors [add names in the format Surname followed by Initial(s), Surname followed by Initial(s) and Surname followed by Initial(s)]**, `r year+1`. **Title of the report**. EFSA supporting publication `r year+1`:EN-**NNNN**.
+12 pp. <doi:10.2903/sp.efsa>.`r year+1`.EN-**NNNN**
+
+**ISSN:** 2397-8325
+
+© European Food Safety Authority, `r year+1`
+
+Reproduction is authorised provided the source is acknowledged.
+
+EFSA may include images or other content for which it does not hold
+copyright. In such cases, EFSA indicates the copyright holder and users
+should seek permission to reproduce the content from the original
+source.
+
+**Map disclaimer[s]:** The designations employed and the presentation of
+material on any maps included in this scientific output do not imply the
+expression of any opinion whatsoever on the part of the European Food
+Safety Authority concerning the legal status of any country, territory,
+city or area or of its authorities, or concerning the delimitation of
+its frontiers or boundaries.
+
+Any designation of Kosovo is without prejudice to positions on status
+and is in line with United Nations Security Council Resolution 1244 and
+the International Court of Justice Opinion on the Kosovo Declaration of
+Independence.
+:::
+
+\newpage
+
+::: {custom-style="EFSA_Heading 1 (no number)"}
+Abstract
+:::
+
+\newpage
+
+::: {custom-style="EFSA_Heading 1 (no number)"}
+Table of contents
+:::
+
+\newpage
+
+# Introduction
+
+## Background and Terms of Reference
+
+## Surveillance of avian influenza in the European Union
+
+## Aim and content of the report
+
+# Data and methods
+
+## Origin of the data
+
+### Avian influenza surveillance data sources
+### Complementary data sources
+
+## Data processing and analysis
+### Processing of avian influenza surveillance data sources
+#### Sampling event
+#### Surveillance stream
+#### Animal subpopulation
+#### Geographical unit
+
+### Processing of complementary data sources
+
+### Data analysis
+
+\newpage
+
+# Assessment
+
+## Avian influenza surveillance activities
+
+<!-- Figure 1 - in annexes -->
+
+```{r figure1_values, include=FALSE}
+# 1. Overall Totals
+fig1_total_events <- sum(figure_1_data$n_events, na.rm = TRUE)
+fig1_total_tests <- sum(figure_1_data$n_tests, na.rm = TRUE)
+
+# 2. Country Counts (Total, EU, Non-EU)
+fig1_country_counts <- figure_1_data %>%
+  select(country_name, country_type) %>%
+  distinct()
+
+fig1_total_rcs <- nrow(fig1_country_counts)
+fig1_eu_noneu_rcs <- fig1_country_counts %>% filter(country_type == "Non-EU") %>% nrow()
+fig1_eu_rcs <- fig1_total_rcs - fig1_eu_noneu_rcs
+
+# 3. Top 5 Contributors (based on sampling events)
+fig1_top5_data <- figure_1_data_totals_combined %>%
+  ungroup() %>%
+  filter(item == "n_events") %>%
+  arrange(desc(total)) %>%
+  slice(1:5)
+
+fig1_top5_pct <- round((sum(fig1_top5_data$total) / fig1_total_events) * 100, 1)
+fig1_top5_names <- knitr::combine_words(fig1_top5_data$country_name)
+
+# 4. Funding Programme Analysis
+# EU countries that are EU-cofunded or EU funded
+fig1_eu_funded_n <- figure_1_data %>%
+  filter(grepl("EU", country_type, ignore.case = TRUE)) %>%
+  filter(prog_type_event %in% c("EU co-funded", "EU fully funded", "Mixed EU and others")) %>%
+  pull(country_name) %>%
+  n_distinct()
+
+fig1_eu_funded_pct <- round((fig1_eu_funded_n / fig1_eu_rcs) * 100, 1)
+
+# Countries with >1 funding programme
+fig1_mult_funding_data <- figure_1_data %>%
+  group_by(country_name) %>%
+  summarize(n_prog_types = n_distinct(prog_type_event, na.rm = TRUE)) %>%
+  filter(n_prog_types > 1)
+
+fig1_mult_funding_n <- nrow(fig1_mult_funding_data)
+fig1_mult_funding_pct <- round((fig1_mult_funding_n / fig1_total_rcs) * 100, 1)
+```
+
+* Total no. sampling events:`r fig1_total_events` 
+* Total no. of tests:`r fig1_total_tests` 
+* Total no. of RCs:`r fig1_total_rcs`  (of which `r fig1_eu_rcs ` EU and `r fig1_eu_noneu_rcs` non-EU)
+
+* 5 Largest contributors (`r fig1_top5_names`) account for:`r fig1_top5_pct` % of sampling events
+
+* EU countries with full/partial EU funding:`r fig1_eu_funded_pct` %
+* Countries with overlapping programmes: `r fig1_mult_funding_n`; `r fig1_mult_funding_pct`%
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+<!-- Figure 2 -->
+
+```{r figure2_values, include=FALSE}
+# 1. Totals and Ratios by Animal Population
+fig2_pop_totals <- figure_2_data %>%
+  group_by(species_type) %>% 
+  summarize(
+    total_events = sum(n_events, na.rm = TRUE),
+    total_tests  = sum(n_tests, na.rm = TRUE),
+    avg_tests_per_event = round(total_tests / total_events, 1))
+
+fig2_wild_stream_senti <- figure_A3_wild_data %>%
+  group_by(main_surveillance_stream) %>% 
+  summarize(
+    total_events = sum(n_events, na.rm = TRUE)) %>% filter (main_surveillance_stream == "SENTINEL")
+
+fig2_dom_events <- fig2_pop_totals %>% filter(species_type == "Domestic birds") %>% pull(total_events)
+fig2_dom_tests  <- fig2_pop_totals %>% filter(species_type == "Domestic birds") %>% pull(total_tests)
+fig2_dom_ratio  <- fig2_pop_totals %>% filter(species_type == "Domestic birds") %>% pull(avg_tests_per_event)
+
+fig2_dom_events_pct <- round((fig2_dom_events / sum(fig2_pop_totals$total_events)) * 100, 1)
+
+fig2_wild_events <- fig2_pop_totals %>% filter(species_type == "Wild birds") %>% pull(total_events)
+fig2_wild_tests  <- fig2_pop_totals %>% filter(species_type == "Wild birds") %>% pull(total_tests)
+fig2_wild_ratio  <- fig2_pop_totals %>% filter(species_type == "Wild birds") %>% pull(avg_tests_per_event)
+
+fig2_wild_events_pct <- round((fig2_wild_events / sum(fig2_pop_totals$total_events)) * 100, 1)
+
+fig2_wild_senti_pct <- round((fig2_wild_stream_senti$total_events /fig2_wild_events) * 100, 1)
+
+fig2_mam_events  <- fig2_pop_totals %>% filter(species_type == "Mammals") %>% pull(total_events)
+fig2_mam_tests   <- fig2_pop_totals %>% filter(species_type == "Mammals") %>% pull(total_tests)
+fig2_mam_ratio   <- fig2_pop_totals %>% filter(species_type == "Mammals") %>% pull(avg_tests_per_event)
+
+fig2_mam_events_pct <- round((fig2_mam_events / sum(fig2_pop_totals$total_events)) * 100, 1)
+
+# 2. Main Animal Group per Country
+fig2_country_dominant <- figure_2_data %>%
+  group_by(country_name, species_type) %>%
+  summarize(events = sum(n_events, na.rm = TRUE), .groups = "drop_last") %>%
+  slice_max(events, n = 1, with_ties = FALSE)
+
+n_dom_dominant  <- fig2_country_dominant %>% filter(species_type == "Domestic birds") %>% nrow()
+n_wild_dominant <- fig2_country_dominant %>% filter(species_type == "Wild birds") %>% nrow()
+
+# 3. Mammals Specific Analysis
+fig2_mammals_summary <- figure_2_data %>%
+  filter(species_type == "Mammals", n_events > 0 | n_tests > 0) %>%
+  group_by(country_name) %>%
+  summarize(
+    events = sum(n_events, na.rm = TRUE),
+    tests  = sum(n_tests, na.rm = TRUE)
+  ) %>%
+  arrange(desc(events))
+
+
+fig2_total_mammal_events <- figure_2_data %>%
+  filter(species_type == "Mammals") %>%
+  pull(n_events) %>%
+  sum(na.rm = TRUE)
+fig2_total_mammal_tests <- figure_2_data %>%
+  filter(species_type == "Mammals") %>%
+  pull(n_tests) %>%
+  sum(na.rm = TRUE)
+
+fig2_mam_n_countries <- nrow(fig2_mammals_summary)
+fig2_mam_top_countries <- fig2_mammals_summary %>% slice(1:3) %>% pull(country_name) %>% knitr::combine_words()
+
+```
+
+* No. countries reporting mammals:`r fig2_mam_n_countries` (`r fig2_mam_top_countries`)
+* No. sampling events:`r fig2_total_mammal_events`and tests: `r fig2_total_mammal_tests`
+
+* % of events in domestic birds: `r fig2_dom_events_pct` (`r fig2_dom_events`)
+* % of events in wild bird: `r fig2_wild_events_pct` (`r fig2_wild_events`)
+* % of events in mammals:`r fig2_mam_events_pct`(`r fig2_mam_events`)
+
+* % of events in wild bird - senti: `r fig2_wild_senti_pct` (`r fig2_wild_stream_senti$total_events`)
+* % of events in wild bird - not senti: `r 100-fig2_wild_senti_pct` (`r fig2_wild_events-fig2_wild_stream_senti$total_events`)
+
+* % of events in domestic birds - removing senti: `r round((fig2_dom_events / (sum(fig2_pop_totals$total_events)-fig2_wild_stream_senti$total_events)) * 100, 1)`
+* % of events in wild bird - removing senti: `r round(((fig2_wild_events-fig2_wild_stream_senti$total_events) / (sum(fig2_pop_totals$total_events)-fig2_wild_stream_senti$total_events)) * 100, 1)`
+* % of events in mammals - removing senti: `r round((fig2_mam_events / (sum(fig2_pop_totals$total_events)-fig2_wild_stream_senti$total_events)) * 100, 1)`
+
+* Ratio tests/event for domestic birds:`r fig2_dom_ratio` 
+* Ratio tests/event for wild birds:`r fig2_wild_ratio`
+* Ratio tests/event for mammals:`r fig2_mam_ratio` 
+
+* No. countries reporting mostly domestic:`r n_dom_dominant`
+* No. countries reporting mostly wild:`r n_wild_dominant`
+
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capfigure2) **Number of reported avian influenza surveillance sampling events and analytical tests by target population in EU and non-EU reporting countries in `r reporting_year`.** The left panel shows the total number of sampling events and the right panel shows the total number of analytical tests reported by each reporting country (RC). Horizontal bars are divided according to the target population. Numbers displayed represent the cumulative totals reported by each RC. *Data source: AIDC, the EU4Health surveillance data and SENTINEL surveillance data.*
+:::
+
+```{r figure2, fig.cap="(ref:capfigure2)", fig.width=6.5, fig.height=7, dpi = 400}
+figure_list[["figure_2"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Reporting countries are grouped into European Union Member States (EU) and non-EU countries (Non-EU) and are listed alphabetically within each group.
+:::
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+\newpage
+
+## Avian influenza surveillance in domestic birds
+
+### Domestic bird population
+
+<!-- Table 1 - in annex -->
+
+```{r table1_values, include=FALSE}
+
+# Total of unique establishments and birds across ALL countries and categories
+total_est_overall <- pop_data %>%
+  pull(establishment_id) %>%
+  n_distinct()
+
+total_birds_overall <- sum(pop_data$n_animals_present, na.rm = TRUE)
+
+# the top 3 production categories overall (based on number of establishments)
+top_categories_establishments <- pop_data %>%
+  group_by(poultry_category_establishment) %>%
+  summarize(total_category_est = n_distinct(establishment_id)) %>%
+  arrange(desc(total_category_est)) %>%
+  slice(1)
+
+t1_topcat_establishment    <- top_categories_establishments$poultry_category_establishment
+t1_topcat_pct_establishments    <- round(top_categories_establishments$total_category_est/total_est_overall*100,1)
+
+# Find the top country for each of those top categories and % of establishments they represent out of the global total
+top_categories_birds <- pop_data %>%
+  group_by(poultry_category_establishment) %>%
+  summarize(n_birds = sum(n_animals_present, na.rm = TRUE)) %>%
+  arrange(desc(n_birds)) %>%
+  slice(1)
+
+t1_topcat_nbirds    <- top_categories_birds$poultry_category_establishment
+t1_topcat_pct_birds    <- round(top_categories_birds$n_birds/total_birds_overall*100,1)
+
+```
+
+* No. of establishments in pop data: `r format_big_efsa(total_est_overall)`
+* No. of birds in pop data: `r format_big_efsa(total_birds_overall)`
+
+* No. of establishments (top bird category): `r t1_topcat_establishment` (`r t1_topcat_pct_establishments` %)
+* No. of birds (top bird category):`r t1_topcat_nbirds` (`r t1_topcat_pct_birds` %)
+
+Additional information in the annex table
+
+:::
+
+\newpage
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+<!-- Map 1 -->
+
+```{r map1_values, include=FALSE}
+map1_domesticbird_establishments <- map_1_sf %>%
+  filter(d_establishments > 0) %>%
+  nrow()
+
+map1_domesticbird_establishments_morethan100 <- map_1_sf %>%
+  filter(d_establishments > 100) %>%
+  pull(country_name) %>%
+  unique()
+
+map1_domesticestablishments_per_nut <- map_1_sf %>%
+  group_by(NUTS_ID) %>%
+  summarise(
+    total_estb = sum(d_establishments, na.rm = TRUE),
+    n_events = n(), 
+    .groups = "drop"
+  )
+
+avg_establishments_per_nut <- mean(map1_domesticestablishments_per_nut$total_estb, na.rm = TRUE)
+map1_q1_establishments_per_nut <- round(quantile(map1_domesticestablishments_per_nut$total_estb, 0.25, na.rm = TRUE), 0)
+map1_q3_establishments_per_nut <- round(quantile(map1_domesticestablishments_per_nut$total_estb, 0.75, na.rm = TRUE), 0)
+
+
+map1_domesticbirds <- map_1_sf %>%
+  filter(d_birds > 0) %>%
+  nrow()
+
+map1_domesticbirds_morethan1000000 <- map_1_sf %>%
+  filter(d_birds > 1000000) %>%
+  pull(country_name) %>%
+  unique()
+
+map1_domesticbirds_per_nut <- map_1_sf %>%
+  group_by(NUTS_ID) %>%
+  filter(d_birds>0) %>%
+  summarise(
+    total_birds = sum(d_birds, na.rm = TRUE),
+    n_events = n(), 
+    .groups = "drop"
+  )
+
+avg_birds_per_nut <- mean(map1_domesticbirds_per_nut$total_birds, na.rm = TRUE)
+map1_q1_birds_per_nut <- round(quantile(map1_domesticbirds_per_nut$total_birds, 0.25, na.rm = TRUE), 0)
+map1_q3_birds_per_nut <- round(quantile(map1_domesticbirds_per_nut$total_birds, 0.75, na.rm = TRUE), 0)
+
+```
+
+* No. NUTS w/ establishments per 100k - `r map1_domesticbird_establishments` 
+* Countries including NUTS with > 100 establishments per 100k: `r map1_domesticbird_establishments_morethan100`  
+* mean establishments per NUT: `r avg_establishments_per_nut` / Q1-Q3 (`r map1_q1_establishments_per_nut` -`r map1_q3_establishments_per_nut` )
+
+* No. NUTS w/ domestic birds:`r map1_domesticbirds` 
+* Countries including NUTS above 1,000,000 domestic birds per 100k: `r map1_domesticbirds_morethan1000000`  
+* mean birds per NUT: `r avg_birds_per_nut` / Q1-Q3 (`r map1_q1_birds_per_nut` -`r map1_q3_birds_per_nut` )
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capmap1) **Density of domestic bird establishments and domestic bird populations in EU and non-EU reporting countries.** The left panel shows the number of domestic bird establishments per 100 km² and the right panel shows the number of domestic birds per 100 km², by NUTS 3 region. *Data source: AIDC*.
+:::
+
+```{r map1, fig.cap="(ref:capmap1)", fig.width=13, fig.height=7.5, dpi = 400 }
+figure_list[["map_1"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** These maps present only domestic bird population data reported to EFSA. Sequential colour gradients indicate increasing density. Grey identifies areas for which population information was unavailable, while white identifies countries outside the reporting coverage. Boundaries correspond to the NUTS 3 regions used for the analysis. Population data from Iceland was excluded from this report as per Iceland's request, due to quality issues.
+:::
+<!---------------------------------------------------------------------------------------------------------------------------------->
+\newpage
+
+### Sampling activities in domestic birds
+
+
+<!-- Table 2 - in annex -->
+
+
+```{r table2_values, include=FALSE}
+# 1. Average & IQR across ALL Bird Categories
+cat_bpe <- table_2_data %>% summarize(.by = poultry_category_event, bpe = sum(n_birds, na.rm=T) / sum(n_events, na.rm=T))
+cat_avg <- round(mean(cat_bpe$bpe, na.rm = TRUE), 0)
+cat_q1  <- round(quantile(cat_bpe$bpe, 0.25, na.rm = TRUE), 0)
+cat_q3  <- round(quantile(cat_bpe$bpe, 0.75, na.rm = TRUE), 0)
+
+# 2. Average & IQR across ALL Countries
+ctry_bpe <- table_2_data %>% summarize(.by = country_name, bpe = sum(n_birds, na.rm=T) / sum(n_events, na.rm=T))
+ctry_avg <- round(mean(ctry_bpe$bpe, na.rm = TRUE), 0)
+ctry_q1  <- round(quantile(ctry_bpe$bpe, 0.25, na.rm = TRUE), 0)
+ctry_q3  <- round(quantile(ctry_bpe$bpe, 0.75, na.rm = TRUE), 0)
+
+# Top 2 Poultry Categories (by number of events)
+t2_top_cats <- table_2_data_plus %>%
+  filter(country_name == "Total", poultry_category_event != "Total") %>%
+  arrange(desc(n_events)) %>%
+  slice_head(n = 2)
+
+t2_total_events <- table_2_data_plus %>%
+  filter(country_name == "Total", poultry_category_event == "Total")
+
+t2_top_cat1_name <- t2_top_cats$poultry_category_event[1]
+t2_top_cat1_events <- t2_top_cats$n_events[1]
+t2_top_cat1_pct <- round((t2_top_cat1_events / t2_total_events$n_events) * 100, 1)
+
+t2_top_cat2_name <- t2_top_cats$poultry_category_event[2]
+t2_top_cat2_events <- t2_top_cats$n_events[2]
+t2_top_cat2_pct <- round((t2_top_cat2_events / t2_total_events$n_events) * 100, 1)
+
+# Top 2 Categories (by no. of sampled birds)
+t2_top_cats_birds <- table_2_data_plus %>%
+  filter(country_name == "Total", poultry_category_event != "Total") %>%
+  arrange(desc(n_birds)) %>%
+  slice_head(n = 2)
+
+t2_total_birds <- table_2_data_plus %>%
+  filter(country_name == "Total", poultry_category_event == "Total")
+
+t2_top_birds_name <- t2_top_cats_birds$poultry_category_event[1]
+t2_top_birds_events <- t2_top_cats_birds$n_birds[1]
+t2_top_birds_pct <- round((t2_top_birds_events / t2_total_birds$n_birds) * 100, 1)
+
+t2_top_birds2_name <- t2_top_cats_birds$poultry_category_event[2]
+t2_top_birds2_events <- t2_top_cats_birds$n_birds[2]
+t2_top_birds2_pct <- round((t2_top_birds2_events / t2_total_birds$n_birds) * 100, 1)
+
+# 3. Top 2 Reporting Countries (by number of events)
+t2_top_countries <- table_2_data_plus %>%
+  filter(country_name != "Total", poultry_category_event == "Total") %>%
+  arrange(desc(n_events)) %>%
+  slice_head(n = 4)
+
+t2_top_country1_name <- t2_top_countries$country_name[1]
+t2_top_country1_events <- t2_top_countries$n_events[1]
+t2_top_country1_pct <- round((t2_top_country1_events / t2_total_events$n_events) * 100, 1)
+
+t2_top_country2_name <- t2_top_countries$country_name[2]
+t2_top_country2_events <- t2_top_countries$n_events[2]
+t2_top_country2_pct <- round((t2_top_country2_events / t2_total_events$n_events) * 100, 1)
+
+
+t2_top_countries_birds <- table_2_data_plus %>%
+  filter(country_name != "Total", poultry_category_event == "Total") %>%
+  arrange(desc(n_birds)) %>%
+  slice_head(n = 2)
+
+t2_top_country1_birds_name <- t2_top_countries_birds$country_name[1]
+t2_top_country1_birds_events <- t2_top_countries_birds$n_birds[1]
+t2_top_country1_birds_pct <- round((t2_top_country1_birds_events / t2_total_events$n_birds) * 100, 1)
+
+t2_top_country2_birds_name <- t2_top_countries_birds$country_name[2]
+t2_top_country2_birds_events <- t2_top_countries_birds$n_birds[2]
+t2_top_country2_birds_pct <- round((t2_top_country2_birds_events / t2_total_events$n_birds) * 100, 1)
+
+# How many "mixed production" had activity?
+t2_mixed_production <- domestic_data %>%
+  filter(species_type == "Domestic birds",
+         poultry_category_event == "Mixed" |  (poultry_category_event == "Other" & production_event == "Mixed purposes" )) %>%
+  select(sampling_event_id, 
+         country_name,
+         species_event,
+         production_event,
+         poultry_category_event)
+
+t2_mixed_production_events <- t2_mixed_production %>%
+  summarise(n = n_distinct(sampling_event_id)) %>%
+  pull(n)
+t2_mixed_production_events
+
+# table for further description of other and specific captive bird categories. 
+t2_other_production <- domestic_data %>%
+  filter(species_type == "Domestic birds",
+         poultry_category_event %in% c( "Other"  ,"Mixed")) %>%
+  select(sampling_event_id, 
+         country_name,
+         species_event,
+         production_event,
+         poultry_category_event) %>%  distinct ()
+
+t2_others_zoo_events <- domestic_data %>%
+  filter(species_type == "Domestic birds",
+         poultry_category_event == "Other" & production_event == "Zoo animal") %>%
+  summarise(n = n_distinct(sampling_event_id)) %>%
+  pull(n)
+
+t2_events_per_species_production <- domestic_data %>%
+  filter(species_type == "Domestic birds",
+         poultry_category_event == "Other") %>%
+  select(species_event, production_event, sampling_event_id) %>%
+  separate_rows(species_event, sep = ", ") %>%
+  summarise(
+    .by = c(species_event, production_event),
+    n_events = n_distinct(sampling_event_id)
+  ) %>%
+  pivot_wider(
+    names_from = production_event, 
+    values_from = n_events, 
+    values_fill = 0 # Fills empty combinations with 0 instead of NA
+  )
+
+
+```
+
+* Average no. animals sampled per sampling event (bird category-level) n (IQR: Q1-Q3) : `r cat_avg` (`r cat_q1` - `r cat_q3`)
+* Average no. animals sampled per sampling event (country-level) n (IQR: Q1-Q3) : `r ctry_avg` (`r ctry_q1` - `r ctry_q3`)
+
+* Top 1 domestic bird subpopulation n_establishments (%), sampling events: `r t2_top_cat1_name` -`r t2_top_cat1_events` (`r t2_top_cat1_pct`)
+* Top 2 domestic bird subpopulation n_establishments (%), sampling events: `r t2_top_cat2_name` -`r t2_top_cat2_events` (`r t2_top_cat2_pct`)
+
+* Top 1 domestic bird subpopulation n_birds (%), sampling events: `r t2_top_birds_name` -`r t2_top_birds_events` (`r t2_top_birds_pct`)
+* Top 2 domestic bird subpopulation n_birds (%), sampling events: `r t2_top_birds2_name` -`r t2_top_birds2_events` (`r t2_top_birds2_pct`)
+
+* Top 1 country reporting n (%), sampling events: `r t2_top_country1_name` - `r t2_top_country1_events`(`r t2_top_country1_pct`%) 
+* Top 2 country reporting n (%), sampling events: `r t2_top_country2_name` - `r t2_top_country2_events`(`r t2_top_country2_pct`%) 
+
+* Top 1 country reporting n (%), birds sampled: `r t2_top_country1_birds_name` - `r t2_top_country1_birds_events`(`r t2_top_country1_birds_pct`%) 
+* Top 2 country reporting n (%), birds sampled: `r t2_top_country2_birds_name` - `r t2_top_country2_birds_events`(`r t2_top_country2_birds_pct`%) 
+
+* How many mixed production had sampling activities:`r t2_mixed_production_events`
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+\newpage
+
+<!-- Figure 3 -->
+
+```{r figure3_values, include=FALSE}
+fig3_stream_totals <-domestic_data |> # here one row = one poultry category in a given sampling event
+  filter(species_type=="Domestic birds") |>
+  mutate(surveillance_activity_event=factor(surveillance_activity_event, levels=levels_factor_surveillance_activity),
+#         surveillance_activity_event = recode(surveillance_activity_event, 
+#                                              "Suspicion" = "Suspicion",
+#                                              "Outbreak-related" = "Outbreak-related")
+  )|>
+  summarize(
+    .by=c(country_name,
+          country_type,
+          surveillance_activity_event
+    ),
+    n_events=n_distinct(sampling_event_id)
+  )  %>%
+  group_by(surveillance_activity_event) %>%
+  summarise(total_events = sum(n_events, na.rm = TRUE)) %>%
+  mutate(pct = round((total_events / sum(total_events)) * 100, 1))
+
+# Identify countries with notable non-planned surveillance
+# (e.g., where Suspicion or Outbreak-related make up > 20/30% of their total)
+fig3_country_streams <- figure_3_data %>%
+  group_by(country_name, surveillance_activity_event) %>%
+  summarise(events = sum(n_events, na.rm = TRUE), .groups = "drop_last") %>%
+  mutate(pct_of_country = (events / sum(events)) * 100)
+
+
+fig3_suspicion_countries <- fig3_country_streams %>%
+  filter(grepl("Suspicion", surveillance_activity_event, ignore.case = TRUE) & pct_of_country > 30) %>%
+  pull(country_name) %>%
+  knitr::combine_words()
+
+fig3_outbreak_countries <- fig3_country_streams %>%
+  filter(grepl("Outbreak", surveillance_activity_event, ignore.case = TRUE) &  pct_of_country > 15) %>%
+  pull(country_name) %>%
+  unique() %>%
+  knitr::combine_words()
+
+countries_otherthanplanned <- fig3_country_streams %>%
+  ungroup() %>%
+  summarise( n = n_distinct(country_name [surveillance_activity_event != "Planned"]),
+             pct = round( 100* n/n_distinct(country_name), 1))
+
+fig3_n_countries_otherthanplanned <- countries_otherthanplanned$n
+fig3_pct_countries_otherthanplanned <- countries_otherthanplanned$pct
+
+```
+* Top types of surveillance performed n(%): `r paste0(fig3_stream_totals)`
+
+* Countries where Suspicion or Outbreak-related make up > 20/30% of their total:
+  * Suspicion (>30%):`r fig3_suspicion_countries`
+  * Outbreak-related (>15%): `r fig3_outbreak_countries`
+
+* Countries with other than planned surveillance: `r fig3_n_countries_otherthanplanned` countries (`r fig3_pct_countries_otherthanplanned`%)
+
+::: {custom-style="EFSA_Body text"}
+(ref:capfigure3) **Monthly distribution of reported sampling events in domestic bird establishments by surveillance stream in EU and non-EU reporting countries in `r reporting_year`.** Each panel represents one reporting country. Bars show the monthly number of sampling events, coloured by surveillance stream. *Data source: AIDC*.
+:::
+
+```{r figure3, fig.cap="(ref:capfigure3)", fig.width=6.5, fig.height=8.8, dpi = 400}
+figure_list[["figure_3"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Surveillance activities are conducted and reported under different surveillance streams (i.e. planned, suspicion, outbreak-related). Not all surveillance streams and activities are reported to EFSA by all reporting countries. Scales differ between RCs.<br>
+:::
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+<!-- Figure 4 -->
+
+```{r figure4_values, include=FALSE}
+
+fig4_totalcategories_all_year_n <- n_distinct(figure_4_data$poultry_category_event)
+
+fig4_serology_pct <- round((sum(figure_4_data$n_events[grepl("Serology", figure_4_data$analysis_type_event)]) / sum(figure_4_data$n_events)) * 100, 1)
+
+fig4_serology_UW_pct <- round((sum(figure_4_data$n_events[grepl("Serology", figure_4_data$analysis_type_event) & grepl("Unknown<br>waterfowl", figure_4_data$poultry_category_event) ]) / sum(figure_4_data$n_events[grepl("Serology", figure_4_data$analysis_type_event)])) * 100, 1)
+
+```
+
+* Serology accounted for a total of `r fig4_serology_pct` of sampling events.
+* Categories reporting sampling events ALL YEAR/all categories: `r fig4_totalcategories_all_year_n` / of a total of 15 categories
+
+* Proportion of "unknown waterfowl" category among serological testing: `r fig4_serology_UW_pct` %
+
+::: {custom-style="EFSA_Body text"}
+(ref:capfigure4) **Monthly distribution of reported sampling events in domestic bird establishments by domestic bird subpopulation and analytical testing method in EU and non-EU reporting countries in `r reporting_year`.** Each panel represents one domestic bird subpopulation. Bars show the monthly number of sampling events, coloured by the analytical testing method used. Stars indicate months with at least one AI-seropositive or AIV-detection. *Data source: AIDC*.
+:::
+
+```{r figure4, fig.cap="(ref:capfigure4)", fig.width=7, fig.height=6, dpi = 400}
+figure_list[["figure_4"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Surveillance activities are conducted and reported under different surveillance streams (i.e. planned, suspicion, outbreak-related). Not all surveillance streams and activities are reported to EFSA by all reporting countries. 
+
+^a^Sampling events in establishments containing multiple domestic bird species or production types as well as categories other than those shown are classified as “Others”.
+:::
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+\newpage
+
+<!-- Map 2 -->
+
+```{r map2_values, include=FALSE}
+map2_nuts_sampled <- map_2_data %>%
+  summarise(
+    all = n_distinct(nuts_code),
+    sampled = n_distinct(nuts_code[n_establishments_sampled > 0]),
+    sampled_serology = n_distinct(nuts_code[n_establishments_sero > 0]),
+    sampled_virology = n_distinct(nuts_code[n_establishments_viro > 0]),
+  )
+
+map2_countries_allnuts <- map2_nuts_sampled %>%
+  group_by(country_name) %>%
+  summarise(pct_sampled_nuts = sampled/all) %>%
+  filter(pct_sampled_nuts == 1) %>%
+  pull(country_name)
+
+n_countries_allnuts <- length(map2_countries_allnuts) 
+```
+
+* No. countries with reported sampled activities in ALL their active NUTS `r n_countries_allnuts` 
+
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capmap2) **Spatial distribution and intensity of reported sampling activities in domestic birds in EU and non-EU reporting countries in `r reporting_year`.** The upper row shows the number of domestic bird establishments sampled per 100 km² and the lower row shows the proportion of known establishments sampled at least once, by NUTS 3 region. Columns show the analytical testing method used (all sampling events, sampling events with serology testing and sampling events with virology testing). *Data source: AIDC*.
+:::
+
+```{r map2, fig.cap="(ref:capmap2)",  fig.width=19.5, fig.height=14, dpi = 400}
+figure_list[["map_2"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Notes:** Figures in the lower row are based solely on domestic bird population data reported to EFSA and available in Table \@ref(tab:table_1). Grey identifies regions for which population information was unavailable or for which there were no reported sampling events, while white identifies countries outside the reporting coverage. Iceland population data was removed from this report as per Iceland's request, due to quality issues. Establishment density is normalised by land area. Surveillance activities are conducted and reported under different surveillance streams (i.e. planned, suspicion, outbreak-related). Not all surveillance streams and activities are reported to EFSA by all reporting countries. 
+:::
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+\newpage
+
+### Analytical test results in domestic birds
+
+<!-- Figure 5 -->
+
+```{r figure5_values, include=FALSE}
+
+# Total events
+fig5_total_events <- nrow(figure_5_data)
+fig5_n_planned <- sum(figure_5_data$surveillance_activity_event == "Planned", na.rm = TRUE)
+fig5_pct_planned <- format(round((fig5_n_planned / fig5_total_events) * 100, 1), nsmall = 1)
+
+# Positives counts
+fig5_pos_total <- sum(figure_5_data$AIV_test_result != "Negative", na.rm = TRUE)
+fig5_sero_only_pos <- sum(figure_5_data$AIV_test_result == "AI-seropositive", na.rm = TRUE)
+fig5_viro_only_pos <- sum(figure_5_data$AIV_test_result == "AIV detected", na.rm = TRUE)
+fig5_both_pos <- sum(figure_5_data$AIV_test_result == "AI-seropositive\nand AIV detected", na.rm = TRUE)
+
+# Testing totals & positivity rates
+fig5_total_sero_tested <- sum(grepl("Serology", figure_5_data$analysis_type_event), na.rm = TRUE)
+fig5_total_sero_pos <- fig5_sero_only_pos + fig5_both_pos
+fig5_pct_sero_pos <- format(round((fig5_total_sero_pos / fig5_total_sero_tested) * 100, 1), nsmall = 1)
+fig5_sero_pos_combined <- paste0("(", fig5_pct_sero_pos, "%, ", fig5_total_sero_pos, "/", fig5_total_sero_tested, ")")
+
+fig5_total_viro_tested <- sum(grepl("Virology", figure_5_data$analysis_type_event), na.rm = TRUE)
+fig5_total_viro_pos <- fig5_viro_only_pos + fig5_both_pos
+fig5_pct_viro_pos <- format(round((fig5_total_viro_pos / fig5_total_viro_tested) * 100, 1), nsmall = 1)
+fig5_viro_pos_combined <- paste0("(", fig5_pct_viro_pos, "%, ", fig5_total_viro_pos, "/", fig5_total_viro_tested, ")")
+
+# Incomplete characterisation
+fig5_sero_pos_df <- figure_5_data_bis %>% filter(AIV_test_result %in% c("AI-seropositive", "AI-seropositive\nand AIV detected"))
+fig5_sero_undef_n <- sum(fig5_sero_pos_df$identified_serotype %in% c("Non-H5 or non-H7\nor unknown", "Not defined", "Not tested", NA), na.rm = TRUE)
+fig5_pct_sero_undef <- format(round((fig5_sero_undef_n / nrow(fig5_sero_pos_df)) * 100, 1), nsmall = 1)
+
+fig5_viro_pos_df <- figure_5_data_bis %>% filter(AIV_test_result %in% c("AIV detected", "AI-seropositive\nand AIV detected"))
+fig5_viro_undef_n <- sum(fig5_viro_pos_df$subtype_event == "HxNx", na.rm = TRUE)
+fig5_pct_viro_undef <- format(round((fig5_viro_undef_n / nrow(fig5_viro_pos_df)) * 100, 1), nsmall = 1)
+
+# Serotypes
+fig5_sero_non_h5_h7 <- sum(fig5_sero_pos_df$identified_serotype == "Non-H5 and non-H7", na.rm = TRUE)
+fig5_sero_h5 <- sum(fig5_sero_pos_df$identified_serotype == "H5", na.rm = TRUE)
+fig5_sero_h7 <- sum(fig5_sero_pos_df$identified_serotype == "H7", na.rm = TRUE)
+
+# Subtypes & Pathogenicity
+fig5_viro_h5n1 <- sum(fig5_viro_pos_df$subtype_event == "H5N1", na.rm = TRUE)
+fig5_viro_h5nx <- sum(fig5_viro_pos_df$subtype_event == "H5Nx", na.rm = TRUE)
+
+fig5_hpai_n <- sum(fig5_viro_pos_df$pathogenicity_event == "HP", na.rm = TRUE)
+fig5_lpai_n <- sum(fig5_viro_pos_df$pathogenicity_event == "LP", na.rm = TRUE)
+
+```
+
+* No. of positive results: `r fig5_pos_total`
+* No. of sero-positive: `r fig5_sero_only_pos`
+* No. of AIV positive: `r fig5_viro_only_pos`
+* No. of sero-positive AND AIV: `r fig5_both_pos`
+
+* Prop. seropositive amongst serology: `r fig5_sero_pos_combined`
+* Prop. AIV amongst virology: `r fig5_viro_pos_combined`  
+
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capfigure5) **Flow of analytical test results associated with sampling events reported in domestic birds in EU and non-EU reporting countries in `r reporting_year`.** The diagram shows the progression of reported sampling events according to surveillance stream, analytical testing method used and, where applicable, the reported virus subtype and pathotype. The width of each flow is proportional to the number of reported sampling events, with the corresponding number of sampling events indicated in parentheses. *Data source: AIDC*.
+:::
+
+```{r figure5, fig.cap="(ref:capfigure5)", fig.width=6.5, fig.height=8.3, dpi = 800}
+figure_list[["figure_5"]]
+```
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+#### Serological results in domestic birds
+
+<!-- Figure 6 -->
+
+```{r figure6_values, include=FALSE}
+fig6_stream_summary <- figure_6_data_prop  %>% 
+  group_by(surveillance_activity_event) %>%
+  summarise(
+    mean_pct   = mean(prop_pos * 100, na.rm = TRUE),
+    median_pct = median(prop_pos * 100, na.rm = TRUE),
+    q25_pct    = quantile(prop_pos * 100, 0.25, na.rm = TRUE),
+    q75_pct    = quantile(prop_pos * 100, 0.75, na.rm = TRUE),
+    min_pct    = min(prop_pos * 100, na.rm = TRUE),
+    max_pct    = max(prop_pos * 100, na.rm = TRUE),
+    .groups    = "drop"
+  )
+
+# Planned stream (Primary baseline)
+fig6_planned_mean <- format(round(fig6_stream_summary$mean_pct[fig6_stream_summary$surveillance_activity_event == "Planned"], 1), nsmall = 1)
+fig6_planned_min    <- format(round(fig6_stream_summary$min_pct[fig6_stream_summary$surveillance_activity_event == "Planned"], 1), nsmall = 1)
+fig6_planned_max    <- format(round(fig6_stream_summary$max_pct[fig6_stream_summary$surveillance_activity_event == "Planned"], 1), nsmall = 1)
+
+# Suspicion
+fig6_susp_mean <- format(round(fig6_stream_summary$mean_pct[fig6_stream_summary$surveillance_activity_event == "Suspicion"], 1), nsmall = 1)
+fig6_susp_max  <- format(round(fig6_stream_summary$max_pct[fig6_stream_summary$surveillance_activity_event == "Suspicion"], 1), nsmall = 1)
+
+# Mixed
+fig6_mixed_mean <- format(round(fig6_stream_summary$mean_pct[fig6_stream_summary$surveillance_activity_event == "Mixed"], 1), nsmall = 1)
+fig6_mixed_max  <- format(round(fig6_stream_summary$max_pct[fig6_stream_summary$surveillance_activity_event == "Mixed"], 1), nsmall = 1)
+
+# Outbreak-related
+fig6_outbreak_mean <- format(round(fig6_stream_summary$mean_pct[fig6_stream_summary$surveillance_activity_event == "Outbreak-related"], 1), nsmall = 1)
+fig6_outbreak_min  <- format(round(fig6_stream_summary$min_pct[fig6_stream_summary$surveillance_activity_event == "Outbreak-related"], 1), nsmall = 1)
+fig6_outbreak_max  <- format(round(fig6_stream_summary$max_pct[fig6_stream_summary$surveillance_activity_event == "Outbreak-related"], 1), nsmall = 1)
+```
+
+* Planned surveillance mean and full range (min/max): `r fig6_planned_mean`% | Range: `r fig6_planned_min`% –`r fig6_planned_max`%
+* Suspicion surveillance mean and full range (min/max): `r fig6_susp_mean`% | Max: `r fig6_susp_max`%
+* Mixed surveillance mean and full range (min/max): `r fig6_mixed_mean`% | Max: `r fig6_mixed_max`%
+
+
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capfigure6) **Monthly distribution of number of AI-seropositive sampling events by serology results (A), total number of reported serological sampling events (B) and percentage of AI-seropositive sampling events by surveillance stream (C), in domestic birds in EU and non-EU reporting countries in `r reporting_year`.** *Data source: AIDC*.
+:::
+
+```{r figure6, fig.cap="(ref:capfigure6)",  fig.width=6.5, fig.height=7, dpi = 400}
+figure_list[["figure_6"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Surveillance activities are conducted and reported under different surveillance streams (i.e. planned, suspicion, outbreak-related). Not all surveillance streams and activities are reported to EFSA by all reporting countries.
+:::
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+
+
+<!-- Map 3 -->
+
+```{r map3_values, include=FALSE}
+map3_domesticbird_serological_pos <- map_3_sf %>%
+  filter(n_pos_events > 0) %>%
+  nrow()
+
+map3_domesticbird_serological <- map_3_sf %>%
+  filter(n_events > 0) %>%
+  nrow()
+
+# 1. Total number of reporting countries
+map3_n_countries <- map_3_sf %>%
+  filter(n_events > 0) %>%
+  pull(CNTR_CODE) %>%
+  n_distinct()
+
+map3_n_countries_pos <- map_3_sf %>%
+  filter(n_pos_events > 0) %>%
+  pull(CNTR_CODE) %>%
+  n_distinct()
+
+# 2. Average, min, max, median, and IQR of sampling events per NUTS 3 region
+map3_nuts_summary <- map_3_sf %>%
+  st_drop_geometry() %>%
+  ungroup () %>%
+  filter(n_pos_events > 0) %>%
+  summarise(
+    n_NUTS_pos = n(),
+    mean_events   = round(mean(n_pos_events, na.rm = TRUE), 1),
+    median_events = median(n_pos_events, na.rm = TRUE),
+    iqr_q25       = quantile(n_pos_events, 0.25, na.rm = TRUE),
+    iqr_q75       = quantile(n_pos_events, 0.75, na.rm = TRUE),
+    min_events    = min(n_pos_events, na.rm = TRUE),
+    max_events    = max(n_pos_events, na.rm = TRUE)
+  )
+
+
+map3_countries_more10_pos <- map_3_sf %>%
+  filter(n_pos_events > 10) %>%
+  pull(CNTR_CODE) %>% 
+  unique() %>%
+  knitr::combine_words()
+
+```
+
+* No of NUTS 3 regions with reported serological sampling events:`r map3_domesticbird_serological` 
+* Total no. of reporting countries with serological sampling events:`r map3_n_countries`
+* No of NUTS 3 regions with AI seropositive sampling events:`r map3_nuts_summary$n_NUTS_pos` 
+* Total no. of reporting countries with AI seropositive sampling events:`r map3_n_countries_pos`
+
+* Countries with more than 10 seropositive sampling events: `r map3_countries_more10_pos`
+
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capmap3) **Spatial distribution of the number of reported serological sampling events (left panel) and number of AI-seropositive sampling events (right panel) in domestic birds in `r reporting_year`, by NUTS 3 region of EU and non-EU reporting countries.** *Data source: AIDC*.
+:::
+
+```{r map3, fig.cap="(ref:capmap3)", fig.width=13, fig.height=7.5, dpi = 400 }
+figure_list[["map_3"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Values are presented as absolute counts. Grey indicates regions with no data or no reported serological sampling events, while white denotes countries outside the reporting coverage. Surveillance activities are conducted and reported under different surveillance streams (i.e., planned, suspicion, outbreak-related). Not all surveillance streams and activities are reported to EFSA by all reporting countries. Proportional amount of AI-seropositive sampling events are not directly comparable between countries because surveillance objectives, target populations and reporting completeness differ substantially among reporting countries.
+:::
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+<!-- Figure 8 -->
+
+```{r figure8_values, include=FALSE}
+fig8_pct_nonH5_nonH7 <- figure_8_data_pos %>%
+  summarise(pct = sum(n_events[identified_subtype == "Non-H5 and non-H7"] / sum(n_events) * 100)) %>%
+  pull(pct)
+
+fig8_h5_pct <- figure_8_data_pos %>%
+  filter(identified_subtype %in% c("H5", "H5 and H7")) %>%
+  group_by(poultry_category_event) %>%
+  summarise(h5_events = sum(n_events), .groups = "drop") %>%
+  mutate(pct_h5 = h5_events / sum(h5_events) * 100) %>%
+  arrange(desc(pct_h5)) %>%
+  slice(1) %>% pull(pct_h5)
+  
+fig8_h5_category <- figure_8_data_pos %>%
+  filter(identified_subtype %in% c("H5", "H5 and H7")) %>%
+  group_by(poultry_category_event) %>%
+  summarise(h5_events = sum(n_events), .groups = "drop") %>%
+  mutate(pct_h5 = h5_events / sum(h5_events) * 100) %>%
+  arrange(desc(pct_h5)) %>%
+  slice(1) %>% pull(poultry_category_event)
+
+fig8_h7_pct <- figure_8_data_pos %>%
+  filter(identified_subtype %in% c("H7", "H5 and H7")) %>%
+  group_by(poultry_category_event) %>%
+  summarise(h7_events = sum(n_events), .groups = "drop") %>%
+  mutate(pct_h7 = h7_events / sum(h7_events) * 100) %>%
+  arrange(desc(pct_h7)) %>%
+  slice(1) %>% pull(pct_h7)
+
+fig8_h7_category <- figure_8_data_pos %>%
+  filter(identified_subtype %in% c("H7", "H5 and H7")) %>%
+  group_by(poultry_category_event) %>%
+  summarise(h7_events = sum(n_events), .groups = "drop") %>%
+  mutate(pct_h7 = h7_events / sum(h7_events) * 100) %>%
+  arrange(desc(pct_h7)) %>%
+  slice(1) %>% pull(poultry_category_event)
+
+
+fig8_sero_pos_others <- domestic_data %>%
+  filter(
+    species_type == "Domestic birds",
+    analysis_type_event != "Virology",
+    serology_result_event == "Positive",
+    poultry_category_event %in% c("Other") 
+  ) %>%
+  separate_rows(species_event, sep = ", ") %>%
+  summarize(
+    .by = c(species_event, production_event),
+    n_events = n_distinct(sampling_event_id)
+  ) %>%
+ mutate(
+    pct = (n_events / sum(n_events)) * 100,
+    n_pct = sprintf("%d (%.1f%%)", n_events, pct)
+  ) %>%
+  select(species_event, production_event, n_pct) %>%
+  pivot_wider(
+    names_from = production_event, 
+    values_from = n_pct, 
+    values_fill = "0 (0.0%)"
+  )
+
+fig8_sero_pos_others_results <- domestic_data %>%
+  filter(
+    species_type == "Domestic birds",
+    analysis_type_event != "Virology",
+    serology_result_event == "Positive",
+    poultry_category_event %in% c("Other") 
+  ) %>%
+  separate_rows(species_event, sep = ", ") %>%
+  summarize(
+    .by = c(species_event, production_event, positive_serotype_event, country_name),
+    n_events = n_distinct(sampling_event_id)
+  ) 
+
+print(fig8_sero_pos_others)
+```
+
+* % of non-h5 and non-h7: `r fig8_pct_nonH5_nonH7` % 
+* Out of all H5 cases, `r fig8_h5_pct` % were accounted by `r fig8_h5_category`
+* Out of all H7 cases, `r fig8_h7_pct` % were accounted by `r fig8_h7_category`
+
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capfigure8) **Number of AI-seropositive sampling events by serology results (A), total number of serological sampling event (B) and percentage of AI-seropositive sampling events by surveillance stream (C), listed by domestic bird subpopulation in EU and non-EU reporting countries in `r reporting_year`.** *Data source: AIDC*.
+:::
+
+```{r figure8, fig.cap="(ref:capfigure8)", fig.width=6.5, fig.height=7, dpi = 400}
+figure_list[["figure_8"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Surveillance activities are conducted and reported under different surveillance streams (i.e. planned, suspicion, outbreak-related). Not all surveillance streams and activities are reported to EFSA by all reporting countries. Numbers at the end of bars indicate cumulative totals where displayed.
+
+^a^Sampling events in establishments containing multiple domestic bird species or production types as well as categories other than those shown are classified as “Others”.
+:::
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+#### Serological follow-up of seropositive test results to monitor LPAI occurrence
+
+
+#### Virological results in domestic birds
+
+<!-- Figure 9 -->
+
+```{r figure9_values, include=FALSE}
+fig9_stream_summary <- figure_9_data_prop %>%
+  group_by(surveillance_activity_event) %>%
+  summarise(
+    mean_pct   = mean(prop_pos * 100, na.rm = TRUE),
+    median_pct = median(prop_pos * 100, na.rm = TRUE),
+    q25_pct    = quantile(prop_pos * 100, 0.25, na.rm = TRUE),
+    q75_pct    = quantile(prop_pos * 100, 0.75, na.rm = TRUE),
+    min_pct    = min(prop_pos * 100, na.rm = TRUE),
+    max_pct    = max(prop_pos * 100, na.rm = TRUE),
+    .groups    = "drop"
+  )
+
+# Planned
+fig9_plan_mean <- format(round(fig9_stream_summary$mean_pct[fig9_stream_summary$surveillance_activity_event == "Planned"], 1), nsmall = 1)
+fig9_plan_min  <- format(round(fig9_stream_summary$min_pct[fig9_stream_summary$surveillance_activity_event == "Planned"], 1), nsmall = 1)
+fig9_plan_max  <- format(round(fig9_stream_summary$max_pct[fig9_stream_summary$surveillance_activity_event == "Planned"], 1), nsmall = 1)
+
+# Outbreak-related
+fig9_out_mean  <- format(round(fig9_stream_summary$mean_pct[fig9_stream_summary$surveillance_activity_event == "Outbreak-related"], 1), nsmall = 1)
+fig9_out_min   <- format(round(fig9_stream_summary$min_pct[fig9_stream_summary$surveillance_activity_event == "Outbreak-related"], 1), nsmall = 1)
+fig9_out_max   <- format(round(fig9_stream_summary$max_pct[fig9_stream_summary$surveillance_activity_event == "Outbreak-related"], 1), nsmall = 1)
+
+# Mixed
+fig9_mix_mean  <- format(round(fig9_stream_summary$mean_pct[fig9_stream_summary$surveillance_activity_event == "Mixed"], 1), nsmall = 1)
+fig9_mix_min   <- format(round(fig9_stream_summary$min_pct[fig9_stream_summary$surveillance_activity_event == "Mixed"], 1), nsmall = 1)
+fig9_mix_max   <- format(round(fig9_stream_summary$max_pct[fig9_stream_summary$surveillance_activity_event == "Mixed"], 1), nsmall = 1)
+
+# Suspicion
+fig9_susp_mean <- format(round(fig9_stream_summary$mean_pct[fig9_stream_summary$surveillance_activity_event == "Suspicion"], 1), nsmall = 1)
+fig9_susp_max  <- format(round(fig9_stream_summary$max_pct[fig9_stream_summary$surveillance_activity_event == "Suspicion"], 1), nsmall = 1)
+
+```
+
+* Check chunck in figure 11 for details about subtype. 
+
+* Planned surveillance mean: `r fig9_plan_mean`% (range: `r fig9_plan_min`%–`r fig9_plan_max`%)
+* Outbreak-related surveillance mean: `r fig9_out_mean`% (range: `r fig9_out_min`%–`r fig9_out_max`%)
+* Mixed surveillance mean: `r fig9_mix_mean`% (range: `r fig9_mix_min`%–`r fig9_mix_max`%)
+* Suspicion-based surveillance mean: `r fig9_susp_mean`% (peak: `r fig9_susp_max`% in April)
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capfigure9) **Monthly distribution of number of AIV positive sampling events by virus subtype and pathotype (A), total number of reported virological sampling events (B) and percentage of AIV positive sampling events by surveillance stream (C), in domestic birds in EU and non-EU reporting countries in `r reporting_year`.** *Data source: AIDC*.
+:::
+
+```{r figure9, fig.cap="(ref:capfigure9)",fig.width=6.5, fig.height= 7, dpi = 400}
+figure_list[["figure_9"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Surveillance activities are conducted and reported under different surveillance streams (i.e. planned, suspicion, outbreak-related). Not all surveillance streams and activities are reported to EFSA by all reporting countries.
+:::
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+<!-- Figure 10 -- in annex -->
+
+```{r figure10_values, include=FALSE}
+fig10_country_pos <- figure_10_data_prop %>%
+  filter(prop_pos > 0) %>%
+  distinct(country_name) %>%
+  nrow()
+
+fig10_nevents <- figure_10_data_prop %>%
+  group_by(country_name, surveillance_activity_event)  %>%
+  summarise (n_event_stream = sum (n_events, na.rm = T)) %>%
+  filter (surveillance_activity_event == "Suspicion")
+
+
+fig10_plit_sus <- fig10_nevents$n_event_stream[fig10_nevents$country_name == "Poland"] + fig10_nevents$n_event_stream[fig10_nevents$country_name == "Italy"]
+fig10_plit_sus_pct <- round((fig10_plit_sus / sum (fig10_nevents$n_event_stream, na.rm = T)) * 100, 1)
+
+
+# Top Positive Countries (Poland & Italy)
+fig10_country_totals <- figure_10_data_prop %>%
+  group_by(country_name) %>%
+  summarise(n_events_pos = sum(n_events_pos, na.rm = TRUE), .groups = "drop") %>%
+  arrange(desc(n_events_pos))
+fig10_total_positives <- sum(fig10_country_totals$n_events_pos, na.rm = TRUE)
+
+fig10_pl_pos <- fig10_country_totals$n_events_pos[fig10_country_totals$country_name == "Poland"]
+fig10_pl_pct <- round((fig10_pl_pos  / sum ( fig10_total_positives)) * 100, 1)
+fig10_it_pos <- fig10_country_totals$n_events_pos[fig10_country_totals$country_name == "Italy"]
+fig10_it_pct <- round((fig10_it_pos / sum ( fig10_total_positives)) * 100, 1)
+
+fig10_italyndpoland <- fig10_pl_pct + fig10_it_pct
+
+# checking for Italy and Poland main surveillance stream of detectioon
+
+source_pos_2_rc <- figure_10_data_prop %>%
+  filter( country_name %in% c ("Italy", "Poland")) %>% 
+  group_by(country_name) %>% 
+  mutate (max_pos = max (n_events_pos),
+          tot_pos_rc = sum(n_events_pos, na.rm=T),
+          pct_pos_main_source = round (max_pos/tot_pos_rc*100,  1))
+  
+
+source_pos_2_rc_it <- source_pos_2_rc %>% filter (country_name=="Italy" & max_pos == n_events_pos)
+source_pos_2_rc_pl <- source_pos_2_rc %>% filter (country_name=="Poland" & max_pos == n_events_pos)
+
+
+# LPAIV Breakdown by Country 
+fig10_lpai_pos <- figure_10_data_pos %>% 
+  filter(grepl("LPAI", subtype_group_event)) %>%
+  group_by(country_name) %>%
+  summarise(total = sum(n_events), .groups = "drop")
+
+fig10_lpai_total <- sum(fig10_lpai_pos$total, na.rm = TRUE)
+
+fig10_lpai_countries <- fig10_lpai_pos %>%
+  pull(country_name) %>%
+  unique() %>%
+  knitr::combine_words()
+
+```
+
+* AIV detections concentrated in `r fig10_country_pos` countries. 
+* Top positive countries were Italy and Poland: `r fig10_italyndpoland` % of all positives;  and account for `r fig10_plit_sus_pct` % of all suspicion based sampling events
+* AIV detection IT: `r source_pos_2_rc_it$pct_pos_main_source` % main source:`r source_pos_2_rc_it$surveillance_activity_event`
+* AIV detection PL: `r source_pos_2_rc_pl$pct_pos_main_source` % main source:`r source_pos_2_rc_pl$surveillance_activity_event`
+
+* LPAI was identified in `r fig10_lpai_total` sampling events (in `r fig10_lpai_countries`)
+
+
+
+<!-- Map 4 -->
+
+```{r map4_values, include=FALSE}
+map4_domesticbird_virological_pos <- map_4_sf %>%
+  filter(n_pos_events > 0) %>%
+  nrow()
+
+map4_domesticbird_virological <- map_4_sf %>%
+  filter(n_events > 0) %>%
+  nrow()
+
+# 1. Total number of reporting countries
+map4_n_countries <- map_4_sf %>%
+  filter(n_events > 0) %>%
+  pull(CNTR_CODE) %>%
+  n_distinct()
+
+map4_n_countries_pos <- map_4_sf %>%
+  filter(n_pos_events > 0) %>%
+  pull(CNTR_CODE) %>%
+  n_distinct()
+
+# 2. Average, min, max, median, and IQR of AIV-detected sampling events per NUTS 3 region
+map4_nuts_summary <- map_4_sf %>%
+  st_drop_geometry() %>%
+  ungroup () %>%
+  filter(n_pos_events > 0) %>%
+  summarise(
+    n_NUTS_pos = n(),
+    mean_events   = round(mean(n_pos_events, na.rm = TRUE), 1),
+    median_events = median(n_pos_events, na.rm = TRUE),
+    iqr_q25       = quantile(n_pos_events, 0.25, na.rm = TRUE),
+    iqr_q75       = quantile(n_pos_events, 0.75, na.rm = TRUE),
+    min_events    = min(n_pos_events, na.rm = TRUE),
+    max_events    = max(n_pos_events, na.rm = TRUE)
+  )
+
+map4_median_events <- map4_nuts_summary$median_events
+map4_iqr_range <- paste0(map4_nuts_summary$iqr_q25, " to ", map4_nuts_summary$iqr_q75)
+
+# 3. Countries with NUTS 3 regions reporting more than 10 positive events
+map4_countries_more10_pos <- map_4_sf %>%
+  filter(n_pos_events > 10) %>%
+  pull(CNTR_CODE) %>% 
+  unique() %>%
+  knitr::combine_words()
+
+```
+
+* No of NUTS 3 regions with reported virological sampling events:`r map4_domesticbird_virological` 
+* Total no. of reporting countries with virological sampling events:`r map4_n_countries`
+* No of NUTS 3 regions with AIV positive sampling events:`r map4_nuts_summary$n_NUTS_pos` 
+* Total no. of reporting countries with AIV positive sampling events:`r map4_n_countries_pos`
+
+* Median no. of AIV positive sampling events (IQR):`r map4_median_events` (`r map4_iqr_range`) 
+* Countries with more than 10 positive sampling events: `r map4_countries_more10_pos`
+
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capmap4) **Spatial distribution of the number of virological sampling events (left panel) and number of AIV positive sampling events (right panel) by NUTS 3 region in EU and non-EU reporting countries in domestic birds in `r reporting_year`.** *Data source: AIDC*.
+:::
+
+```{r map4, fig.cap="(ref:capmap4)",fig.width=13, fig.height=7.5, dpi = 400 }
+figure_list[["map_4"]]
+
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Grey identifies regions with no data or no reported virological sampling events, while white denotes countries outside the reporting coverage. Surveillance activities are conducted and reported under different surveillance streams (i.e. planned, suspicion, outbreak-related). Not all surveillance streams and activities are reported to EFSA by all reporting countries. Amount of AIV positive sampling events are not directly comparable between countries because surveillance objectives, target populations and reporting completeness differ substantially among reporting countries.
+:::
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+<!-- Figure 11 -->
+
+```{r figure11_values, include=FALSE}
+fig11_viro_pos_others <- domestic_data %>%
+  filter(
+    species_type == "Domestic birds",
+    analysis_type_event != "Serology",
+    virology_result_event == "Positive",
+    poultry_category_event %in% c("Other") 
+  ) %>%
+  separate_rows(species_event, sep = ", ") %>%
+  summarize(
+    .by = c(species_event, production_event),
+    n_events = n_distinct(sampling_event_id)
+  ) %>%
+ mutate(
+    pct = (n_events / sum(n_events)) * 100,
+    n_pct = sprintf("%d (%.1f%%)", n_events, pct)
+  ) %>%
+  select(species_event, production_event, n_pct) %>%
+  pivot_wider(
+    names_from = production_event, 
+    values_from = n_pct, 
+    values_fill = "0 (0.0%)"
+  )
+
+#print(fig11_viro_pos_others)
+
+fig11_viro_pos_others_results <- domestic_data %>%
+  filter(
+     species_type == "Domestic birds",
+    analysis_type_event != "Serology",
+    virology_result_event == "Positive",
+    poultry_category_event %in% c("Other") 
+  ) %>%
+  separate_rows(species_event, sep = ", ") %>%
+  summarize(
+    .by = c(species_event, production_event, subtype_event, pathogenicity_event, country_name),
+    n_events = n_distinct(sampling_event_id)
+  ) 
+
+
+# list of the LPAIV subtype identified - and in production/species type and reported by which country.
+fig11_lpaiv_details <- domestic_data %>%
+  filter(
+    species_type == "Domestic birds",
+    analysis_type_event != "Serology",
+    virology_result_event == "Positive",
+    str_detect(subtype_group_event, "LPAIV"))%>%
+  separate_rows(species_event, sep = ", ") %>%
+  summarize(
+    .by = c(subtype_event, country_name, production_event, species_event),
+    n_events = n_distinct(sampling_event_id)
+  ) %>%
+  arrange(country_name, subtype_event, desc(n_events))
+
+# Print the full list so you can see all 5 specific subtypes + the undefined ones
+#print(fig11_lpaiv_details)
+
+```
+
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capfigure11) **Number of AIV positive sampling events by virus subtype and pathotype (A), total number of reported virological sampling events (B) and percentage of AIV positive sampling events by surveillance stream (C), by domestic bird subpopulation in EU and non-EU reporting countries in `r reporting_year`.** *Data source: AIDC*.
+:::
+
+
+```{r figure11, fig.cap="(ref:capfigure11)", fig.width=6.5, fig.height=7, dpi = 400}
+figure_list[["figure_11"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Surveillance activities are conducted and reported under different surveillance streams (i.e. planned, suspicion, outbreak-related). Not all surveillance streams and activities are reported to EFSA by all reporting countries. Numbers at the end of bars indicate cumulative totals.
+
+^a^Sampling events in establishments containing multiple domestic bird species or production types as well as categories other than those shown are classified as “Others”.
+:::
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+#### Analytical test results in captive birds and uncommon domestic production (all classified in the other domestic bird subpopulation).
+
+\newpage
+
+## Avian influenza surveillance in wild birds
+
+### Wild bird population
+
+<!-- Map 6 -->
+
+```{r map6_values, include=FALSE}
+# 1. Total number of NUTS 3 regions with overall wild bird observations
+wb_total_nuts <- map_6_sf %>% 
+  filter(densityObsEffort > 0) %>% 
+  nrow()
+
+total_nuts <- map_6_sf %>% 
+  nrow()
+
+wb_total_nuts_pct <-round( wb_total_nuts/total_nuts * 100, 1)
+
+wb_target_nuts <- map_6_sf %>% 
+  filter(densityObsTarget > 0) %>% 
+  nrow()
+
+# 2 . Countries with Group 1 observation densities > 5,000 per 100km2
+group1_top_countries <- map_6_sf %>%
+  filter(densityObsTarget > 5000) %>%
+  count(CNTR_CODE) %>% 
+  arrange(desc(n)) %>% 
+  slice_head(n = 3) %>%
+  pull(CNTR_CODE)
+```
+
+* No. NUTS w/ wild bird observations: `r wb_total_nuts` (`r wb_total_nuts_pct`% of all NUTS)
+* No. NUTS w/ Group 1 observations: `r wb_target_nuts`
+* Countries with Group 1 observations > 5,000 per 100km²: `r paste(group1_top_countries, collapse = ", ")`
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capmap6) **Spatial distribution of all wild bird species observations (left panel) and of group-1 species observations (right panel) per 100 km² by NUTS 3 region of EU and non-EU reporting countries in `r reporting_year`.** *Data source: EBP.*
+:::
+
+```{r map6, fig.cap="(ref:capmap6)", fig.width=13, fig.height=7.5, dpi = 400}
+figure_list[["map_6"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** The data were provided by European Bird Portal (EBP). Group 1 species are species high on the priority list of wild bird species most relevant for the early warning of HPAI, they are frequently encountered in agricultural landscapes, where they can be found in close proximity to poultry farms. This group consists of swans, geese, ducks, waders and gulls, species that are often found in large foraging and/or roosting flocks (Reinard et al., 2024).
+:::
+<!---------------------------------------------------------------------------------------------------------------------------------->
+\newpage
+
+### Sampling activities in wild birds
+
+<!-- Table 3 -->
+
+```{r table3_values, include=FALSE}
+t3_total_events <- table_3_data_plus %>%
+  filter(country_name=="Total", surveillance_type_event=="Total")
+
+t3_total_birds   <- t3_total_events$n_birds
+t3_total_events  <- t3_total_events$n_events
+
+# Surveillance streams
+t3_active    <- table_3_data_plus %>% filter(country_name=="Total", surveillance_type_event=="Active")
+t3_passive   <- table_3_data_plus %>% filter(country_name=="Total", surveillance_type_event=="Passive")
+t3_sentinel  <- table_3_data_plus %>% filter(country_name=="Total", surveillance_type_event=="SENTINEL")
+t3_serology  <- table_3_data_plus %>% filter(country_name=="Total", surveillance_type_event=="Serology-only")
+
+t3_active_pct    <- round(100*t3_active$n_events/t3_total_events,1)
+t3_passive_pct   <- round(100*t3_passive$n_events/t3_total_events,1)
+t3_sentinel_pct  <- round(100*t3_sentinel$n_events/t3_total_events,1)
+t3_serology_pct  <- round(100*t3_serology$n_events/t3_total_events,1)
+
+t3_virology_total <- t3_active$n_events + t3_passive$n_events + t3_sentinel$n_events
+t3_virology_total_pct <- round(100*t3_virology_total/t3_total_events,1)
+
+# Top countries (sampling events)
+t3_top_events <- table_3_data_plus %>%
+  filter(country_name!="Total", surveillance_type_event=="Total") %>%
+  arrange(desc(n_events)) %>%
+  slice_head(n=3)
+
+t3_top1_name   <- t3_top_events$country_name[1]
+t3_top1_events <- t3_top_events$n_events[1]
+t3_top1_pct    <- round(100*t3_top1_events/t3_total_events,1)
+
+t3_top2_name   <- t3_top_events$country_name[2]
+t3_top2_events <- t3_top_events$n_events[2]
+t3_top2_pct    <- round(100*t3_top2_events/t3_total_events,1)
+
+t3_top3_name   <- t3_top_events$country_name[3]
+t3_top3_events <- t3_top_events$n_events[3]
+t3_top3_pct    <- round(100*t3_top3_events/t3_total_events,1)
+
+t3_topcountries_pct <- t3_top1_pct + t3_top2_pct + t3_top3_pct
+
+# Birds sampled per event
+t3_country_strategies <- table_3_data_plus %>%
+  filter(country_name != "Total",
+         surveillance_type_event != "Total") %>%
+  group_by(country_name) %>%
+  summarise(
+    total_birds = sum(n_birds, na.rm = T),
+    total_events = sum(n_events, na.rm = T),
+    avg_per_event = total_birds / total_events,
+    .groups = "drop"
+  )
+
+t3_total_avg_sample_size <- table_3_data_plus %>%
+  filter(country_name=="Total") %>% 
+  mutate (n_animals_event = round(n_birds/n_events,3))
+
+```
+
+* Total sampling events: `r t3_total_events`
+* Total birds sampled: `r t3_total_birds`
+
+* Virology total activities: `r t3_virology_total` (`r t3_virology_total_pct`%)
+* Active surveillance: `r t3_active$n_events` (`r t3_active_pct`%)
+* Passive surveillance: `r t3_passive$n_events` (`r t3_passive_pct`%)
+* SENTINEL surveillance: `r t3_sentinel$n_events` (`r t3_sentinel_pct`%)
+* Serology-only: `r t3_serology$n_events` (`r t3_serology_pct`%)
+
+* Top reporting countries: `r t3_top1_name`,`r t3_top2_name` and `r t3_top3_name` (account for `r t3_topcountries_pct`)
+
+* Average sample size per surveillance stream: `r t3_total_avg_sample_size$n_animals_event`, respectively for `r t3_total_avg_sample_size$surveillance_type_event`
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+<!-- Figure 12 -->
+
+```{r figure12_values, include=FALSE}
+
+# 1. Calculate breakdown by species group
+wb_noidentitified <- wild_data %>%
+  filter(species_type == "Wild birds" & !(str_detect(scientific_name, " ") & !str_detect(scientific_name, "spp."))) 
+
+wb_noidentitified <- n_distinct(wb_noidentitified$sampling_event_id)
+
+wb_groups <- wild_data %>%
+  filter(species_type == "Wild birds") %>%
+  summarise(
+    n_events = n_distinct(sampling_event_id),
+    n_speciesgenus = n_distinct(scientific_name[str_detect(scientific_name, " ") ]),
+    n_species = n_distinct(scientific_name[str_detect(scientific_name, " ") & !str_detect(scientific_name, "spp.")] ),
+    .by = species_group
+  ) %>%
+  mutate(perc = round((n_events / sum(n_events)) * 100, 1),
+         tot = sum(n_events))
+
+wb_target <- wild_data %>%
+  filter(species_type == "Wild birds") %>%
+  summarise(
+    n_events = n_distinct(sampling_event_id),
+    n_speciesgenus = n_distinct(scientific_name[str_detect(scientific_name, " ") ]),
+    n_species = n_distinct(scientific_name[str_detect(scientific_name, " ") & !str_detect(scientific_name, "spp.")] ),
+    .by = target_list_group
+  ) %>%
+  mutate(perc = round((n_species / sum(n_species)) * 100, 1))
+
+# 2. Calculate overall totals
+fig12_totalspeciesgenus <- sum(wb_groups$n_speciesgenus)
+fig12_totalbirds   <- sum(wb_groups$n_events)
+fig12_totalspecies <-   sum(wb_groups$n_species)
+
+# 3. Extract specific values directly
+fig12_waterfowls_n_events <- wb_groups$n_events[wb_groups$species_group == "Waterfowl"]
+fig12_waterfowls_pct    <- wb_groups$perc[wb_groups$species_group == "Waterfowl"]
+
+fig12_colonybsea_pct    <- wb_groups$perc[wb_groups$species_group == "Colony-breeding seabirds"]
+
+fig12_raptors_pct       <- wb_groups$perc[wb_groups$species_group == "Raptors"]
+
+fig12_other_n_events      <- wb_groups$n_events[wb_groups$species_group == "Other"]
+fig12_other_pct         <- wb_groups$perc[wb_groups$species_group == "Other"]
+fig12_other_speciesgenus     <- wb_groups$n_speciesgenus[wb_groups$species_group == "Other"]
+fig12_other_species     <- wb_groups$n_species[wb_groups$species_group == "Other"]
+```
+
+* Total species/genus reported: `r fig12_totalspeciesgenus`
+* Total species fully identified reported: `r fig12_totalspecies`
+* Total birds sampled: `r fig12_totalbirds`
+
+* percentage sampled species target: `r wb_target[!is.na(wb_target$target_list_group), ]$perc`
+
+* Waterfowl:`r fig12_waterfowls_n_events` sampling events, `r fig12_waterfowls_pct` %
+* Raptors: `r fig12_raptors_pct` % of sampling events
+* Seabirds: `r fig12_colonybsea_pct` % of sampling events
+* Other: `r fig12_other_pct` % of sampling events  ( n =  `r fig12_other_n_events`) across  `r fig12_other_species` species identified
+* Check summary tables wb_target and wb_groups for further details
+
+\newpage
+
+<!-- Figure 13 -->
+
+```{r figure13_values, include=FALSE}
+
+fig13_cat_stream<- figure_13_data %>%
+  summarize(
+    total_events = sum(n_events),
+    .by = c(species_group, surveillance_type_event)
+  )
+
+```
+
+* check fig13_cat_stream for values 
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capfigure13) **Monthly distribution of reported sampling events in wild birds by wild bird category and surveillance stream in EU and non-EU reporting countries in `r reporting_year`.** *Data source: AIDC, the EU4Health surveillance data, SENTINEL surveillance data*.
+:::
+
+```{r figure13, fig.cap="(ref:capfigure13)", fig.width=6.5, fig.height= 4, dpi = 400}
+figure_list[["figure_13"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** The surveillance streams include passive, active and SENTINEL project-related surveillance. Passive surveillance includes sampling prompted by suspicion or birds found dead; active surveillance includes planned sampling of apparently healthy or hunted birds. SENTINEL surveillance is an active surveillance activity implemented through the SENTINEL project, operating across a network of nine surveillance nodes within and at the borders of Europe.
+:::
+
+### Analytical test results in wild birds
+
+<!-- Figure 14 -->
+
+```{r figure14_values, include=FALSE}
+
+fig14_pos_total <- sum(figure_14_data$AIV_test_result %in% c("AI-seropositive", "AIV detected", "AI-seropositive\nand AIV detected"), na.rm = TRUE)
+
+# Serology 
+fig14_total_sero_tested <- sum(grepl("Serology", figure_14_data$analysis_type_event), na.rm = TRUE)
+fig14_sero_pos_n <- sum(figure_14_data$AIV_test_result %in% c("AI-seropositive", "AI-seropositive\nand AIV detected"), na.rm = TRUE) 
+fig14_pct_sero_pos <- format(round((fig14_sero_pos_n / fig14_total_sero_tested) * 100, 1), nsmall = 1)
+
+# Virology
+fig14_total_viro_tested <- sum(grepl("Virology", figure_14_data$analysis_type_event), na.rm = TRUE)
+fig14_viro_pos_n <- sum(figure_14_data$AIV_test_result %in% c("AIV detected", "AI-seropositive\nand AIV detected"), na.rm = TRUE) 
+fig14_pct_viro_pos <- format(round((fig14_viro_pos_n / fig14_total_viro_tested) * 100, 1), nsmall = 1)
+
+# Subtypes
+fig14_sero_pos_df <- figure_14_data_bis %>% filter(AIV_test_result %in% c("AI-seropositive", "AI-seropositive\nand AIV detected"))
+fig14_viro_pos_df <- figure_14_data_bis %>%
+  filter(AIV_test_result %in% c("AIV detected", "AI-seropositive\nand AIV detected"))
+
+figure_14_data_hpai <- figure_14_data_bis %>%
+  filter (pathogenicity_event == "HP") %>%
+  group_by (subtype_event, Simplified_subptype_event) %>%
+  summarise (n = n_distinct (sampling_event_id))
+
+figure_14_data_multiplesubtype <- figure_14_data_bis %>%
+  filter (str_detect(Simplified_subptype_event, "others") | str_detect(Simplified_subptype_event, "multiple")) %>%
+   group_by (subtype_event, Simplified_subptype_event) %>%
+  summarise (n = n_distinct (sampling_event_id))
+fig14_pct_multiple <- format(round(sum(figure_14_data_multiplesubtype$n)/ fig14_viro_pos_n * 100, 1), nsmall = 1)
+
+# Undefined
+fig14_viro_undef_n <- sum(fig14_viro_pos_df$Simplified_subptype_event %in% c("A(Hx)"), na.rm = TRUE)
+fig14_pct_viro_undef <- format(round((fig14_viro_undef_n / fig14_viro_pos_n) * 100, 1), nsmall = 1)
+
+fig14_h5n1_n <- sum(fig14_viro_pos_df$Simplified_subptype_event== "A(H5N1)", na.rm = TRUE)
+fig14_pct_h5n1 <- format(round((fig14_h5n1_n / fig14_viro_pos_n) * 100, 1), nsmall = 1)
+
+fig14_h5n5_n <- sum(fig14_viro_pos_df$Simplified_subptype_event == "A(H5N5)", na.rm = TRUE)
+fig14_pct_h5n5 <- format(round((fig14_h5n5_n / fig14_viro_pos_n) * 100, 1), nsmall = 1)
+
+fig14_h5nx_n <- sum(fig14_viro_pos_df$subtype_event == "H5Nx", na.rm = TRUE)
+fig14_pct_h5nx <- format(round((fig14_h5nx_n / fig14_viro_pos_n) * 100, 1), nsmall = 1)
+
+# pathogenicity
+fig14_hpai_n <- sum(fig14_viro_pos_df$pathogenicity_event == "HP", na.rm = TRUE)
+fig14_lpai_n <- sum(fig14_viro_pos_df$pathogenicity_event == "LP", na.rm = TRUE)
+fig14_undef_path_n <- sum(fig14_viro_pos_df$pathogenicity_event %in% c("Not tested", NA), na.rm = TRUE)
+
+#Details for HPAI subtypes - essential for detailed description
+description_subtypesHPAI <- wild_data %>% 
+  filter(species_type=="Wild birds",
+         analysis_type_event!="Serology",
+         data_source != "Sentinel", # SENTINEL surveillance data analysed separately
+         virology_result_event== "Positive",
+         pathogenicity_event == "HPAI"
+  ) %>%
+  summarize(
+    .by=c(
+          subtype_event,
+          country_name,
+          target_list_group,
+          species_group),
+    n_hpaipos_events=n_distinct(sampling_event_id)
+  )
+
+n_HPAI_H5N5 <- sum(description_subtypesHPAI[str_detect(description_subtypesHPAI$subtype_event, "H5N5"),]$n_hpaipos_events)
+
+n_HPAI_H5N1 <- sum(description_subtypesHPAI[str_detect(description_subtypesHPAI$subtype_event, "H5N1") |  str_detect(description_subtypesHPAI$subtype_event, "H5Nx - HxN1"),]$n_hpaipos_events)
+
+n_HPAI_H5Nx <- sum(description_subtypesHPAI[description_subtypesHPAI$subtype_event == "H5Nx",]$n_hpaipos_events)
+
+#Details for LPAI subtypes-essential for detailed description
+
+description_subtypesLPAI <- wild_data %>% 
+  filter(species_type=="Wild birds",
+         analysis_type_event!="Serology",
+         data_source == "Sentinel", # SENTINEL surveillance data analysed separately
+         virology_result_event== "Positive",
+         pathogenicity_event != "HPAI"
+  ) %>%
+  summarize(
+    .by=c(
+          subtype_event,
+          country_name,
+          target_list_group,
+          species_group, 
+          pathogenicity_event),
+    n_lpaipos_events=n_distinct(sampling_event_id)
+  )
+tot_lpai_pos <- sum(description_subtypesLPAI$n_lpaipos_events)
+n_LPAI_untyped <- sum(description_subtypesLPAI[str_detect(description_subtypesLPAI$subtype_event, "Untyped"),]$n_lpaipos_events)
+
+n_LPAI_H5N1 <- sum(description_subtypesLPAI[str_detect(description_subtypesLPAI$subtype_event, "H5N1") |  str_detect(description_subtypesLPAI$subtype_event, "H5Nx - HxN1"),]$n_lpaipos_events)
+
+n_LPAI_H5Nx <- sum(description_subtypesLPAI[description_subtypesLPAI$subtype_event == "H5Nx",]$n_lpaipos_events)
+
+description_subtypesLPAI_specific <- description_subtypesLPAI %>% 
+  filter (!str_detect (subtype_event, "H5N1"))%>% 
+  filter (!str_detect (subtype_event, "Untyped")) %>% 
+  filter (subtype_event != "H5Nx")%>% 
+  filter (subtype_event != "H5Nx - HxN1")
+
+description_subtypesLPAI_specificnotzoo <- description_subtypesLPAI_specific %>% 
+  filter (!str_detect (subtype_event, "H5"))%>% 
+  filter (!str_detect (subtype_event, "H7")) %>% 
+  filter (!str_detect (subtype_event, "H9")) %>% 
+  filter (!str_detect (subtype_event, "H6"))  %>% 
+  filter (!subtype_event %in% c("HxN1", "HxN2", "HxN3", "HxN5", "HxN6"))
+
+
+#Additional summary table for further description
+description_sero <- wild_data %>% 
+  filter(species_type=="Wild birds",
+         analysis_type_event!="Virology",
+         data_source != "Sentinel", # SENTINEL surveillance data analysed separately
+         serology_result_event== "Positive"
+  ) %>%
+  summarize(
+    .by=c(
+          country_name,
+          target_list_group,
+          species_event,
+          species_group, positive_serotype_event, negative_serotype_event),
+    n_sero_events=n_distinct(sampling_event_id)
+  )
+
+description_subtypesLPAI_activesSentinel <- wild_data %>% 
+  filter(species_type=="Wild birds",
+         analysis_type_event!="Serology",
+         virology_result_event== "Positive",
+         pathogenicity_event != "HPAI"
+  ) %>%
+  mutate(
+    surveillance_type_event = case_when(
+      prog_info_event == "Sentinel" ~ "SENTINEL",
+      surveillance_type == "Active - Passive" ~ "Active",
+      .default = surveillance_type
+    )
+  ) %>%
+  arrange(sampling_event_id, surveillance_type_event) %>% 
+  distinct(sampling_event_id, .keep_all = TRUE) %>%
+  summarize(
+    .by=c(
+          surveillance_type_event, data_source, analysis_type_event, pathogenicity_event),
+    n_lpaipos_events=n_distinct(sampling_event_id)
+  )
+
+
+subtype_breakdown_raw <- wild_data %>%
+  filter(
+    species_type == "Wild birds",
+    analysis_type_event != "Serology",
+    virology_result_event == "Positive",
+    pathogenicity_event != "HPAI",
+    !is.na(subtype_event),
+    !subtype_event %in% c("Not tested", "Not defined")
+  ) %>%
+  summarize(
+    n_events = n_distinct(sampling_event_id),
+    .by = subtype_event
+  ) %>%
+  arrange(desc(n_events))
+
+```
+
+* Total positive events: `r fig14_pos_total`
+* Serology positivity: `r fig14_pct_sero_pos`% (`r fig14_sero_pos_n`/`r fig14_total_sero_tested`)
+* Virology positivity: `r fig14_pct_viro_pos`% (`r fig14_viro_pos_n`/`r fig14_total_viro_tested`)
+* Undefined subtype: `r fig14_pct_viro_undef`% (n=`r fig14_viro_undef_n`)
+* H5N1 detections: `r fig14_pct_h5n1`%  (n=`r fig14_h5n1_n`)
+* H5N5 detections: `r fig14_pct_h5n5`%  (n=`r fig14_h5n5_n`)
+* Undefined pathogenicity: n = `r fig14_undef_path_n`
+* Multiple subtypes: `r fig14_pct_multiple`% ( n = `r sum(figure_14_data_multiplesubtype$n)` )
+
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capfigure14) **Flow of analytical test results associated with sampling events reported in wild birds in EU and non-EU reporting countries in `r reporting_year`.** The diagram shows the progression of sampling events according to surveillance stream, analytical testing method used and, where applicable, the reported virus subtype and pathotype. The width of each flow is proportional to the number of sampling events, with the corresponding number of sampling events indicated in parentheses. *Data source: AIDC, the EU4Health surveillance data, SENTINEL surveillance data*.
+:::
+
+```{r figure14, fig.cap="(ref:capfigure14)", fig.width=6.5, fig.height=8.3, dpi = 1200}
+figure_list[["figure_14"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** The surveillance streams include passive, active and SENTINEL project-related surveillance. Passive surveillance includes sampling prompted by suspicion or birds found dead; active surveillance includes planned sampling of apparently healthy or hunted birds. SENTINEL surveillance is an active surveillance activity implemented through the SENTINEL project, operating across a network of nine surveillance nodes within and at the borders of Europe. This diagram includes the serology-only sampling events and their associated results.
+:::
+
+\newpage
+
+
+#### HPAIV detections in wild birds from active and passive surveillance streams
+
+<!-- Table 3 hpai -- now in Annex -->
+
+```{r table3hpai_values, include=FALSE}
+t3_hpai_total_events <- table_3_hpai_animals_data_plus %>%
+  filter(country_name=="Total"& surveillance_type_event=="Total")
+
+# Surveillance streams
+t3_hpai_active    <- table_3_hpai_animals_data_plus %>% filter(country_name=="Total" & surveillance_type_event=="Active")
+t3_hpai_passive   <- table_3_hpai_animals_data_plus %>% filter(country_name=="Total" & surveillance_type_event=="Passive")
+t3_hpai_passive_active <-  t3_hpai_active$n_events +  t3_hpai_passive$n_events
+
+t3_hpai_passive_pct   <- round(100*t3_hpai_passive$n_events/t3_hpai_passive_active ,1)
+t3_hpai_active_pct    <- round(100*t3_hpai_active$n_events/t3_hpai_passive_active ,1)
+
+# Top countries (sampling events)
+t3_hpai_top_events <- table_3_hpai_animals_data_plus %>%
+  filter(country_name!="Total", surveillance_type_event=="Total") %>%
+  arrange(desc(n_events)) %>%
+  slice_head(n=1)
+
+t3_top1_name   <- t3_hpai_top_events$country_name[1]
+t3_top1_events <- t3_hpai_top_events$n_events[1]
+t3_top1_pct    <- round(100*t3_top1_events/t3_hpai_total_events$n_events,1)
+
+
+```
+
+* Passive surveillance: `r t3_hpai_passive_pct` % of active/passive surveillance (n = `r t3_hpai_passive$n_events`)
+* Active surveillance: `r t3_hpai_active_pct` % of active/passive surveillance (n = `r t3_hpai_active$n_events`)
+
+* `r t3_top1_name` accounted for the majority of events (`r t3_top1_pct`%)
+
+\newpage
+
+<!-- Figure 15 -->
+
+```{r figure15_values, include=FALSE}
+fig15_weekly_counts_surv <- figure_15_data_all %>%
+   group_by (week_sampling) %>% 
+  mutate (ratio = n_events[surveillance_type_event == "Active"]/n_events[surveillance_type_event == "Passive"])
+
+fig15_sampling_summary <- fig15_weekly_counts_surv %>%
+  group_by(surveillance_type_event) %>%
+  summarise(
+    median = median(n_events),
+    q25 = quantile(n_events, 0.25),
+    q75 = quantile(n_events, 0.75)
+  ) 
+
+fig15_all <- fig15_weekly_counts_surv %>%
+  group_by(week_sampling)  %>%
+  mutate (weekly_total = sum(n_events))  %>%
+  ungroup ()  %>%
+  summarise(
+    median = median(weekly_total),
+    q25 = quantile(weekly_total, 0.25),
+    q75 = quantile(weekly_total, 0.75)
+  )
+
+fig15_allsurv <- paste0("median of ", fig15_all$median, 
+                                    " IQR: ", 
+                                  fig15_all$q25, "-", fig15_all$q75)
+
+
+fig15_passive  <- paste0("median of ", fig15_sampling_summary$median[fig15_sampling_summary$surveillance_type_event == "Passive"], 
+                                    " IQR: ", 
+                                  fig15_sampling_summary$q25[fig15_sampling_summary$surveillance_type_event == "Passive"], "-", fig15_sampling_summary$q75[fig15_sampling_summary$surveillance_type_event == "Passive"])
+
+
+fig15_active  <- paste0("median of ", fig15_sampling_summary$median[fig15_sampling_summary$surveillance_type_event == "Active"], 
+                                    " IQR: ", 
+                                  fig15_sampling_summary$q25[fig15_sampling_summary$surveillance_type_event == "Active"], "-", fig15_sampling_summary$q75[fig15_sampling_summary$surveillance_type_event == "Active"])
+
+fig15_weekly_counts <- figure_15_data_pos %>%
+  #mutate(week_sampling = floor_date(date_sampling, unit = "week", week_start = 1)) %>%
+  group_by(species_group_event, week_sampling) %>%
+  summarise(weekly_total = sum(n_HPAIpos_events, na.rm = TRUE), .groups = "drop") %>% 
+  group_by(week_sampling) %>% 
+  mutate (weekly_total_all = sum (weekly_total)) %>% 
+  ungroup () %>% 
+  mutate (category_prop = weekly_total/weekly_total_all*100)
+
+main_cat <- fig15_weekly_counts %>% 
+  ungroup () %>% 
+  group_by(week_sampling) %>% 
+  mutate (max_prop = max(category_prop, na.rm =T)) %>% 
+  ungroup () %>% 
+  filter (category_prop == max_prop)
+
+fig15_species_summary <- fig15_weekly_counts %>%
+  group_by(species_group_event) %>%
+  summarise(median = median(weekly_total),
+    q25 = quantile(weekly_total, 0.25),
+    q75 = quantile(weekly_total, 0.75)
+  )
+
+fig15_species_waterfowl   <- paste0("median of ",
+                                  fig15_species_summary$median[fig15_species_summary$species_group_event == "Waterfowl"], 
+                                    " IQR: ", 
+                                  fig15_species_summary$q25[fig15_species_summary$species_group_event == "Waterfowl"], "-", fig15_species_summary$q75[fig15_species_summary$species_group_event == "Waterfowl"])
+
+fig15_species_others   <- paste0("median of ",
+                                  fig15_species_summary$median[fig15_species_summary$species_group_event == "Others<sup>a</sup>"], 
+                                    " IQR: ", 
+                                  fig15_species_summary$q25[fig15_species_summary$species_group_event == "Others<sup>a</sup>"], "-", fig15_species_summary$q75[fig15_species_summary$species_group_event == "Others<sup>a</sup>"])
+
+fig15_species_seabirds   <- paste0("median of ",
+                                  fig15_species_summary$median[fig15_species_summary$species_group_event == "Colony-breeding seabirds"], 
+                                    " IQR: ", 
+                                  fig15_species_summary$q25[fig15_species_summary$species_group_event == "Colony-breeding seabirds"], "-", fig15_species_summary$q75[fig15_species_summary$species_group_event == "Colony-breeding seabirds"])
+
+fig15_species_raptors   <- paste0("median of ",
+                                  fig15_species_summary$median[fig15_species_summary$species_group_event == "Raptors"], 
+                                    " IQR: ", 
+                                  fig15_species_summary$q25[fig15_species_summary$species_group_event == "Raptors"], "-", fig15_species_summary$q75[fig15_species_summary$species_group_event == "Raptors"])
+
+```
+
+* Median no. of events and IQR:
+* All surveillance: `r fig15_allsurv`
+* Passive surveillance: `r fig15_passive` 
+* Active surveillance: `r fig15_active` 
+
+* Median and IQR no. of positives:
+* Waterfowl: `r fig15_species_waterfowl`
+* Others:`r fig15_species_others`
+* Seabirds:`r fig15_species_seabirds`
+* Raptors:`r fig15_species_raptors`
+
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capfigure15) **Weekly distribution of the number of HPAIV positive sampling events by wild bird category (A), total number of reported virological sampling events (B) and percentage of HPAIV positive sampling events by active and passive surveillance stream (C) in wild birds in EU and non-EU reporting countries in `r reporting_year`.** *Data source: AIDC and the EU4Health surveillance data*.
+:::
+
+```{r figure15, fig.cap="(ref:capfigure15)", fig.width=6.5, fig.height=8, dpi = 400}
+figure_list[["figure_15"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** SENTINEL surveillance data are excluded. The three panels share a common weekly x-axis.
+
+^a^Sampling events of a wild bird species from another species group than waterfowl, raptors and colony-breeding seabirds are classified as “Others”.
+:::
+
+<!-- Map 8 -->
+
+```{r map8_values, include=FALSE}
+# Filter out regions with zero sampling to avoid -1 values
+map8_possampled <- map_8_sf %>% filter(n_hpai_pos_events > 0) %>%
+  nrow()
+
+map8_possampled_countries <- map_8_sf %>% filter(n_hpai_pos_events > 0) 
+map8_possampled_countries <-  n_distinct(map8_possampled_countries$CNTR_CODE)
+
+
+```
+
+* `r map8_possampled_countries` countries with HPAIV detection, across `r map8_possampled` NUTS 3 regions
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capmap8) **Spatial distribution of number (left panel) and percentage (right panel) of HPAIV positive in reported sampling events in wild birds, by NUTS 3 region in EU and non-EU reporting countries in `r reporting_year`.** SENTINEL programme nodes are displayed as stars followed by the node number, with the associated information in parentheses. *Data source: AIDC, the EU4Health surveillance data, SENTINEL surveillance data*.
+:::
+
+```{r map8, fig.cap="(ref:capmap8)",fig.width=13, fig.height=7.5, dpi = 400}
+figure_list[["map_8"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** SENTINEL surveillance is an active surveillance stream implemented through the SENTINEL project, operating across a network of nine surveillance nodes within and at the borders of Europe. Choropleth values exclude SENTINEL surveillance data. Values are presented as absolute counts. Grey indicates regions with no data or no reported virological sampling events, while white identifies countries outside the reporting coverage. The number of positive sampling events are not directly comparable between countries because surveillance objectives, target populations and reporting completeness differ substantially among reporting countries.
+:::
+
+\newpage
+
+<!-- Figure 16 -->
+
+
+```{r figure16_values, include=FALSE}
+# 1. Calculate breakdown by species group
+wb_groupspos <- wild_data %>%
+  filter(species_type == "Wild birds" & pathogenicity_event == "HPAI") %>%
+  summarise(
+    n_birds = n_distinct(sampling_event_id),
+    n_species = n_distinct(scientific_name[str_detect(scientific_name, " ")]),
+    n_speciesnogenus = n_distinct(scientific_name[str_detect(scientific_name, " ") & !str_detect(scientific_name, "spp.")]),
+    .by = species_group
+  ) %>%
+  mutate(perc = round((n_birds / sum(n_birds)) * 100, 1))
+
+# 2. Calculate overall totals
+fig16_totalspecies <- sum(wb_groupspos$n_species)
+fig16_totalspeciesnogenus <- sum(wb_groupspos$n_speciesnogenus)
+fig16_totalbirds   <- sum(wb_groupspos$n_birds)
+
+```
+
+* Total species reported: `r fig16_totalspecies` (including genus)
+* Total species reported: `r fig16_totalspeciesnogenus` (only species level identification)
+* Total birds sampled: `r fig16_totalbirds`
+
+
+
+
+```{r figure16a, fig.width=6.5, fig.height=7.5, dpi = 400}
+figure_list[["figure_16_a"]]
+```
+
+\newpage
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capfigure16) **Number of reported HPAIV-detected sampling events in wild bird species by wild bird category and group in EU and non-EU reporting countries in `r reporting_year`.** Group 1 species are shown in (A); Non-group 1 species in (B). Horizontal bars show the number of reported HPAIV positive sampling events by species, ranked by the number of positive events. The total number of sampling events per each species is shown in parenthesis. Species are identified by their common and scientific names, and colours denote the main wild bird category. *Data source: AIDC and the EU4Health surveillance data*.
+:::
+
+```{r figure16b, fig.cap="(ref:capfigure16)", fig.width=7, fig.height= 8.5, dpi = 400}
+figure_list[["figure_16_b"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** SENTINEL surveillance data are excluded. Group 1 species are species high on the priority list of wild bird species most relevant for the early warning of HPAI, they are frequently encountered in agricultural landscapes, where they can be found in close proximity to poultry farms. This group consists of swans, geese, ducks, waders and gulls, species that are often found in large foraging and/or roosting flocks. Non-group species 1 are all wild birds species not included in Group 1 (Reinard et al., 2024).
+
+^a^Sampling events of a wild bird species from another species group than waterfowl and colony-breeding seabirds are classified as “Others”.
+:::
+
+#### Non-HPAIV detections in wild birds from active and passive surveillance streams
+
+<!-- Figure 17 -->
+
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capfigure17) **Weekly distribution of the number of non-HPAIV positive sampling events by wild bird category (A), total number of reported virological sampling events (B) and percentage of non-HPAIV positive sampling events by active and passive surveillance stream (C) in wild birds in EU and non-EU reporting countries in `r reporting_year`.** *Data source: AIDC and the EU4Health surveillance data*.
+:::
+
+```{r figure17, fig.cap="(ref:capfigure17)", fig.width=6.5, fig.height=8, dpi = 400}
+figure_list[["figure_17"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** SENTINEL surveillance data are excluded. The three panels share a common weekly x-axis.
+
+^a^Sampling events of a wild bird species from another species group than waterfowl, raptors and colony-breeding seabirds are classified as “Others”.
+:::
+
+<!-- Map 9 -->
+
+```{r map9_values, include=FALSE}
+# Filter out regions with zero sampling to avoid -1 values
+map9_possampled <- map_9_sf %>% filter(n_lpaiU_pos_events > 0) %>%
+  nrow()
+
+map9_possampled_countries <- map_9_sf %>% filter(n_lpaiU_pos_events > 0) 
+map9_possampled_countriesMorethan5 <- map_9_sf %>% filter(n_lpaiU_pos_events > 5) 
+map9_possampled_countries <-  n_distinct(map9_possampled_countries$CNTR_CODE)
+```
+
+* `r map9_possampled` sampled NUTS of `r map9_possampled_countries` Countries. 
+* list of countries with lpai detections: `r unique(map9_possampled_countriesMorethan5$CNTR_CODE)`
+
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capmap9) **Spatial distribution of number (left panel) and percentage (right panel) of non-HPAIV positive sampling events in wild birds, by NUTS 3 region in EU and non-EU reporting countries in `r reporting_year`.** SENTINEL programme nodes are displayed as stars followed by the node number, with the associated information in parentheses. *Data source: AIDC, the EU4Health surveillance data, SENTINEL surveillance data*.
+:::
+
+```{r map9, fig.cap="(ref:capmap9)", fig.width=13, fig.height=6, dpi = 400}
+figure_list[["map_9"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Choropleth values exclude the SENTINEL surveillance data. Values are presented as absolute counts. Grey indicates regions with no data or no reported virological sampling events, while white identifies countries outside the reporting coverage. The number of positive sampling events are not directly comparable between countries because surveillance objectives, target populations and reporting completeness differ substantially among reporting countries.
+:::
+
+#### AIV detections in wild birds from the SENTINEL project
+
+<!-- Figure 18 -->
+
+```{r figure18_values, include=FALSE}
+
+# 1. Total Events & Top Nodes (Using figure_18_data for the full dataset)
+# Make sure "node_name" is in figure_18_data; otherwise adjust the column name
+sentinel_total_events <- nrow(figure_18_data) 
+
+# 2. Positivity 
+sentinel_pos_total_pct <- round((sum(figure_18_data$AIV_test_result %in% c("AI-seropositive", "AIV detected", "AI-seropositive\nand AIV detected")) / sentinel_total_events * 100), 1)
+
+# Serology 
+sentinel_total_sero_tested <- sum(grepl("Serology", figure_18_data$analysis_type_event), na.rm = TRUE)
+sentinel_sero_pos_n <- sum(figure_18_data$AIV_test_result %in% c("AI-seropositive", "AI-seropositive\nand AIV detected"), na.rm = TRUE) 
+sentinel_pct_sero_pos <- format(round((sentinel_sero_pos_n / sentinel_total_sero_tested) * 100, 1), nsmall = 1)
+
+# Virology
+sentinel_total_viro_tested <- sum(grepl("Virology", figure_18_data$analysis_type_event), na.rm = TRUE)
+sentinel_viro_pos_n <- sum(figure_18_data$AIV_test_result %in% c("AIV detected", "AI-seropositive\nand AIV detected"), na.rm = TRUE) 
+sentinel_pct_viro_pos <- format(round((sentinel_viro_pos_n / sentinel_total_viro_tested) * 100, 1), nsmall = 1)
+
+sentinel_pct_viro_all_source <- format(round((sentinel_viro_pos_n / fig14_viro_pos_n) * 100, 1), nsmall = 1)
+
+# 3. Subtypes 
+sentinel_viro_pos_df <- figure_18_data_bis %>% 
+  filter(AIV_test_result == "AIV detected") %>% 
+  mutate (many = case_when (str_detect(Simplified_subptype_event, "multi") ~ 1,
+                            str_detect(Simplified_subptype_event, "and others") ~ 1,
+                            .default = 0))
+
+sentinel_viro_undef_n <- sum(sentinel_viro_pos_df$Simplified_subptype_event %in% c("A(Hx)", "Not tested"), na.rm = TRUE)
+sentinel_viro_many <- sum(sentinel_viro_pos_df$many == 1, na.rm = TRUE)
+sentinel_pct_viro_undef <- format(round((sentinel_viro_undef_n / sentinel_viro_pos_n) * 100, 1), nsmall = 1)
+sentinel_pct_viro_many <- format(round((sentinel_viro_many / sentinel_viro_pos_n) * 100, 1), nsmall = 1)
+# 4. Pathogenicity
+sentinel_hpai_n <- sum(sentinel_viro_pos_df$pathogenicity_event == "HP", na.rm = TRUE)
+sentinel_lpai_n <- sum(sentinel_viro_pos_df$pathogenicity_event == "LP", na.rm = TRUE)
+sentinel_undef_path_n <- sum(sentinel_viro_pos_df$pathogenicity_event %in% c("Not tested", NA), na.rm = TRUE)
+sentinel_pct_undef_path <- format (round ((sentinel_undef_path_n/sentinel_viro_pos_n) * 100, 1), nsmall = 1)
+
+sentinel_nH5N1 <-  sum(sentinel_viro_pos_df$Simplified_subptype_event %in% c("A(H5N1)", "A(H5N1) and others"), na.rm = TRUE)
+sentinel_pct_nH5N1  <- format (round ((sentinel_nH5N1 /(sentinel_viro_pos_n-sentinel_viro_undef_n)) * 100, 1), nsmall = 1)
+
+```
+
+ 
+*  % Sentinel viro positives all viro sources : `r sentinel_pct_viro_all_source`% 
+* Serology positivity: `r sentinel_pct_sero_pos`% (`r sentinel_sero_pos_n`/`r sentinel_total_sero_tested`)
+* Virology positivity: `r sentinel_pct_viro_pos`% (`r sentinel_viro_pos_n`/`r sentinel_total_viro_tested`)
+
+* Undefined subtype: `r sentinel_pct_viro_undef`% (n= `r sentinel_viro_undef_n`)
+* Multiple subtype: `r sentinel_pct_viro_many`% (n= `r sentinel_viro_many`)
+* Undefined pathogenicity: `r sentinel_pct_undef_path ` (n=`r sentinel_undef_path_n`)
+* H5N1 (include if also other H found) among available information: `r sentinel_pct_nH5N1` (`r sentinel_nH5N1`/`r sentinel_viro_pos_n-sentinel_viro_undef_n` )
+
+
+<br>
+
+<!-- Figure 19 -->
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capfigure19) **Weekly distribution of sampling events from the SENTINEL project in `r reporting_year`.** Parallel ridgeline panels show the temporal distribution of all sampling events, AIV positive sampling events and HPAIV positive sampling events for each SENTINEL node. The final row presents totals across all nodes. *Data source: SENTINEL surveillance data*.
+:::
+
+```{r figure19, fig.cap="(ref:capfigure19)", fig.width=7, fig.height=8, dpi = 400}
+figure_list[["figure_19"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Rows represent SENTINEL nodes and share a common weekly x-axis. Scales differ between nodes.
+:::
+
+<!-- Figure 20 -->
+
+
+```{r figure20_values, include=FALSE}
+
+Tot_species_AIV <- wild_data %>%  
+  filter(species_type == "Wild birds") %>%
+  filter(species_type=="Wild birds",
+         analysis_type_event!="Serology",
+         data_source == "Sentinel" # SENTINEL surveillance data analysed separately
+         
+  ) %>% 
+  summarize(
+    .by= c(
+           scientific_name,
+           target_list_group),
+    n_events= n_distinct(sampling_event_id),
+    n_hpai_pos_events=n_distinct(sampling_event_id[virology_result_event=="Positive"])
+
+    ) %>%  filter( str_detect (scientific_name, " "))
+
+
+```
+
+* Number of different species/ genus tested with virology: `r nrow(Tot_species_AIV)`
+* Number of different species/ genus tested with virology from Group 1: `r nrow(Tot_species_AIV[!is.na(Tot_species_AIV$target_list_group), ])`
+* Percentage of group1 among all different species (include taxonomy only defined at the genus level): `r nrow(Tot_species_AIV[!is.na(Tot_species_AIV$target_list_group), ])/nrow(Tot_species_AIV)*100`%
+
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capfigure20) **Number of HPAIV-detected sampling events from the SENTINEL project in wild bird species by wild bird category and group in EU and non-EU reporting countries in `r reporting_year`.** Group 1 species are shown in (A), Non-group 1 species in (B). Horizontal bars show the number of HPAIV positive sampling events by species, ranked by the number of positive events. The total number of sampling events by species is in parenthesis. Species are identified by common and scientific names and colors identify the main wild bird category. *Data source: SENTINEL surveillance data.*
+:::
+
+```{r figure20, fig.cap="(ref:capfigure20)", fig.width=7, fig.height= 7, dpi = 400}
+figure_list[["figure_20"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Group 1 species are species high on the priority list of wild bird species most relevant for the early warning of HPAI, they are frequently encountered in agricultural landscapes, where they can be found in close proximity to poultry farms. This group consists of swans, geese, ducks, waders and gulls, species that are often found in large foraging and/or roosting flocks. Non-group species 1 are all wild birds species not included in Group 1 (Reinard et al., 2024).
+
+^a^Sampling events of a wild bird species from another species group than waterfowl and colony-breeding seabirds are classified as “Others”.
+:::
+
+#### Serological results in wild birds
+
+
+
+## Avian influenza surveillance in non-human mammals
+
+### Sampling activities in non-human mammals
+
+<!-- Table 4 - In annexes --> 
+
+```{r table4_values, include=FALSE}
+
+# Total no. of sampling events, mammals tested and countries reporting
+table4_total_events <- sum(table_4_data$n_events, na.rm = TRUE)
+table4_total_mammals <- sum(table_4_data$n_mammals, na.rm = TRUE)
+table4_total_countries <- n_distinct(table_4_data$country_name)
+
+# Species types (Wild vs Domestic)
+table4_wild_events <- sum(table_4_data$n_events[table_4_data$species_type == "Wild"], na.rm = TRUE)
+
+table4_wild_combined <- paste0("(", table4_wild_events, ", ", 
+                               format(round((table4_wild_events / table4_total_events) * 100, 1), nsmall = 1), 
+                               "%)")
+
+table4_domestic_events <- sum(table_4_data$n_events[table_4_data$species_type == "Domestic"], na.rm = TRUE)
+table4_domestic_combined <- paste0("(", table4_domestic_events,", ", 
+                                   format(round((table4_domestic_events / table4_total_events) * 100, 1), nsmall = 1), 
+                                   "%)")
+
+# main analytical method types
+table4_virology_alone <- sum(table_4_data$n_events[table_4_data$analysis_type_event == "Virology"], na.rm = TRUE)
+table4_viro_alone_combined <- paste0("(", table4_virology_alone, ", ", 
+                                     format(round((table4_virology_alone / table4_total_events) * 100, 1), nsmall = 1), 
+                                     "%)")
+
+table4_sero_viro <- sum(table_4_data$n_events[table_4_data$analysis_type_event == "Serology and\nvirology"], na.rm = TRUE)
+table4_sero_viro_combined <- paste0("(", table4_sero_viro, ", ", 
+                                    format(round((table4_sero_viro / table4_total_events) * 100, 1), nsmall = 1), 
+                                    "%)")
+
+table4_virology_any <- table4_virology_alone + table4_sero_viro
+table4_viro_any_combined <- paste0("(", table4_virology_any, ", ", 
+                                   format(round((table4_virology_any / table4_total_events) * 100, 1), nsmall = 1), 
+                                   "%)")
+
+# Sampling strategies by country - animals per event
+country_strategies <- table_4_data %>%
+  group_by(country_name) %>%
+  summarise(
+    total_mammals = sum(n_mammals, na.rm = TRUE),
+    total_events = sum(n_events, na.rm = TRUE),
+    avg_per_event = total_mammals / total_events,
+    .groups = "drop"
+  )
+
+countries_high_avg <- country_strategies %>%
+  filter(avg_per_event >= 1.5) %>%
+  pull(country_name) %>%
+  knitr::combine_words()
+
+country_max_animalpersamplingevent  <- table_4_data %>%
+  mutate (proportion =  n_mammals / n_events) %>% 
+  group_by(country_name) %>%
+  summarise(
+    max_prop = max(n_mammals / n_events, na.rm = TRUE),
+    .groups = "drop"
+  ) %>%
+  arrange(desc(max_prop)) %>%
+  slice(1) %>%
+  pull(max_prop)
+
+```
+
+* Total no. of sampling events (all) : `r table4_total_events` <br>
+* Total no. of mammals sampled:`r table4_total_mammals`<br>
+* Total no. of RCs: `r table4_total_countries`<br>
+
+* No. (%) reported sampling events in wild mammals: `r table4_wild_combined`<br>
+* No. (%) reported sampling events in domestic mammals: `r table4_domestic_combined`<br>
+
+* No. (%) reported sampling events - virology: `r table4_viro_alone_combined`<br>
+* No. (%) reported sampling events - serology: `r table4_sero_viro_combined`<br>
+* No. (%) reported sampling events - serology AND virology: `r table4_viro_any_combined`<br>
+* No. (%) reported sampling events in Germany - virology: `r round((sum(table_4_data[table_4_data$country_name == "Germany" & table_4_data$analysis_type_event!= "Serology ", ]$n_events)/ table4_virology_any)*100, 2)`<br>
+
+* Countries mean animals per sampling events: `r round (mean (country_strategies$avg_per_event), 2)`<br>
+IQR (`r round (quantile(country_strategies$avg_per_event, 0.25, na.rm = TRUE), 2)`: `r round (quantile(country_strategies$avg_per_event, 0.75, na.rm = TRUE), 2)`)
+
+
+* Countries w/average >1.5: `r countries_high_avg`<br>
+* Countries list of high average: `r paste0(round(country_strategies[country_strategies$avg_per_event> 1.5, ]$avg_per_event,2), collapse =',' )` <br>
+
+* Maximum number of animal per sampling event: `r country_max_animalpersamplingevent` <br>
+
+
+<!-- Figure 21 -->
+
+```{r figure21_values, include=FALSE}
+fig21_countries_all_year_n <- figure_21_data %>%
+  group_by(country_name) %>%
+  summarise(months_reported = n_distinct(month_sampling), .groups = "drop") %>%
+  filter(months_reported == 12) %>%
+  nrow()
+fig21_total_countries <- n_distinct(figure_21_data$country_name)
+```
+
+* Countries reporting sampling events ALL YEAR/all countries: (`r fig21_countries_all_year_n`/`r fig21_total_countries`)
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capfigure21) **Monthly distribution of reported sampling events in non-human mammals by reporting country and analytical testing method in EU and non-EU reporting countries in `r reporting_year`.** Each panel represents one reporting country. Bars show the monthly number of sampling events coloured by the analytical testing method used. *Data source: AIDC and the EU4Health surveillance data.*
+:::
+
+```{r figure21, fig.cap="(ref:capfigure21)", fig.width=6.5, fig.height= 7.5, dpi = 400}
+figure_list[["figure_21"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Surveillance activities are conducted and reported under different funding programs, amongst which not all activities are reported to EFSA by all reporting countries. Numbers are not directly comparable between countries because surveillance objectives, target populations and reporting completeness differ substantially among reporting countries.  Scales differ between RCs.
+:::
+
+
+<!-- Figure 22 -- in annex -->
+
+
+
+<!-- Map 11 -->
+
+```{r map11_values, include=FALSE}
+total_nuts3_reporting_countries <- nrow(map_11_domestic_sf)
+
+# Calculate the number of NUTS 3 regions with at least 1 domestic mammal sampling event
+map11_domestic_regions <- map_11_domestic_sf %>%
+  filter(n_events > 0) %>%
+  nrow()
+map11_domestic_pct <- format(round((map11_domestic_regions / total_nuts3_reporting_countries) * 100, 1), nsmall = 1)
+
+# Calculate the number of NUTS 3 regions with at least 1 wild mammal sampling event
+map11_wild_regions <- map_11_wild_sf %>%
+  filter(n_events > 0) %>%
+  nrow()
+map11_wild_pct <- format(round((map11_wild_regions / total_nuts3_reporting_countries) * 100, 1), nsmall = 1)
+```
+
+
+* No. of NUTS 3 region reporting (Domestic): `r map11_domestic_regions` (`r map11_domestic_pct` %)
+* No. of NUTS 3 region reporting (Domestic): `r map11_wild_regions` (`r map11_wild_pct` %)
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capmap11) **Spatial distribution of reported sampling events in non-human mammals in EU and non-EU reporting countries in `r reporting_year`.** Panels show the total number of reported sampling events in domestic (left) and wild (right) non-human mammals by NUTS 3 region. *Data source: AIDC and the EU4Health surveillance data.*
+:::
+
+```{r map11, fig.cap="(ref:capmap11)", fig.width=13, fig.height=7.5, dpi = 400 }
+figure_list[["map_11"]] 
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Grey indicates regions with no reported data or no reported sampling events, while white denotes regions outside the reporting coverage.
+:::
+
+### Analytical test results in non-human mammals
+
+<!-- Figure 23 -->
+
+```{r figure23_values, include=FALSE}
+
+fig23_total_events <- nrow(figure_23_data)
+
+# Passive surveillance
+fig23_n_passive <- sum(figure_23_data$surveillance_type_event == "Passive", na.rm = TRUE)
+fig23_pct_passive <- format(round((fig23_n_passive / fig23_total_events) * 100, 1), nsmall = 1)
+
+fig23_n_pass_viro_only <- sum(figure_23_data$surveillance_type_event == "Passive" & figure_23_data$analysis_type_event == "Virology", na.rm = TRUE)
+fig23_pct_pass_viro_only <- format(round((fig23_n_pass_viro_only / fig23_n_passive) * 100, 1), nsmall = 1)
+
+# Active surveillance stats
+fig23_n_active <- sum(figure_23_data$surveillance_type_event == "Active", na.rm = TRUE)
+fig23_n_act_sero <- sum(figure_23_data$surveillance_type_event == "Active" & grepl("erology", figure_23_data$analysis_type_event), na.rm = TRUE)
+fig23_n_act_viro <- sum(figure_23_data$surveillance_type_event == "Active" & grepl("irology", figure_23_data$analysis_type_event), na.rm = TRUE)
+fig23_pct_act_sero <- format(round((fig23_n_act_sero / fig23_n_active) * 100, 1), nsmall = 1)
+fig23_pct_act_viro <- format(round((fig23_n_act_viro / fig23_n_active) * 100, 1), nsmall = 1)
+
+fig23_n_act_viro_only <- sum(figure_23_data$surveillance_type_event == "Active" & figure_23_data$analysis_type_event == "Virology", na.rm = TRUE)
+fig23_pct_act_viro_only <- format(round((fig23_n_act_viro_only / fig23_n_active) * 100, 1), nsmall = 1)
+
+# Positive results counts
+fig23_pos_total <- sum(figure_23_data$AIV_test_result != "Negative", na.rm = TRUE)
+fig23_sero_only_pos <- sum(figure_23_data$AIV_test_result == "AI-seropositive", na.rm = TRUE)
+fig23_viro_only_pos <- sum(figure_23_data$AIV_test_result == "AIV detected", na.rm = TRUE)
+fig23_both_pos <- sum(figure_23_data$AIV_test_result == "AI-seropositive\nand AIV detected", na.rm = TRUE)
+
+# Proportion of seropositive vs virology positive
+fig23_total_sero_tested <- sum(grepl("Serology", figure_23_data$analysis_type_event), na.rm = TRUE)
+fig23_total_sero_pos <- fig23_sero_only_pos + fig23_both_pos
+fig23_pct_sero_pos <- format(round((fig23_total_sero_pos / fig23_total_sero_tested) * 100, 1), nsmall = 1)
+fig23_sero_pos_combined <- paste0("(", fig23_pct_sero_pos, "%, ", fig23_total_sero_pos, "/", fig23_total_sero_tested, ")")
+
+fig23_total_viro_tested <- sum(grepl("Virology", figure_23_data$analysis_type_event), na.rm = TRUE)
+fig23_total_viro_pos <- fig23_viro_only_pos + fig23_both_pos
+fig23_pct_viro_pos <- format(round((fig23_total_viro_pos / fig23_total_viro_tested) * 100, 1), nsmall = 1)
+fig23_viro_pos_combined <- paste0("(", fig23_pct_viro_pos, "%, ", fig23_total_viro_pos, "/", fig23_total_viro_tested, ")")
+
+```
+
+* No. of positive results: `r fig23_pos_total`
+* No. of sero-positive: `r fig23_sero_only_pos`
+* No. of AIV positive: `r fig23_viro_only_pos`
+* No. of sero-positive AND AIV: `r fig23_both_pos`
+
+* Prop. seropositive amongst serology: `r fig23_sero_pos_combined`
+* Prop AIV amongst virology: `r fig23_viro_pos_combined`
+
+* Percentage of passive sampling events: `r fig23_pct_passive`
+* % of passive - by virology only: `r fig23_pct_pass_viro_only` (n = `r fig23_n_pass_viro_only`)
+* % of active - by virology only : `r fig23_pct_act_viro_only` (n = `r fig23_n_act_viro_only`)
+* % of active - by serology : `r fig23_pct_act_sero`
+* % of active - by virology : `r fig23_pct_act_viro`
+
+
+
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capfigure23) **Flow of analytical test results associated with sampling events reported in non-human mammals in EU and non-EU reporting countries in `r reporting_year`.** The diagram shows the progression of reported sampling events according to species type, surveillance stream, analytical testing method used and, where applicable, the reported virus subtype and pathotype. The width of each flow is proportional to the number of sampling events, with the corresponding number of sampling events indicated in parentheses. *Data source: AIDC and the EU4Health surveillance data.*
+:::
+
+
+```{r figure23, fig.cap="(ref:capfigure23)", fig.width=6.5, fig.height=6, dpi = 800}
+figure_list[["figure_23"]] 
+```
+
+\newpage
+
+
+#### Serological results in non-human mammals
+
+
+<!-- Figure 24 -->
+
+```{r figure24_values, include=FALSE}
+# 1. Weekly total serological events across all weeks
+fig24_weekly_totals <- figure_24_panel1_data %>%
+  group_by(week_sampling) %>%
+  summarise(total_weekly_events = sum(n_events, na.rm = TRUE),
+            total_positive_events = sum(n_positive_events, na.rm = TRUE),
+            .groups = "drop")
+
+# Calculate Average and Interquartile Range (Q1 to Q3)
+fig24_mean_weekly <- round(mean(fig24_weekly_totals$total_weekly_events, na.rm = TRUE), 0)
+fig24_q1_weekly <- round(quantile(fig24_weekly_totals$total_weekly_events, 0.25, na.rm = TRUE), 0)
+fig24_q3_weekly <- round(quantile(fig24_weekly_totals$total_weekly_events, 0.75, na.rm = TRUE), 0)
+
+# 2. Seropositive events by surveillance type (Active vs Passive)
+fig24_pos_by_surv <- figure_24_panel1_data %>%
+  mutate(surv_type = if_else(grepl("Active", surveillance_species_combo), "Active", "Passive")) %>%
+  group_by(surv_type) %>%
+  summarise(pos_events = sum(n_positive_events, na.rm = TRUE), .groups = "drop")
+
+fig24_active_pos <- fig24_pos_by_surv %>% filter(surv_type == "Active") %>% pull(pos_events)
+fig24_total_pos <- sum(fig24_pos_by_surv$pos_events, na.rm = TRUE)
+
+fig24_active_pos_pct <- format(round((fig24_active_pos / fig24_total_pos) * 100, 1), nsmall = 1)
+fig24_active_pos_combined <- paste0("(", fig24_active_pos_pct, "%, ", fig24_active_pos, "/", fig24_total_pos, ")")
+
+```
+
+* check annex figure 20 for serotype per species per country summary description of the results
+* IQR of weekly number of reported serological sampling events between `r fig24_q1_weekly` and `r fig24_q3_weekly`
+* No. of AI-seropositive events under active surveillance: `r fig24_active_pos_combined`
+
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capfigure24) **Temporal distribution of reported serological sampling events and AI-seropositive sampling events by species in non-human mammals in EU and non-EU reporting countries in `r reporting_year`.** The upper panel shows the weekly number of reported serological sampling events, by species type and surveillance stream. Stars indicate weeks with at least one AI-seropositive sampling event. The lower panels show AI-seropositive sampling events by species and surveillance stream, with the total number of reported serological sampling events in parentheses. *Data source: AIDC and the EU4Health surveillance data.*
+:::
+
+```{r figure24, fig.cap="(ref:capfigure24)", fig.width=6.5, fig.height=7, dpi = 400}
+figure_list[["figure_24"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Species are identified by common and scientific names.
+:::
+
+
+<!-- Map 12 -->
+
+```{r map12_values, include=FALSE}
+# 1. Total NUTS 3 regions with serological sampling activity
+map12_sampled_regions <- map_12_sf %>%
+  filter(n_events > 0) %>%
+  nrow()
+
+# 2. Total NUTS 3 regions with at least one positive serology event
+map12_pos_regions <- map_12_sf %>%
+  filter(n_pos_events > 0) %>%
+  nrow()
+
+# 3. Percentage of sampled regions with positive events
+map12_pct_pos_regions <- format(round((map12_pos_regions / map12_sampled_regions) * 100, 1), nsmall = 1)
+
+# 4. Minimum and maximum sampling events per region
+map12_min_events <- map_12_sf %>% filter(n_events > 0) %>% pull(n_events) %>% min(na.rm = TRUE)
+map12_max_events <- map_12_sf %>% filter(n_events > 0) %>% pull(n_events) %>% max(na.rm = TRUE)
+```
+
+* No. of sampled NUTS (serology): `r map12_sampled_regions` 
+* Range of sampling events per region:`r map12_min_events` to `r map12_max_events`
+* Percentage of positive regions including at least 1 AI-seropositive: `r map12_pct_pos_regions` ( n = `r map12_pos_regions`)
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capmap12) **Spatial distribution of the total number of reported serological sampling events (left panel) and number of AI-seropositive sampling events (right panel) in non-human mammals, by NUTS 3 region of EU and non-EU reporting countries in `r reporting_year`.** *Data source: AIDC and the EU4Health surveillance data.*
+:::
+
+```{r map12, fig.cap="(ref:capmap12)", fig.width=13, fig.height=7, dpi = 400}
+figure_list[["map_12"]] 
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Grey indicates regions with no reported data or no reported serological sampling events, while white denotes regions outside the reporting coverage.
+:::
+
+
+<!-- Figure 25  -- in annex -->
+
+
+#### AIV detections in non-human mammals
+
+
+<!-- Figure 26 -->
+
+```{r figure26_values, include=FALSE}
+# 1. Weekly total virological events across all weeks
+fig26_weekly_totals <- figure_26_panel1_data %>%
+  group_by(week_sampling) %>%
+  summarise(total_weekly_events = sum(n_events, na.rm = TRUE),
+            total_positive_events = sum(n_positive_events, na.rm = TRUE),
+            .groups = "drop")
+
+# Calculate Average and Interquartile Range (Q1 to Q3)
+fig26_mean_weekly <- round(mean(fig26_weekly_totals$total_weekly_events, na.rm = TRUE), 0)
+fig26_q1_weekly <- round(quantile(fig26_weekly_totals$total_weekly_events, 0.25, na.rm = TRUE), 0)
+fig26_q3_weekly <- round(quantile(fig26_weekly_totals$total_weekly_events, 0.75, na.rm = TRUE), 0)
+
+# 2. AIV-positive events by surveillance type (Active vs Passive)
+fig26_pos_by_surv <- figure_26_panel1_data %>%
+  mutate(surv_type = if_else(grepl("Active", surveillance_species_combo), "Active", "Passive")) %>%
+  group_by(surv_type) %>%
+  summarise(pos_events = sum(n_positive_events, na.rm = TRUE), .groups = "drop")
+
+# Extract Passive surveillance stats for the text
+fig26_pass_pos <- fig26_pos_by_surv %>% filter(surv_type == "Passive") %>% pull(pos_events)
+fig26_total_pos <- sum(fig26_pos_by_surv$pos_events, na.rm = TRUE)
+fig26_pass_pos_pct <- format(round((fig26_pass_pos / fig26_total_pos) * 100, 1), nsmall = 1)
+fig26_pass_pos_combined <- paste0("(", fig26_pass_pos_pct, "%, ", fig26_pass_pos, "/", fig26_total_pos, ")")
+
+
+```
+
+* Check annex figure 21 for subtype and pathotype results per species per country summary description of the results
+* Avg virological sampling events: `r fig26_mean_weekly` (IQR: `r fig26_q1_weekly` - `r fig26_q3_weekly`)
+* Passive surveillance streams with AIV positive sampling events:`r fig26_pass_pos_combined`
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capfigure26) **Temporal distribution of reported virological sampling events and of AIV positive sampling events by species in non-human mammals in EU and non-EU reporting countries in `r reporting_year`.** The upper panel shows the weekly number of reported virological sampling events, by species type and surveillance stream. Stars indicate weeks with at least one AIV positive sampling event. The lower panels show AIV-detected sampling events by species and surveillance stream, with the total number of reported virological sampling events in parentheses. *Data source: AIDC and the EU4Health surveillance data.*
+:::
+
+```{r figure26, fig.cap="(ref:capfigure26)", fig.width=6.5, fig.height=6.5, dpi = 400}
+figure_list[["figure_26"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Species are identified by common and scientific names.
+:::
+
+<!-- Map 13 -->
+
+```{r map13_values, include=FALSE}
+# 1. Total NUTS 3 regions with virological sampling activity
+map13_sampled_regions <- map_13_sf %>%
+  filter(n_events > 0) %>%
+  nrow()
+
+# 2. Total NUTS 3 regions with at least one positive virology event
+map13_pos_regions <- map_13_sf %>%
+  filter(n_pos_events > 0) %>%
+  nrow()
+
+# 3. Percentage of sampled regions with positive events
+map13_pct_pos_regions <- format(round((map13_pos_regions / map13_sampled_regions) * 100, 1), nsmall = 1)
+
+# 4. Minimum and maximum sampling events per region
+map13_min_events <- map_13_sf %>% filter(n_events > 0) %>% pull(n_events) %>% min(na.rm = TRUE)
+map13_max_events <- map_13_sf %>% filter(n_events > 0) %>% pull(n_events) %>% max(na.rm = TRUE)
+```
+
+* No. of sampled NUT3 regions (Virology): `r map13_sampled_regions` with full range of events (min- max per NUTS):`r map13_min_events` and `r map13_max_events` 
+* AIV positive regions:`r map13_pct_pos_regions` %
+
+::: {custom-style="EFSA_Figure title"}
+(ref:capmap13) **Spatial distribution of the total number of virological reported sampling events (left panel) and number of AIV positive sampling events (right panel) in non-human mammals, by NUTS 3 region of EU and non-EU reporting countries in `r reporting_year`.** *Data source: AIDC and the EU4Health surveillance data.*
+:::
+
+```{r map13, fig.cap="(ref:capmap13)", fig.width=13, fig.height=7, dpi = 400}
+figure_list[["map_13"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Grey indicates regions with no reported data or no reported virological sampling events, while white denotes regions outside the reporting coverage.
+:::
+
+<!-- Figure 27 -- in annex -->
+
+
+
+# Conclusion
+
+## General considerations and interpretation of the surveillance data
+
+
+## Domestic birds
+
+## Wild birds
+
+## Non-human mammals
+
+## Final considerations and conclusion
+
+
+# Abbreviations
+
+
+# Acknowledgements
+
+EFSA wishes to thank the following for the support provided to this scientific output: X ; the Member State representatives for the review; X the peer review. EFSA wishes to thank all European competent institutions, Member State bodies and other organisations that provided data for this scientific output.
+
+# Requestor
+
+European Commission
+
+# Question number
+
+# Copyright for non-EFSA content
+
+# Map disclaimer
+
+\newpage
+
+
+
+
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+# Annex {.unnumbered}
+
+<!-- ::: {custom-style="EFSA_Annex title"} -->
+<!-- Supplementary figures -->
+<!-- ::: -->
+
+## Avian influenza surveillance activities 
+
+
+<!-- Figure A2 -->
+
+```{r figureA2, fig.width=6.5, fig.height= 6, dpi = 400}
+figure_list[["figure_A2"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Number of reported avian influenza surveillance activities by country and animal population in EU and non-EU reporting countries in `r reporting_year`.** The left panel shows the total number of samples and the right panel shows the total number of animals reported by each country. Horizontal bars are divided according to the main animal population targeted by surveillance. Numbers displayed represent the cumulative totals reported by each country. *Data source: AIDC, the EU4Health surveillance data and SENTINEL surveillance data.*
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Reporting countries are grouped into European Union Member States (EU) and non-EU countries (Non-EU) and are listed alphabetically within each group.
+:::
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+<!-- Figure A3 -->
+
+```{r figureA3domestic, fig.width=6.5, fig.height=7.1, dpi = 400}
+figure_list[["figure_A3_domestic"]]
+```
+
+```{r figureA3wild,fig.width=6.5, fig.height=7.1, dpi = 400}
+figure_list[["figure_A3_wild"]]
+```
+
+```{r figureA3mammals, fig.width=6.5, fig.height=6.1, dpi = 400}
+figure_list[["figure_A3_mammals"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Number of reported avian influenza surveillance activities by country, animal population and surveillance stream in EU and non-EU reporting countries in `r reporting_year`.** The figure is divided in three by animal population of concern: domestic birds (A), wild birds (B) and non-human mammals (C). For all section, the left panel shows the total number of sampling events; the right panel shows the total number of analytical tests reported by each country. Horizontal bars are divided according to the surveillance stream under which activities were reported. Numbers displayed represent the cumulative totals reported by each country. *Data source: AIDC, the EU4Health surveillance data and SENTINEL surveillance data.*
+:::
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Reporting countries are grouped into European Union Member States (EU) and non-EU countries (Non-EU) and are listed alphabetically within each group. Surveillance activities are conducted and reported under different surveillance streams (i.e. planned, suspicion, outbreak-related, active, passive, SENTINEL). Not all surveillance streams and activities are reported to EFSA by all reporting countries.
+:::
+
+\newpage
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+
+<!-- Figure A4 -->
+
+```{r figureA4domestic, fig.width=6.5, fig.height=7.1, dpi = 400}
+figure_list[["figure_A4_domestic"]]
+```
+
+```{r figureA4wild, fig.width=6.5, fig.height=7.1, dpi = 400}
+figure_list[["figure_A4_wild"]]
+```
+
+```{r figureA4mammals, fig.width=6.5, fig.height=6.1, dpi = 400}
+figure_list[["figure_A4_mammals"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Number of reported avian influenza surveillance activities by country, animal population and surveillance stream in EU and non-EU reporting countries in `r reporting_year`.** The figure is divided in three by animal population of concern: domestic birds (A), wild birds (B) and non-human mammals (C). For all section, the left panel shows the total number of samples; the right panel shows the total number of animals reported by each country. Horizontal bars are divided according to the surveillance stream under which activities were reported. Numbers displayed represent the cumulative totals reported by each country. *Data source: AIDC, the EU4Health surveillance data and SENTINEL surveillance data.*
+:::
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Surveillance activities are conducted and reported under different surveillance streams (i.e. planned, suspicion, outbreak-related, active, passive, SENTINEL). Not all surveillance streams and activities are reported to EFSA by all reporting countries.
+:::
+
+\newpage
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+<!-- Figure A5 -->
+
+```{r figureA5, fig.width=6.5, fig.height=8.5, dpi = 400}
+figure_list[["figure_5_annex"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Number of reported avian influenza surveillance activities by species categories, animal population and surveillance stream in EU and non-EU reporting countries in `r reporting_year`.** The figure is divided in three by animal population of concerns: domestic birds (A), wild birds (B) and non-human mammals (C). For all section, the left panel shows the total number of sampling events; the right panel shows the total number of analytical tests reported for each appropriate species categories. Horizontal bars are divided according to the surveillance stream under which activities were reported. Numbers displayed represent the cumulative totals reported by each country. *Data source: AIDC, the EU4Health surveillance data and SENTINEL surveillance data.*
+:::
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+### Funding programmes  
+
+#### Funding programmes
+Sampling events were additionally characterised according to the funding programme under which the related surveillance activities were conducted. This information was retained to describe the legislative and administrative context of surveillance activities across the different data sources. The funding programme categories used in this report are defined in ([Table 5](#tbl-5)). In the rare instances where analytical test results belonging to the same sampling event were associated with different funding programmes, the sampling event was classified as mixed.
+
+
+::: { #tbl-5 tbl-align="center" custom-style="EFSA_Table title"}
+**Definition of funding programme categories based on funding information reported in the surveillance data source.** 
+:::
+
+| **Funding programme category** | **Surveillance data source** | **Definition** |
+| :------- | :----- | :------------ |
+| **EU fully funded** | AIDC | Sampling conducted under EU legislation (Regulation (EU) 2016/429 [Animal Health Law]) and fully funded by the European Union. |
+| **EU co-funded** | AIDC | Sampling conducted under EU legislation and co-funded by the European Union. |
+| **EU not funded** | AIDC | Sampling conducted under EU legislation and not funded by the European Union. |
+| **National programme** | AIDC | Sampling conducted under national legislation or surveillance initiatives without a specific legal basis at the EU level. |
+| **Industry/Private programme** | AIDC | Sampling conducted by private operators or industry-led surveillance programmes (e.g. HACCP). |
+| **Unknown** | AIDC | Funding programme information was not available in the source data. |
+| **EU4HEALTH** | EU4Health surveillance data | Surveillance activities conducted under the EU4Health programme, a voluntary EU-funded initiative complementing surveillance activities performed under EU legislation. |
+| **SENTINEL project** | SENTINEL surveillance data | Surveillance activities conducted under the SENTINEL project, a voluntary EU-funded initiative complementing surveillance activities performed under EU legislation. |
+| **Mixed** | One or more data sources. | Sampling events associated with analytical test results funded through more than one funding programmes category. |
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+Figure A5 presents the funding programmes associated with the surveillance activities reported to EFSA. While most EU countries receive full or partial EU funding (`r fig1_eu_funded_pct`%), two-thirds of all reporting countries conduct activities under more than one funding programme (`r fig1_mult_funding_n` reporting countries; `r fig1_mult_funding_pct`%). Several countries provided data beyond the Union surveillance programme framework, offering deeper insight into the full scope and diversity of European surveillance activities. 
+A single sampling event may involve information from multiple animals, from which multiple samples are collected and tested using different analytical methods. The number of animals, samples, and analytical test results per event may vary depending on the surveillance programme and objectives defined by each country, and Figure A6 provides country- and funding-programme-specific details. 
+
+
+<!-- Figure 1 -->
+
+
+```{r figure1, fig.width=6.5, fig.height=7.1, dpi = 400}
+figure_list[["figure_1"]]
+```
+
+
+::: {custom-style="EFSA_Figure title"}
+**Number of reported avian influenza surveillance activities by country and funding programme in EU and non-EU reporting countries in `r reporting_year`.** The left panel shows the total number of sampling events; the right panel shows the total number of analytical tests reported by each country. Horizontal bars are divided according to the surveillance funding programme under which activities were reported. Numbers displayed represent the cumulative totals reported by each country. *Data source: AIDC, the EU4Health surveillance data and SENTINEL project.*
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Reporting countries are grouped into European Union Member States (EU) and non-EU countries (Non-EU) and are listed alphabetically within each group. Funding programme categories are defined in the figure legend. “Missing information” indicates that no programme could be assigned from the reported data.
+:::
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+
+<!-- Figure A1 -->
+
+
+
+```{r figureA1, fig.width=6.5, fig.height=7.1, dpi = 400}
+figure_list[["figure_A1"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Number of reported avian influenza surveillance activities by country and funding programme in EU and non-EU reporting countries in `r reporting_year`.** The left panel shows the total number of samples; the right panel shows the total number of animals sampled reported by each country. Horizontal bars are divided according to the surveillance funding programme under which activities were reported. Numbers displayed represent the cumulative totals reported by each country. *Data source: AIDC, the EU4Health surveillance data and SENTINEL surveillance data.*
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Reporting countries are grouped into European Union Member States (EU) and non-EU countries (Non-EU) and are listed alphabetically within each group. Funding programme categories are defined in the figure legend. “Missing information” indicates that no programme could be assigned from the reported data.
+:::
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+
+## Avian influenza surveillance in domestic birds 
+
+### Domestic bird population  
+
+
+<!-- Table 1 -->
+::: {custom-style="EFSA_Table title"}
+**Number of reported domestic bird establishments and population size by domestic bird subpopulation in EU and non-EU reporting countries for the most recent year available (`r reporting_year`).** Each cell presents the number of establishments reported in the country in `r reporting_year`, and in parentheses, the corresponding number of animals. *Data source: AIDC-population data.*
+::: 
+
+```{r table_1, echo = FALSE, tab.cap.style="(ref:captable1)"}
+figure_list[["table_1"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Notes:** This table presents only domestic bird population data reported to EFSA. Reporting countries are grouped into European Union
+Member States (EU) and non-EU countries (Non-EU) and are listed alphabetically within each group. A hyphen (–) indicates that no value was reported. The final row and final column present totals across reporting countries and domestic bird subpopulations, respectively. Population estimates refer to the latest census data available for each reporting country.
+
+^a^Establishments containing multiple domestic bird species or production types are classified as "Mixed".
+
+^b^Categories other than those shown are classified as “Others”.
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+### Sampling activities in domestic birds  
+
+<!-- Table 2 -->
+
+::: {custom-style="EFSA_Table title"}
+**Number of reported sampling events and animals sampled in domestic birds by domestic bird subpopulation in EU and non-EU reporting countries in `r reporting_year`.** Values in each cell correspond to the number of sampling events, with the number of animals sampled reported in parentheses. *Data source: AIDC.*
+:::
+
+```{r table2, echo = FALSE, tab.cap.style="(ref:captable2)"}
+figure_list[["table_2"]]
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Surveillance activities are conducted and reported under different surveillance streams (i.e. planned, suspicion, outbreak-related). Not all surveillance streams and activities are reported to EFSA by all reporting countries. Reporting countries are grouped into European Union Member States (EU) and non-EU countries (Non-EU) and are listed alphabetically within each group. A hyphen (–) indicates that no data were reported. Totals by reporting country and domestic bird subpopulation are provided in the final row and column, respectively.
+
+^a^Sampling events in establishments containing multiple domestic bird species or production types as well as categories other than those shown are classified as “Others”.
+:::
+
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+<!-- Figure A6 -->
+
+```{r figureA6, fig.width=7, fig.height= 8.5, dpi = 400}
+figure_list[["figure_3_annex"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Monthly distribution of reported sampling events in domestic bird establishments by analytical testing method in EU and non-EU reporting countries in `r reporting_year`.** Each panel represents one reporting country. Bars show the monthly number of sampling events, coloured by analytical testing method. Stars indicate months with at least one AI-seropositive result or AIV detection. *Data source: AIDC.*
+:::
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Surveillance activities are conducted and reported under different surveillance streams (i.e. planned, suspicion, outbreak-related). Not all surveillance streams and activities are reported to EFSA by all reporting countries.
+:::
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+
+<!-- Figure A7 -->
+
+```{r figureA7, fig.width=6.5, fig.height= 7, dpi = 400}
+figure_list[["figure_4_annex"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Monthly distribution of reported sampling events in domestic bird establishments by domestic bird subpopulation and surveillance stream in EU and non-EU reporting countries in `r reporting_year`.** Each panel represents one domestic bird subpopulation. Bars show the monthly number of sampling events, coloured by the surveillance stream. Stars indicate months with at least one AI-seropositive result or AIV detection. *Data source: AIDC.*
+:::
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Surveillance activities are conducted and reported under different surveillance streams (i.e. planned, suspicion, outbreak-related). Not all surveillance streams and activities are reported to EFSA by all reporting countries.  Scales differ between RCs.
+
+^a^Sampling events in establishments containing multiple domestic bird species or production types as well as categories other than those shown are classified as “Others”.
+:::
+
+\newpage
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+### Analytical test results in domestic birds  
+
+
+<!-- Figure 7 -->
+
+
+```{r figure7, fig.width=6.5, fig.height=8.5, dpi = 400}
+figure_list[["figure_7"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Number of reported AI-seropositive sampling events by serology results (A), total number of serological sampling events (B) and percentage of AI-seropositive sampling events by surveillance stream (C) in domestic birds in EU and non-EU reporting countries in `r reporting_year`.** *Data source: AIDC.*
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Surveillance activities are conducted and reported under different surveillance streams (i.e., planned, suspicion, outbreak-related). Not all surveillance streams and activities are reported to EFSA by all reporting countries. Reporting countries are grouped into European Union Member States (EU) and non-EU countries (Non-EU) and are listed alphabetically within each group. Percentage of AI-seropositive sampling events are not directly comparable between countries because surveillance objectives, target populations and reporting completeness differ substantially among reporting countries.
+:::
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+
+<!-- Figure 10 -->
+
+
+```{r figure10, fig.width=6.5, fig.height=8.5, dpi = 400}
+figure_list[["figure_10"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Number of AIV positive sampling events by virus subtype and pathotype (A), total number of virological sampling events (B) and percentage of AIV positive sampling events by surveillance stream (C), by countries in domestic birds in EU and non-EU reporting countries in `r reporting_year`.** *Data source: AIDC.*
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Surveillance activities are conducted and reported under different surveillance streams (i.e. planned, suspicion, outbreak-related). Not all surveillance streams and activities are reported to EFSA by all reporting countries. Reporting countries are grouped into European Union Member States (EU) and non-EU countries (Non-EU) and are listed alphabetically within each group. Percentage of AIV positive sampling events are not directly comparable between countries because surveillance objectives, target populations and reporting completeness differ substantially among reporting countries.
+:::
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+### Sampling events with both serological results and virological results
+
+
+ 
+### HPAI outbreaks in domestic birds reported to ADIS 
+
+
+<!-- Map 5 -->
+
+```{r mapandfig_map5_values, include=FALSE}
+
+#Total outbreaks
+map5_total_outbreaks <- sum(map_5_data$n_adis, na.rm = TRUE)
+
+# Country metrics using fig. map 14
+outbreakdb_countries_n <- data_figure_domesticbirds %>% 
+  group_by(country_name) %>%
+  summarise(
+    n_adis = sum(n_adis, na.rm = TRUE),.groups = "drop" 
+    ) %>%
+  filter(n_adis > 0) 
+
+
+equal_reportsdb_df <- figure_domesticbirds_totals_combined %>%
+  pivot_wider(names_from = item, values_from = total, values_fill = 0) %>%
+  filter(n_adis == n_reports_hpai & n_adis >= 0)
+
+equal_reportsdb_n <- nrow(equal_reportsdb_df)
+equal_reportsdb_countries <- equal_reportsdb_df %>%
+  pull(country_name) %>%
+  combine_words(and = " and ") 
+
+```
+
+
+* Total no. of outbreaks (domestic): `r map5_total_outbreaks`
+* Total no. of countries with outbreaks (domestic):`r nrow(outbreakdb_countries_n)`
+* No. countries that have same outbreaks as in EFSA report (wild): `r equal_reportsdb_n` ( `r equal_reportsdb_countries`)
+
+
+```{r map5, fig.width=13, fig.height=7.5, dpi = 400 }
+figure_list[["map_5"]] 
+```
+
+
+::: {custom-style="EFSA_Figure title"}
+**Spatial distribution of ADIS-reported HPAIV outbreaks in domestic birds (i.e., poultry and captive birds) by virus subtype (left panel) and by domestic bird subpopulation (right panel) in EU and non-EU reporting countries in `r reporting_year`.** *Data source: AIDC and EFSA/ADIS/WAHIS-WOAH*.
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** The HPAIV outbreak data reported were extracted from ADIS and complemented with country submission of additional outbreak information to EFSA for the publication of the quarterly monitoring reports.
+:::
+
+
+<!-- Figure associated to Map 5 -->
+
+
+
+```{r figmap5, fig.width=6.5, fig.height= 6, dpi = 400}
+figure_list[["figure_map5"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Number of HPAIV outbreaks reported to ADIS (left) and number of HPAIV detections in the surveillance data reported to EFSA (right) by surveillance stream in domestic birds (i.e., poultry and captive birds) in EU and non-EU reporting countries in `r reporting_year`.** *Data source: AIDC and EFSA/ADIS/WAHIS-WOAH*.
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Surveillance activities are conducted and reported under different surveillance streams (i.e. planned, suspicion, outbreak-related). Not all surveillance streams and activities are reported to EFSA by all reporting countries. As a consequence, the surveillance data presented in this report may not include all HPAI outbreaks notified to ADIS, as these could have been detected as part of a non-reported surveillance activity.
+:::
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+## Avian influenza surveillance in wild birds 
+
+### Sampling activities in wild birds 
+
+<!-- Table 3 -->
+
+```{r table3,  fig.width=7, fig.height=7, dpi = 400, fig.lp = "", tab.cap.style="(ref:captable3)"}
+figure_list[["table_3"]]
+```
+
+
+::: {custom-style="EFSA_Table title"}
+**Number of reported sampling events and animals sampled in wild birds by country, surveillance stream and analytical testing method in EU and non-EU reporting countries in `r reporting_year`.** Values in each cell correspond to the number of sampling events, with the number of animals sampled reported in parentheses. *Data source: AIDC, the EU4Health surveillance data, SENTINEL surveillance data*.
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Notes:** Reporting countries are grouped into European Union Member States (EU) and non-EU countries (Non-EU) and are listed alphabetically within each group. The surveillance streams include passive, active and SENTINEL project-related surveillance. Not all surveillance streams and activities are reported to EFSA by all reporting countries. Passive surveillance includes sampling prompted by suspicion or birds found dead; active surveillance includes planned sampling of apparently healthy or hunted birds. SENTINEL surveillance is an active surveillance stream implemented through the SENTINEL project, operating across a network of nine surveillance nodes within and at the borders of Europe. Serology-only sampling method has been very rarely implemented, those data are reported separately where applicable and refer predominantly, to passive surveillance. A hyphen (–) indicates that no sampling activity was reported. The final row and final column present totals.
+:::
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+
+
+```{r figure12, fig.width=7, fig.height=8,  dpi = 400}
+figure_list[["figure_12"]]
+```
+
+<!-- Figure 12 -->
+::: {custom-style="EFSA_Figure title"}
+**Taxonomic distribution of bird species in reported sampling events in wild birds in EU and non-EU reporting countries `r reporting_year`.** The treemap represents the number of reported sampling events by wild bird category and species. The area of each rectangle is proportional to the total number of sampling events, and colours identify the main wild bird categories. Group 1 species are indicated with an asterisk (\*). *Data source: AIDC, the EU4Health surveillance data, SENTINEL surveillance data*.
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Group 1 species are species high on the priority list of wild bird species most relevant for the early warning of HPAI, they are frequently encountered in agricultural landscapes, where they can be found in close proximity to poultry farms. This group consists of swans, geese, ducks, waders and gulls, species that are often found in large foraging and/or roosting flocks. Non-group species 1 are all wild bird species not included in Group 1 (Reinard et al., 2024).
+
+^a^Sampling events of a wild bird species from another species group than waterfowl, raptors and colony-breeding seabirds are classified as “Others”.
+:::
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+
+### Analytical test results in wild birds 
+
+
+<!-- Map 7 -->
+
+
+```{r map7,  fig.width= 6.5, fig.height=16.5, dpi = 400, out.width="60%"}
+figure_list[["map_7"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Spatial distribution of the total number of reported virological sampling events (upper panel), number of AIV positive sampling events (middle panel) and percentage of AIV positive sampling events (lower panel) by NUTS 3 region of EU and non-EU reporting countries in wild birds in `r reporting_year`.** SENTINEL project nodes are displayed as stars, with the node number followed by the associated information in parentheses. *Data source: AIDC, the EU4Health surveillance data, SENTINEL surveillance data*.
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Amount of positive sampling events are not directly comparable between countries because surveillance objectives, target populations and reporting completeness differ substantially among reporting countries. SENTINEL surveillance is an active surveillance stream implemented through the SENTINEL project, operating across a network of nine surveillance nodes within and at the borders of Europe. Choropleth values exclude Sentinel programme data. Grey indicates regions with no data or no reported virological sampling events, while white denotes countries outside the reporting coverage. Boundaries correspond to the NUTS 3 regions used for the analysis.
+:::
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+<!-- Table 3 HPAI -->
+
+
+
+```{r table3hpai, fig.width=7, fig.height=7, dpi = 400, fig.cap = NULL, fig.lp = "" }
+figure_list[["table_3_hpai_animals"]]
+```
+
+::: {custom-style="EFSA_Table title"}
+**Number of HPAIV detected in reported sampling events and positive animals sampled in wild birds by country, surveillance stream and analytical testing method in EU and non-EU reporting countries in `r reporting_year`.** Values in each cell correspond to the number of positive sampling events, with the number of positive animals sampled reported in parentheses. *Data source: AIDC, the EU4Health surveillance data, SENTINEL surveillance data*.
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Notes:** Reporting countries are grouped into European Union Member States (EU) and non-EU countries (Non-EU) and are listed alphabetically within each group. The surveillance streams include passive, active and SENTINEL surveillance. Passive surveillance includes sampling prompted by suspicion or birds found dead; active surveillance includes planned sampling of apparently healthy or hunted birds. SENTINEL surveillance is an active surveillance stream implemented through the SENTINEL project, operating across a network of nine surveillance nodes within and at the borders of Europe. The final row and final column present totals. The number of positive sampling events are not directly comparable between countries because surveillance objectives, target populations and reporting completeness differ substantially among reporting countries.
+:::
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+
+<!-- Figure A8 -->
+
+```{r figureA8, fig.width=7, fig.height= 7.5, dpi = 400}
+figure_list[["figure_20_a"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Number of non-HPAIV-detected sampling events in wild bird species by wild bird category and group in EU and non-EU reporting countries in `r reporting_year`.** Group 1 species are shown in (A); Non-group 1 species in (B). Horizontal bars show the number of non-HPAIV positive sampling events by species, ranked by the number of positive events. The total number of sampling events by species is in parenthesis. The total number of sampling events by species is in parenthesis. Species are identified by common and scientific names and colours identify the main wild bird category. *Data source: AIDC and the EU4Health surveillance data.*
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Group 1 species are species high on the priority list of wild bird species most relevant for the early warning of HPAI, they are frequently encountered in agricultural landscapes, where they can be found in close proximity to poultry farms. This group consists of swans, geese, ducks, waders and gulls, species that are often found in large foraging and/or roosting flocks. Non-group species 1 are all wild birds species not included in Group 1 (Reinard et al., 2024). SENTINEL surveillance data are excluded.
+
+^a^Sampling events of a wild bird species from another species group than waterfowl and colony-breeding seabirds are classified as “Others”.
+:::
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+
+
+<!-- Figure 18 -->
+
+
+```{r figure18, fig.width=6.5, fig.height=7, dpi = 1200}
+figure_list[["figure_18"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Flow of analytical test results associated with sampling events reported in the SENTINEL project, for wild birds in EU and non-EU reporting countries in `r reporting_year`.** The diagram shows the progression of sampling events according to the SENTINEL nodes, analytical testing method used and, where applicable, the reported virus subtype and pathotype. The width of each flow is proportional to the number of sampling events, and the number of sampling events is shown between parentheses. *Data source: AIDC, the EU4Health surveillance data, SENTINEL surveillance data*.
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** SENTINEL surveillance is an active surveillance stream implemented through the SENTINEL project, operating across a network of nine surveillance nodes within and at the borders of Europe. *Data source: SENTINEL surveillance data.*
+:::
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+### HPAI outbreaks in wild birds reported to ADIS 
+
+
+<!-- Map 10 -->
+
+```{r mapandfig_map10_values, include=FALSE}
+
+#Total outbreaks
+map10_total_outbreaks <- sum(map_10_data$n_adis, na.rm = TRUE)
+
+# Country metrics using fig. map 14
+outbreakwb_countries_n <- data_figure_wildbirds %>% 
+  group_by(country_name) %>%
+  summarise(
+    n_adis = sum(n_adis, na.rm = TRUE),.groups = "drop" 
+    ) %>%
+  filter(n_adis > 0) 
+
+#Subtypes by country
+h5n2_outbreaks_wild <- adis_data %>% 
+  filter(grepl("H5N2", typing_result, ignore.case = TRUE)) %>% 
+  pull(country_name)%>%
+  unique()
+
+h5n5_outbreaks_wild <- adis_data %>% 
+  filter(grepl("H5N5", typing_result, ignore.case = TRUE)) %>% 
+  pull(country_name) %>%
+  unique()
+
+h5n6_outbreaks_wild <- adis_data %>% 
+  filter(grepl("H5N6", typing_result, ignore.case = TRUE)) %>% 
+  pull(country_name) %>%
+  unique()
+
+equal_reportswb_df <- figure_wildbirds_totals_combined %>%
+  pivot_wider(names_from = item, values_from = total, values_fill = 0) %>%
+  filter(n_adis == n_reports_hpai & n_adis >= 0)
+
+equal_reportswb_n <- nrow(equal_reportswb_df)
+equal_reportswb_countries <- equal_reportswb_df %>%
+  pull(country_name) %>%
+  combine_words(and = " and ") 
+
+```
+
+* Total no. of outbreaks: `r map10_total_outbreaks`
+* Total no. of countries with outbreaks:`r length(outbreakwb_countries_n)`
+
+* Countries w/h5n5: `r h5n5_outbreaks_wild`
+* Countries w/h5n2: `r h5n2_outbreaks_wild`
+* Countries w/h5n6: `r h5n6_outbreaks_wild`
+
+* No. countries that have same outbreaks as in EFSA report (wild): `r equal_reportswb_n` and which ones: `r equal_reportswb_countries`
+<br>
+
+
+```{r map10, fig.width=13, fig.height=7.5, dpi = 400 }
+figure_list[["map_10"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Spatial distribution of ADIS-reported HPAI outbreaks in wild birds by virus subtype (left panel) and wild bird category (right panel) in EU and non-EU reporting countries in `r reporting_year`.** *Data source: AIDC, the EU4Health surveillance data, SENTINEL surveillance data and EFSA/ADIS/WAHIS-WOAH*.
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** The HPAI outbreak data were extracted from ADIS, however, for countries which do not report outbreaks to ADIS, the WAHIS-WOAH database was also consulted.
+:::
+
+
+<!-- Figure (Outbreak map 10) -->
+
+
+```{r figmap10, fig.width=6.5, fig.height= 6, dpi = 400}
+figure_list[["figure_map10"]]
+```
+
+
+::: {custom-style="EFSA_Figure title"}
+**Number of HPAI outbreaks reported to ADIS/WAHIS-WOAH (left) and number of HPAIV detections in the surveillance data reported to EFSA (right) by wild bird category in EU and non-EU reporting countries in `r reporting_year`.** *Data source: AIDC, the EU4Health surveillance data, SENTINEL surveillance data and EFSA/ADIS/WAHIS-WOAH*.
+:::
+::: {custom-style="EFSA_Table footnote"}
+**Note:** The HPAI outbreak data were extracted from ADIS, however, for countries which do not report outbreaks to ADIS, the WAHIS-WOAH database was also consulted. A few discrepancies between data sources are expected because of slight differences in the data models, in particular the definitions of events. Furthermore, HPAIV detections in wild birds from the same species in the same area and in the same period not be reported only once to ADIS.
+:::
+
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+
+## Avian influenza surveillance in non human-mammals 
+
+### Sampling activities in non-human mammals 
+
+<!-- Table 4 -->
+::: {custom-style="EFSA_Table title"}
+**Number of reported sampling events and animals sampled in non-human mammals by country, by host and analytical method in EU and non-EU reporting countries in `r reporting_year`**. Values in each cell correspond to the number of sampling events, with the number of animals sampled reported in parentheses. *Data source: AIDC and the EU4Health surveillance data.*.
+:::
+
+```{r table4, fig.width=8, fig.height=7, dpi = 400, fig.lp = "", tab.cap.style="(ref:captable4)"}
+figure_list[["table_4"]]
+#tab.cap.style="(ref:captable4)",
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Notes:** Reporting countries are grouped into European Union Member States (EU) and non-EU countries (Non-EU) and are listed alphabetically within each group. A hyphen (–) indicates that no data were reported. The final row and final column present totals. Surveillance activities are conducted and reported under different funding programmes, amongst which not all activities are reported to EFSA by all reporting countries. Numbers are not directly comparable between countries because surveillance objectives, target populations and reporting completeness differ substantially among reporting countries.
+:::
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+
+<!-- Figure 22 -->
+
+
+
+```{r figure22,  fig.width=6.7, fig.height= 8,  dpi = 400}
+figure_list[["figure_22"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Taxonomic distribution of mammal species in reported sampling events in non-human mammals in EU and non-EU reporting countries in `r reporting_year`.** The treemap represents the number of reported sampling events in domestic (top) and wild (bottom) non-human mammals by order and species. The area of each rectangle is proportional to the number of sampling events, and colours identify mammalian orders. *Data source: AIDC and the EU4Health surveillance data.*
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** ^a^Sampling events of a non-human mammal from another order than the ones identified are classified as “Other orders”.
+:::
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+
+### Analytical test results in non-human mammals 
+
+
+<!-- Table 4 hpai -->
+
+::: {custom-style="EFSA_Table title"}
+**Number of HPAIV detected in reported sampling events and positive animals sampled in non-human mammals by country, species type and analytical testing method in EU and non-EU reporting countries in `r reporting_year`.** Values in each cell correspond to the number of sampling events, with the number of positive animals sampled reported in parentheses. *Data source: AIDC and the EU4Health surveillance data.*
+:::
+
+```{r table4hpai,  fig.width=6.5, fig.height=7, dpi = 400, fig.cap = NULL, fig.lp = ""}
+figure_list[["table_4_hpai_animals"]]
+# tab.cap.style="(ref:captable4hpai)",
+```
+
+::: {custom-style="EFSA_Table footnote"}
+**Notes:** Reporting countries are grouped into European Union Member States (EU) and non-EU countries (Non-EU) and are listed alphabetically within each group. Totals are listed in the final row and column.
+:::
+
+\newpage
+
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+
+<!-- Figure 25 -->
+
+```{r figure25,  fig.width=6.5, fig.height=6.5, dpi =400}
+figure_list[["figure_25"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Number of reported AI-seropositive sampling events in non-human mammals by reporting country and species in EU and non-EU reporting countries in `r reporting_year`.** Matrix cells identify country–species combinations with at least one AI-seropositive sampling event. Cell colours indicate the reported serological sero-subtype(s), and symbol size and labels represent the number of AI-seropositive sampling events where shown. *Data source: AIDC and the EU4Health surveillance data.*
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Reporting countries are grouped into European Union Member States (EU) and non-EU countries (Non-EU) and are listed alphabetically within each group. Species are identified by common and scientific names or aggregated where needed.
+:::
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+
+<!-- Figure 27 -->
+
+
+```{r figure27, fig.width=7, fig.height=7, dpi =400}
+figure_list[["figure_27"]] 
+```
+
+**Number of reported AIV positive sampling events by country and species in non-human mammals in EU and non-EU reporting countries in `r reporting_year`.** Matrix cells identify country–species combinations with at least one AIV positive sampling event. Cell colours indicate the reported viral subtype and pathotype, and symbol size and labels represent the number of AIV detections in sampling events. *Data source: AIDC and the EU4Health surveillance data.*
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** Reporting countries are grouped into European Union Member States (EU) and non-EU countries (Non-EU) and are listed alphabetically within each group. Species are identified by common and scientific names or aggregated where needed.
+:::
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+
+### HPAI outbreaks in non-human mammals reported to EFSA 
+
+
+<!-- Map 14 -->
+
+```{r mapandfig_map14_values, include=FALSE}
+
+#Total outbreaks
+map14_total_outbreaks <- sum(n_outbreaks_adis$n_adis, na.rm = TRUE)
+
+# Wild vs Domestic mammal counts and percentages (from n_outbreaks_adis df)
+map14_wild_n <- n_outbreaks_adis %>% 
+  filter(grepl("Wild", species_type, ignore.case = TRUE)) %>% 
+  pull(n_adis) %>% 
+  sum()
+  
+map14_domestic_n <- n_outbreaks_adis %>% 
+  filter(grepl("Domestic", species_type, ignore.case = TRUE)) %>% 
+  pull(n_adis) %>% 
+  sum()
+
+map14_wild_pct <- format(round((map14_wild_n / map14_total_outbreaks) * 100, 1), nsmall = 1)
+
+# Country metrics using fig. map 14
+outbreakmm_countries_n <- data_figure_mammals %>% 
+  filter(n_adis > 0) %>% 
+  pull(country_name) %>% 
+  n_distinct()
+
+equal_reportsmm_df <- data_figure_mammals_totals_combined %>%
+  pivot_wider(names_from = item, values_from = total, values_fill = 0) %>%
+  filter(n_adis == n_reports_hpai & n_adis >= 0)
+
+equal_reportsmm_n <- nrow(equal_reportsmm_df)
+equal_reportsmm_countries <- equal_reportsmm_df %>%
+  pull(country_name) %>%
+  combine_words(and = " and ") 
+
+```
+
+* Total no. of outbreaks: `r map14_total_outbreaks`
+* Total no. of countries with outbreaks:`r outbreakmm_countries_n`
+
+* No. outbreaks involving wild mammals (%): `r map14_wild_n`(`r map14_wild_pct`)
+* No. outbreaks involving domestic: `r map14_domestic_n`
+* No. countries that have same outbreaks as in EFSA report: `r equal_reportsmm_n` and which ones: `r equal_reportsmm_countries`
+
+
+```{r map14, fig.width=13, fig.height=7.5, dpi = 400 }
+figure_list[["map_14"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Spatial distribution of EFSA/WAHIS-WOAH-reported HPAI outbreaks in non-human mammals by virus subtype (left panel) and by species type (right panel) in EU and non-EU reporting countries in `r reporting_year`.** *Data source: AIDC, the EU4Health surveillance data, SENTINEL surveillance data and EFSA/WAHIS-WOAH*.
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** The HPAI outbreak data reported were submitted to EFSA for the publication of the quarterly monitoring reports or extracted from WAHIS-WOAH reports.
+:::
+
+
+<!-- Figure (Outbreak map 14) -->
+
+
+```{r figmap14, fig.width=6.5, fig.height= 6, dpi = 400}
+figure_list[["figure_map14"]]
+```
+
+::: {custom-style="EFSA_Figure title"}
+**Number of HPAI outbreaks reported to EFSA/WAHIS-WOAH (left) and number of HPAI detections in the surveillance data reported to EFSA (right) in non-human mammals by EU and Non-EU reporting countries in `r reporting_year`**. *Data source: AIDC, the EU4Health surveillance data, SENTINEL surveillance data and EFSA/WAHIS-WOAH*.
+:::
+
+::: {custom-style="EFSA_Table footnote"}
+**Note:** The HPAI outbreak data were extracted from different data sources with different objectives; discrepancies are expected.
+:::
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+\newpage
+
+
+# References
+
+
+```{r abstract_values, include=FALSE}
+# 1. Overall Totals
+fig1_total_events <- sum(figure_1_data$n_events, na.rm = TRUE)
+fig1_total_tests <- sum(figure_1_data$n_tests, na.rm = TRUE)
+
+# 2. Country Counts (Total, EU, Non-EU)
+fig1_country_counts <- figure_1_data %>%
+  select(country_name, country_type) %>%
+  distinct()
+
+fig1_total_rcs <- nrow(fig1_country_counts)
+fig1_eu_noneu_rcs <- fig1_country_counts %>% filter(country_type == "Non-EU") %>% nrow()
+fig1_eu_rcs <- fig1_total_rcs - fig1_eu_noneu_rcs
+
+#domestic birds
+
+# wild birds
+
+# MAMMALS
+table4_total_events <- sum(table_4_data$n_events, na.rm = TRUE)
+table4_total_mammals <- sum(table_4_data$n_mammals, na.rm = TRUE)
+table4_total_countries <- n_distinct(table_4_data$country_name)
+
+fig23_total_events <- nrow(figure_23_data)
+
+fig23_viro_only_pos <- sum(figure_23_data$AIV_test_result == "AIV detected", na.rm = TRUE)
+fig23_both_pos <- sum(figure_23_data$AIV_test_result == "AI-seropositive\nand AIV detected", na.rm = TRUE)
+fig23_sero_only_pos <- sum(figure_23_data$AIV_test_result == "AI-seropositive", na.rm = TRUE)
+fig23_total_viro_pos <- fig23_viro_only_pos + fig23_both_pos
+fig23_total_sero_pos <- fig23_sero_only_pos + fig23_both_pos
+
+
+fig27_viro_pos_hpai <- figure_27_data %>%
+  filter(!subtype_event_plot %in% c( "A(H5Nx), pathogenicity unknown", "A(Hx)"))
+fig27_hpai_n <- sum(fig27_viro_pos_hpai$n_positive, na.rm = TRUE)
+```
+
+**Element to be deleted**
+
+Under mandate from the European Commission, EFSA compiled and analysed avian influenza (AI) surveillance data reported for `r reporting_year` by `r fig1_total_rcs` reporting countries (RCs), including all `r fig1_eu_rcs ` European Union (EU) Member States alongside Georgia, Iceland, Northern Ireland, Norway, Switzerland, and Ukraine. Data from the Avian Influenza Data Collection (AIDC), the EU4Health surveillance programme and the SENTINEL project were harmonised using the sampling event as the common unit of analysis. Overall, `r format_big_efsa(fig1_total_events)` sampling events comprising `r format_big_efsa(fig1_total_tests)` analytical tests, were reported across domestic birds, wild birds and non-human mammals, 
+
+In domestic birds, 31 RCs reported `r format_big_efsa(fig2_dom_events)` sampling events involving `r format_big_efsa(t2_total_birds$n_birds)` birds. Serological testing yielded `r fig5_total_sero_pos` AI-seropositive sampling events, while virological testing identified `r fig5_total_viro_pos` AIV-positive events. HPAIV was detected in `r fig5_hpai_n` sampling events, all characterised as A(H5N1), and LPAIV was detected in 20 events. In wild birds, 33 RCs reported `r format_big_efsa(fig2_wild_events)` sampling events involving `r format_big_efsa(t3_total_birds)` birds. Virological testing identified `r format_big_efsa(fig14_viro_pos_n)` AIV-positive sampling events, including `r format_big_efsa(fig14_hpai_n)` HPAIV-positive events. Passive surveillance accounted for `r t3_hpai_passive_pct`% of HPAIV-positive events. A(H5N1) predominated, while A(H5N5) and other HPAIV subtypes were detected less frequently. In non-human mammals, `r table4_total_countries` RCs reported `r format_big_efsa(table4_total_events)` sampling events involving `r format_big_efsa(table4_total_mammals)` animals, predominantly wild mammals. Virological testing identified `r fig23_total_viro_pos` AIV-positive events, including `r fig27_hpai_n` HPAIV-positive events, mainly A(H5N1) and A(H5N5) in wild carnivores and one domestic cat. Serological testing yielded `r fig23_total_sero_pos` AI-seropositive events. 
+
+The interpretation of these findings should consider differences in surveillance objectives, target populations, reporting coverage and data completeness across RCs. Consequently, the reported results are not directly comparable between countries and should not be interpreted as estimates of population-level prevalence or incidence. Nevertheless, the integrated surveillance data provide valuable information on AIV circulation across domestic birds, wild birds and non-human mammals in Europe.
+
+
+
+\newpage
+
+
+
+
+
+
+<!---------------------------------------------------------------------------------------------------------------------------------->
+
+# Annex {.unnumbered}
+
+<!-- Table Species -->
+::: {custom-style="EFSA_Table title"}
+**Complete list of wild bird species included in the report in `r reporting_year`**. 
+:::
+
+```{r table_Species, echo = FALSE, tab.cap.style="(ref:captable1)"}
+wild_data %>% filter (species_type == "Wild birds") %>% 
+  select (order, species_group, common_name, scientific_name,  target_list_group ) %>% 
+  distinct() %>% 
+  mutate (target_list_group = case_when (is.na(target_list_group) ~ "Yes",
+                                         target_list_group == 1 ~ "No"),
+          across(where(is.character), ~ iconv(.x, from = "latin1", to = "UTF-8"))) %>% 
+  arrange(order, species_group, common_name) %>%
+  filter (!is.na (scientific_name) ) %>% 
+  filter (scientific_name != "Unspecified") %>% 
+  flextable() %>%
+  set_header_labels(order = "Taxonomic order",
+                    species_group = "Wild bird category",
+                    common_name = "Common name",
+                    scientific_name = "Scientific name",
+                    target_list_group = "EFSA Group 1") %>%
+  
+  align(align = "left") %>%
+  italic(j = "scientific_name",  part = "body") %>%
+  fontsize(size = 6.5, part = "body") %>%
+  fontsize(size = 7, part = "header") %>%
+  
+  padding(
+    padding.top = 2,
+    padding.bottom = 2,
+    padding.left = 1,
+    padding.right = 1,
+    part = "all") %>%
+  
+  height_all(height = 0.3, unit = "in", part = "body") %>%
+  height_all(height = 0.45, unit = "in", part = "header") %>%
+  
+  width(j = "common_name", width = 0.75)  %>% 
+
+  set_table_properties(layout = "fixed")
+#tab.cap.style="(ref:captable4)",
+```
+
+

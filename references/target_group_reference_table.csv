@@ -1,0 +1,21 @@
+target_group,surveillance_type
+Alive without clinical signs,Active
+Alive,Active
+Slaughtered,Active
+Hunted,Active
+Hunted without clinical signs,Active
+Sentinel,Active
+Hunted with clinical signs (including injured),Passive
+Alive with clinical signs (including injured),Passive
+Found dead,Passive
+Dead Symptomatic,Passive
+Culled,Passive
+RK (Road/predator killed),Passive
+Dead Non-symptomatic,Passive
+Trapped,Active
+Environmental fecal sample,Passive
+Found dead in connection to active surveillance,Passive
+Mussel,Active
+Sentinel without clinical signs,Active
+Trapped with clinical signs (including injured),Active
+Trapped without clinical signs,Active

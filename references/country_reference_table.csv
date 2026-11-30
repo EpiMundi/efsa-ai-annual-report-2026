@@ -1,0 +1,49 @@
+﻿country_efsa,country_name,country_type2,country_code,country_type
+Albania,Albania,Other,AL,Non-EU
+Austria,Austria,Member,AT,EU
+Belgium,Belgium,Member,BE,EU
+Bosnia and Herzegovina,Bosnia and Herzegovina,Other,BA,Non-EU
+Bulgaria,Bulgaria,Member,BG,EU
+Croatia,Croatia,Member,HR,EU
+Cyprus,Cyprus,Member,CY,EU
+Czech Republic,Czechia,Member,CZ,EU
+Czechia,Czechia,Member,CZ,EU
+Denmark,Denmark,Member,DK,EU
+Estonia,Estonia,Member,EE,EU
+Finland,Finland,Member,FI,EU
+France,France,Member,FR,EU
+Georgia,Georgia,Candidate,GE,Non-EU
+Germany,Germany,Member,DE,EU
+Greece,Greece,Member,EL,EU
+Hungary,Hungary,Member,HU,EU
+Iceland,Iceland,EFTA,IS,Non-EU
+Ireland,Ireland,Member,IE,EU
+Italy,Italy,Member,IT,EU
+Kosovo*,Kosovo,Other,XK,Non-EU
+Kosovo,Kosovo,Other,XK,Non-EU
+Latvia,Latvia,Member,LV,EU
+Liechtenstein,Liechtenstein,Other,LI,Non-EU
+Lithuania,Lithuania,Member,LT,EU
+Luxembourg,Luxembourg,Member,LU,EU
+Malta,Malta,Member,MT,EU
+Moldova,Moldova,Other,MD,Non-EU
+Netherlands,Netherlands,Member,NL,EU
+North Macedonia,North Macedonia,Candidate,MK,Non-EU
+United Kingdom (Northern Ireland) (2021- ),Northern Ireland,Other,UK,Non-EU
+United Kingdom (Northern Ireland),Northern Ireland,Other,UK,Non-EU
+United Kingdom (Northern Ireland)** (2021- ),Northern Ireland,Other,UK,Non-EU
+Norway,Norway,EFTA,NO,Non-EU
+Poland,Poland,Member,PL,EU
+Portugal,Portugal,Member,PT,EU
+Romania,Romania,Member,RO,EU
+Serbia,Serbia,Other,RS,Non-EU
+Slovakia,Slovakia,Member,SK,EU
+Slovenia,Slovenia,Member,SI,EU
+Spain,Spain,Member,ES,EU
+Sweden,Sweden,Member,SE,EU
+Switzerland,Switzerland,EFTA,CH,Non-EU
+Turkey,Türkiye,Other,TR,Non-EU
+Türkiye,Türkiye,Other,TR,Non-EU
+Ukraine,Ukraine,Other,UA,Non-EU
+United Kingdom,United Kingdom,Other,UK,Non-EU
+Norway (Svalbard),Norway,EFTA,NO,Non-EU

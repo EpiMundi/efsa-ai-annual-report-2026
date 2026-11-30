@@ -1,0 +1,138 @@
+﻿Id,Species,Code,English name,EFSA
+53089,Accipiter gentilis,ACCGEN,Northern Goshawk,1
+53077,Accipiter nisus,ACCNIS,Eurasian Sparrowhawk,
+58803,Acrocephalus palustris,ACRRIS,Marsh Warbler,
+58794,Acrocephalus schoenobaenus,ACRSCH,Sedge Warbler,
+53912,Actitis hypoleucos,ACTHYP,Common Sandpiper,
+57680,Alauda arvensis,ALAARV,Eurasian Skylark,
+52834,Alopochen aegyptiaca,ALOAEG,Egyptian Goose,1
+52884,Anas acuta,ANAACU,Northern Pintail,1
+52868,Anas crecca,ANACRE,Common Teal,1
+52875,Anas platyrhynchos,ANAPLA,Mallard,1
+52813,Anser albifrons,ANSALB,Greater White-fronted Goose,1
+52815,Anser anser,ANSANS,Greylag Goose,1
+52812,Anser brachyrhynchus,ANSBRA,Pink-footed Goose,1
+52814,Anser erythropus,ANSERY,Lesser White-fronted Goose,1
+52811,Anser fabalis,ANSFAB,Bean Goose,1
+57798,Anthus pratensis,ANTPRA,Meadow Pipit,
+57804,Anthus spinoletta,ANTSPI,Water Pipit,
+57802,Anthus trivialis,ANTTRI,Tree Pipit,
+55328,Apus apus,APUAPU,Common Swift,
+52684,Ardea alba,CASALB,Great White Egret,1
+52674,Ardea cinerea,ARDCIN,Grey Heron,1
+55128,Asio flammeus,ASIFLA,Short-eared Owl,
+52903,Aythya ferina,AYTFER,Common Pochard,1
+52910,Aythya fuligula,AYTFUL,Tufted Duck,1
+52912,Aythya marila,AYTMAR,Greater Scaup,1
+58082,Bombycilla garrulus,BOMGAR,Bohemian Waxwing,
+52730,Botaurus stellaris,BOTSTE,Eurasian Bittern,1
+52823,Branta bernicla,BRABER,Brent Goose,1
+52821,Branta canadensis,BRACAN,Canada Goose,1
+55008,Bubo bubo,BUBBUB,Eurasian Eagle-owl,1
+52925,Bucephala clangula,BUCCLA,Common Goldeneye,1
+53137,Buteo buteo,BUTBUT,Eurasian Buzzard,1
+53144,Buteo lagopus,BUTLAG,Rough-legged Buzzard,1
+53938,Calidris alpina,CALALP,Dunlin,
+53943,Calidris pugnax,PHIPUG,Ruff,
+55209,Caprimulgus europaeus,CAPEUR,European Nightjar,
+53825,Charadrius dubius,CHADUB,Little Ringed Plover,
+52744,Ciconia ciconia,CICCIC,White Stork,1
+53021,Circus aeruginosus,CIRAER,Western Marsh-harrier,
+53029,Circus cyaneus,CIRCYA,Hen Harrier,
+53031,Circus macrourus,CIRMAC,Pallid Harrier,
+53033,Circus pygargus,CIRPYG,Montagu's Harrier,
+54105,Columba palumbus,COLPAL,Common Woodpigeon,
+53434,Coturnix coturnix,COTCOT,Common Quail,
+54799,Cuculus canorus,CUCCAN,Common Cuckoo,
+58460,Cyanecula svecica,LUSSVE,Bluethroat,
+59909,Cyanistes caeruleus,CYACAE,Eurasian Blue Tit,
+52804,Cygnus atratus,CYGATR,Black Swan,1
+52807,Cygnus cygnus,CYGCYG,Whooper Swan,1
+52803,Cygnus olor,CYGOLO,Mute Swan,1
+57746,Delichon urbicum,DELURB,Northern House Martin,
+52694,Egretta garzetta,EGRGAR,Little Egret,1
+61871,Emberiza hortulana,EMBHOR,Ortolan Bunting,
+61900,Emberiza schoeniclus,EMBSCH,Reed Bunting,
+53247,Falco peregrinus,FALPER,Peregrine Falcon,1
+53234,Falco subbuteo,FALSUB,Eurasian Hobby,
+53226,Falco vespertinus,FALVES,Red-footed Falcon,
+59049,Ficedula albicollis,FICALB,Collared Flycatcher,
+59048,Ficedula hypoleuca,FICHYP,European Pied Flycatcher,
+61286,Fringilla coelebs,FRICOE,Common Chaffinch,
+61288,Fringilla montifringilla,FRIMON,Brambling,
+53878,Gallinago gallinago,GALGAL,Common Snipe,
+60727,Garrulus glandarius,GARGLA,Eurasian Jay,
+53560,Grus grus,GRUGRU,Common Crane,
+52986,Haliaeetus albicilla,HALALB,White-tailed Sea-eagle,1
+57729,Hirundo rustica,HIRRUS,Barn Swallow,
+56121,Jynx torquilla,JYNTOR,Eurasian Wryneck,
+60470,Lanius collurio,LANCOL,Red-backed Shrike,
+60482,Lanius excubitor,LANTOR,Great Grey Shrike,
+53982,Larus argentatus,LARARG,European Herring Gull,1
+53970,Larus canus,LARCAN,Mew Gull,1
+53974,Larus marinus,LARMAR,Great Black-backed Gull,1
+53995,Larus ridibundus,CHRRID,Black-headed Gull,1
+53888,Limosa limosa,LIMLIM,Black-tailed Godwit,
+61366,Linaria cannabina,CARCAN,Common Linnet,
+61408,Loxia curvirostra,LOXCUR,Red Crossbill,
+57683,Lullula arborea,LULARB,Woodlark,
+58455,Luscinia megarhynchos,LUSMEG,Common Nightingale,
+52862,Mareca penelope,ANAPEN,Eurasian Wigeon,1
+52866,Mareca strepera,ANASTR,Gadwall,1
+52927,Mergellus albellus,MERALB,Smew,1
+52931,Mergus merganser,MERMER,Goosander,1
+52978,Milvus migrans,MILMIG,Black Kite,
+52977,Milvus milvus,MILMIL,Red Kite,
+57821,Motacilla alba,MOTALB,White Wagtail,
+57826,Motacilla flava,MOTFLA,Western Yellow Wagtail,
+52899,Netta rufina,NETRUF,Red-crested Pochard,1
+53897,Numenius arquata,NUMARQ,Eurasian Curlew,
+58539,Oenanthe oenanthe,OENOEN,Northern Wheatear,
+60449,Oriolus oriolus,ORIORI,Eurasian Golden Oriole,
+52947,Pandion haliaetus,PANHAL,Osprey,
+60925,Passer domesticus,PASDOM,House Sparrow,
+52613,Pelecanus crispus,PELCRI,Dalmatian Pelican,1
+52610,Pelecanus onocrotalus,PELONO,Great White Pelican,1
+52958,Pernis apivorus,PERAPI,European Honey-buzzard,
+52629,Phalacrocorax carbo,PHACAR,Great Cormorant,1
+58496,Phoenicurus ochruros,PHOOCH,Black Redstart,
+58497,Phoenicurus phoenicurus,PHOPHO,Common Redstart,
+58861,Phylloscopus collybita,PHYCOL,Common Chiffchaff,
+58883,Phylloscopus inornatus,PHYINO,Yellow-browed Warbler,
+58868,Phylloscopus sibilatrix,PHYSIB,Wood Warbler,
+58860,Phylloscopus trochilus,PHYLUS,Willow Warbler,
+60753,Pica pica,PICPIC,Eurasian Magpie,1
+52779,Platalea leucorodia,PLALEU,Eurasian Spoonbill,
+52489,Podiceps cristatus,PODCRI,Great Crested Grebe,1
+52491,Podiceps nigricollis,PODNIG,Black-necked Grebe,1
+53681,Porphyrio porphyrio,PORRIO,Purple Swamphen,1
+54565,Psittacula krameri,PSIKRA,Rose-ringed Parakeet,
+57697,Riparia riparia,RIPRIP,Collared Sand Martin,
+58512,Saxicola rubetra,SAXRUB,Whinchat,
+58515,Saxicola torquatus,SAXUBI,Common Stonechat,
+61290,Serinus serinus,SERSER,European Serin,
+52914,Somateria mollissima,SOMMOL,Common Eider,1
+52896,Spatula clypeata,ANACLY,Northern Shoveler,
+52890,Spatula querquedula,ANAQUE,Garganey,
+61340,Spinus spinus,CARSPI,Eurasian Siskin,
+54025,Sterna hirundo,STEHIR,Common Tern,
+54154,Streptopelia decaocto,STRDEC,Eurasian Collared-dove,
+54149,Streptopelia turtur,STRTUR,European Turtle-dove,
+60851,Sturnus vulgaris,STUVUL,Common Starling,
+58952,Sylvia atricapilla,SYLATR,Eurasian Blackcap,
+58953,Sylvia borin,SYLBOR,Garden Warbler,
+58961,Sylvia communis,SYLCOM,Common Whitethroat,
+58955,Sylvia curruca,SYLCUR,Lesser Whitethroat,
+52477,Tachybaptus ruficollis,TACRUF,Little Grebe,1
+52839,Tadorna tadorna,TADTAD,Common Shelduck,1
+54016,Thalasseus sandvicensis,STESAN,Sandwich Tern,
+53910,Tringa glareola,TRIGLA,Wood Sandpiper,
+53904,Tringa nebularia,TRINEB,Common Greenshank,
+53908,Tringa ochropus,TRIOCH,Green Sandpiper,1
+53902,Tringa totanus,TRITOT,Common Redshank,
+58254,Turdus iliacus,TURILI,Redwing,
+58252,Turdus philomelos,TURPHI,Song Thrush,
+58255,Turdus pilaris,TURPIL,Fieldfare,1
+58265,Turdus torquatus,TURTOR,Ring Ouzel,
+55871,Upupa epops,UPUEPO,Common Hoopoe,
+53792,Vanellus vanellus,VANVAN,Northern Lapwing,

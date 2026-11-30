@@ -1,0 +1,25 @@
+production_system_outbreak,species_outbreak,poultry_category
+breeding,Chicken,Breeding chickens
+egg,Chicken,Laying hens
+fattening,Chicken,Broilers
+mixed,Chicken,Other
+other,Chicken,Other
+breeding,Common quail,Other
+breeding,Domestic duck,Breeding (ducks and geese)
+fattening,Domestic duck,Fattening (ducks and geese)
+foie gras,Domestic duck,Foie gras (ducks and geese)
+mixed,Domestic duck,Other
+breeding,Domestic goose,Breeding (ducks and geese)
+fattening,Domestic goose,Fattening (ducks and geese)
+foie gras,Domestic goose,Foie gras (ducks and geese)
+mixed,Domestic goose,Other
+fattening,Domestic guineafowl,Other
+breeding,Turkey,Breeding turkeys
+fattening,Turkey,Fattening turkeys
+mixed,Turkey,Other
+breeding,Other,Other
+fattening,Other,Other
+breeding,Mixed,Other
+fattening,Mixed,Other
+mixed,Mixed,Other
+other,Mixed,Other

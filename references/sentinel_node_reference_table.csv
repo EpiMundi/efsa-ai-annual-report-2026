@@ -1,0 +1,15 @@
+country,node_n,node_name,node_lat,node_long,nodetext_lat,nodetext_long
+Estonia,1,Gulf of Finland,59.98978472,26.65370202,59.98978472,29.5
+Finland,1,Gulf of Finland,59.98978472,26.65370202,59.98978472,29.5
+Lithuania,2,Southern Baltic Sea,56.783275,19.11260249,55.6602331,17.5
+Latvia,2,Southern Baltic Sea,56.783275,19.11260249,55.6602331,17.5
+Sweden,2,Southern Baltic Sea,56.783275,19.11260249,55.6602331,17.5
+Ukraine,3,Western Black Sea,45.656291,31.37617,44.319369,31.37617
+Georgia,4,Eastern Black Sea,42.589595,40.239725,42.589595,36.5
+Netherlands,5,Wadden sea,53.3396313,4.86830338,54.48,3.184836985
+Switzerland,6,Lake Constance,47.615922,9.393305,46.48209805,9.393305
+Austria,6,Lake Constance,47.615922,9.393305,46.48209805,9.393305
+Germany,6,Lake Constance,47.615922,9.393305,46.48209805,9.393305
+Italy,7,Veneto regions,44.62022426,13.2680463,43.71147479,14.5501411
+France,8,Camargue,42.99492488,4.49356062,41.9564835,6.034233794
+Spain,9,Gulf of Cadiz,36.8069247,-7.232959165,35.6,-9

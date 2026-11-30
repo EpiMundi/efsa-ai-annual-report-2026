@@ -1,0 +1,10 @@
+sampmattype_desc,sampmatcode_base_desc,sampmatcode_prod_desc,species_type,farm_related
+Animal sample,Non-food matrices,Wild or gathered or hunted,Wild animals,No
+Animal sample,Non-food matrices,Farmed / cultivated / aquaculture,Domestic animals,Yes
+Animal sample,Non-food matrices,Farmed / cultivated / aquaculture$Outdoor/free-range growing condition,Domestic animals,Yes
+Environmental sample,Land,Not Available,Environment - nature,No
+Environmental sample,"Running water (rivers, streams etc)",Not Available,Environment - nature,No
+Environmental sample,"Stillwater (ponds, lakes, swamps etc)",Not Available,Environment - nature,No
+Environmental sample,Non-food matrices,Not Available,Environment - farm/abattoir,Yes
+Environmental sample,Naturally occurring freshwater,Not Available,Environment - nature,No
+Environmental sample,Sediment,Not Available,Environment - nature,No

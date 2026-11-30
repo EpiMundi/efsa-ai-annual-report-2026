@@ -1,0 +1,33 @@
+analysis_type,anmethcode_desc
+Serology,Enzyme-linked immunosorbent assay (ELISA)
+Serology,IgG ELISA
+Serology,Hemagglutination-inhibition assay for H5
+Serology,Hemagglutination inhibition test
+Serology,Hemagglutination-inhibition assay for H7
+Serology,Agar gel immunodiffusion test (AGID)
+Serology,Virus neutralisation test (VN)
+Serology,IgM-capture ELISA (MAC-ELISA)
+Virology,PCR-based methods
+Virology,Real-Time Reverse-transcription PCR
+Virology,TaqMan RT-PCR
+Virology,Sanger sequencing
+Virology,dRT-PCR
+Virology,Sequencing
+Virology,QRT-PCR
+Virology,Egg isolation
+Virology,Whole genome sequencing
+Virology,Reverse-transcription PCR (RT-PCR)
+Virology,PCR
+Virology,Quantitative polymerase chain reaction (QPCR)
+Virology,Real-time PCR (CEN TC275/WG6)
+Virology,Next Generation Sequencing (NGS)
+Virology,M-gene RRT-PCR
+Virology,H5-specific RRT-PCR
+Virology,Genome sequencing
+Virology,Pathotyping LPAI/HPAI
+Virology,Next - Generation Sequencing (NGS)
+Virology,Metagenomics Next Generation Sequencing (mNGS)
+Virology,Nested PCR (Nested Polymerase Chain Reaction)
+Virology,Molecular characterisation/Genotyping method
+Virology,Tissue culture infection test
+Virology,"Isolation (Cell, Egg, Mouse)"

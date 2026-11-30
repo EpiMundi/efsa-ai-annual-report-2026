@@ -1,0 +1,640 @@
+,sampmatcode_source_desc,common_name_ssd2,order_ssd2,family_ssd2,genus_ssd2,species_ssd2,scientific_name_ssd2,identification_level_ssd2,species_group,scientific_name,common_name,order
+1,Short-billed Gull (as animal),Short-billed Gull,Charadriiformes,Laridae,Larus,Larus brachyrhynchus,Larus brachyrhynchus,species,Colony-breeding seabirds,Larus brachyrhynchus,Short-billed Gull,Charadriiformes
+2,Wandering Whistling Duck (as animal),Wandering Whistling Duck,Anseriformes,Anatidae,Dendrocygna,Dendrocygna arcuata,Dendrocygna arcuata,species,Waterfowl,Dendrocygna arcuata,Wandering Whistling Duck,Anseriformes
+3,Violet Turaco (as animal),Violet Turaco,Musophagiformes,Musophagidae,Musophaga,Musophaga violacea,Musophaga violacea,species,Other,Musophaga violacea,Violet Turaco,Musophagiformes
+4,Tits and Chickadees (as animal),Tits and Chickadees,Passeriformes,Paridae,Parus/Poecile,Unspecified,Parus/Poecile spp.,genus,Other,Paridae,Paridae,Passeriformes
+5,Sulids (as animal),Sulids,Suliformes,Sulidae,Sula/Morus,Unspecified,Sula/Morus spp.,genus,Colony-breeding seabirds,Sulidae,Sulidae,Suliformes
+6,European Herring Gull (European) (as animal),Western European Herring Gull,Charadriiformes,Laridae,Larus,Larus argentatus argenteus,Larus argentatus argenteus,species,Colony-breeding seabirds,Larus argentatus,European Herring Gull,Charadriiformes
+7,Quail (as animal),Quail,Galliformes,Phasianidae,Coturnix/Callipepla,Unspecified,Coturnix/Callipepla spp.,genus,Other,Phasianidae,Phasianidae,Galliformes
+8,Rock Pigeon (nominate) (as animal),Pigeon,Columbiformes,Columbidae,Columba,Columba livia livia,Columba livia livia,species,Other,Columba livia,Rock Dove,Columbiformes
+9,Rock Dove (as animal),Pigeon,Columbiformes,Columbidae,Columba,Columba livia livia,Columba livia livia,species,Other,Columba livia,Rock Dove,Columbiformes
+10,Pigeon (as animal),Pigeon,Columbiformes,Columbidae,Columba,Columba livia domestica,Columba livia domestica,species,Other,Columba livia,Rock Dove,Columbiformes
+11,Partridge (as animal),Partridge,Galliformes,Phasianidae,Perdix/Alectoris,Unspecified,Perdix/Alectoris spp.,genus,Other,Phasianidae,Phasianidae,Galliformes
+12,Olive bee-eater (as animal),Olive bee-eater,Coraciiformes,Meropidae,Merops,Merops superciliosus,Merops superciliosus,species,Other,Merops superciliosus,Olive bee-eater,Coraciiformes
+13,Not Available,Not available,Unspecified,Unspecified,Unspecified,Unspecified,Unspecified,none,Not Available,Unspecified,NA,NA
+14,European Herring Gull (Scandinavian) (as animal),Scandinavian Herring Gull,Charadriiformes,Laridae,Larus,Larus argentatus argentatus,Larus argentatus argentatus,species,Colony-breeding seabirds,Larus argentatus,European Herring Gull,Charadriiformes
+15,Little Shearwater (as animal),Little Shearwater,Procellariiformes,Procellariidae,Puffinus,Puffinus assimilis,Puffinus assimilis,species,Colony-breeding seabirds,Puffinus assimilis,Little Shearwater,Procellariiformes
+16,Little Crake (as animal),Little Crake,Gruiformes,Rallidae,Porzana,Porzana parva,Porzana parva,species,Other,Zapornia parva,Little Crake,Gruiformes
+17,Least Grebe (as animal),Least Grebe,Podicipediformes,Podicipedidae,Tachybaptus,Tachybaptus dominicus,Tachybaptus dominicus,species,Other,Tachybaptus dominicus,Least Grebe,Podicipediformes
+18,Kinglets (as animal),Kinglets,Passeriformes,Regulidae,Regulus/Corthylio,Unspecified,Regulus/Corthylio spp.,genus,Other,Regulidae,Regulidae,Passeriformes
+19,Kingfishers (as animal),Kingfishers,Coraciiformes,Alcedinidae,Alcedo/Ceryle/Megaceryle,Unspecified,Alcedo/Ceryle/Megaceryle spp.,genus,Other,Alcedinidae,Alcedinidae,Coraciiformes
+20,Jays (as animal),Jays,Passeriformes,Corvidae,Garrulus/Cyanocitta,Unspecified,Garrulus/Cyanocitta spp.,genus,Other,Corvidae,Corvidae,Passeriformes
+21,Hawaiian Duck (as animal),Hawaiian Duck,Anseriformes,Anatidae,Anas,Anas wyvilliana,Anas wyvilliana,species,Waterfowl,Anas wyvilliana,Hawaiian Duck,Anseriformes
+22,Herring/ Caspian/ Yellow-legged Gull (as animal),Herring/ Caspian/ Yellow-legged Gull,Charadriiformes,Laridae,Larus,Larus argentatus/L. cachinnans/L. michahellis,Larus argentatus/L. cachinnans/L. michahellis,species,Colony-breeding seabirds,Larus argentatus,European Herring Gull,Charadriiformes
+23,Green peafowl (as animal),Green peafowl,Galliformes,Phasianidae,Pavo,Pavo muticus,Pavo muticus,species,Other,Pavo muticus,Green peafowl,Galliformes
+24,Goose fattening animal (as animal),Goose,Anseriformes,Anatidae,Anser/Branta,Unspecified,Anser/Branta spp.,genus,Waterfowl,Anatidae,Anatidae,Anseriformes
+25,Goose breeding flock (as animals),Goose,Anseriformes,Anatidae,Anser/Branta,Unspecified,Anser/Branta spp.,genus,Waterfowl,Anatidae,Anatidae,Anseriformes
+26,Goose (as animal),Goose,Anseriformes,Anatidae,Anser/Branta,Unspecified,Anser/Branta spp.,genus,Waterfowl,Anatidae,Anatidae,Anseriformes
+27,Generic Vulture (as animal),Generic Vulture,Accipitriformes,Accipitridae/Cathartidae,Unspecified,Unspecified,Accipitridae/Cathartidae,family,Raptors,Accipitriformes,Accipitriformes,Accipitriformes
+28,Game or wild bird (as animal),Game or wild bird,Unspecified,Unspecified,Unspecified,Unspecified,Aves,class,Other,Unspecified,NA,NA
+29,Gallus gallus laying hens (as animal),Gallus gallus,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,Gallus gallus domesticus,species,Other,Gallus gallus,Chicken,Galliformes
+30,Gallus gallus broiler (as animal),Gallus gallus,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,Gallus gallus domesticus,species,Other,Gallus gallus,Chicken,Galliformes
+31,Gabar Goshawk (as animal),Gabar Goshawk,Accipitriformes,Accipitridae,Micronisus,Micronisus gabar,Micronisus gabar,species,Raptors,Micronisus gabar,Gabar Goshawk,Accipitriformes
+32,Freshwater molluscs (generic) (as animal),Freshwater molluscs,Unspecified,Unspecified,Unspecified,Unspecified,Mollusca,phylum,Environment,Unspecified,NA,NA
+33,Fischer's Lovebird (as animal),Fischer's Lovebird,Psittaciformes,Psittaculidae,Agapornis,Agapornis fischeri,Agapornis fischeri,species,Other,Agapornis fischeri,Fischer's Lovebird,Psittaciformes
+34,Emu (as animal),Emu,Casuariiformes,Dromaiidae,Dromaius,Dromaius novaehollandiae,Dromaius novaehollandiae,species,Other,Dromaiidae,Emu,Casuariiformes
+35,Domestic Pigeon (as animal),Domestic Pigeon,Columbiformes,Columbidae,Columba,Columba livia domestica,Columba livia domestica,species,Other,Columba livia,Rock Dove,Columbiformes
+36,Demoiselle Crane (as animal),Demoiselle Crane,Gruiformes,Gruidae,Antigone,Antigone virgo,Antigone virgo,species,Other,Grus virgo,Demoiselle Crane,Gruiformes
+37,Cranes (as animal),Cranes,Gruiformes,Gruidae,Grus/Antigone,Unspecified,Grus/Antigone spp.,genus,Other,Gruidae,Gruidae,Gruiformes
+38,Common Myna (as animal),Common Myna,Passeriformes,Sturnidae,Acridotheres,Acridotheres tristis,Acridotheres tristis,species,Other,Acridotheres tristis,Common Myna,Passeriformes
+39,Common Chiffchaff (collybita) (as animal),Common Chiffchaff (collybita),Passeriformes,Phylloscopidae,Phylloscopus,Phylloscopus collybita collybita,Phylloscopus collybita collybita,species,Other,Phylloscopus collybita,Common Chiffchaff,Passeriformes
+40,Carrion Crow (nominate) (as animal),Carrion Crow (nominate),Passeriformes,Corvidae,Corvus,Corvus corone corone,Corvus corone corone,species,Other,Corvus corone,Carrion Crow,Passeriformes
+41,Black-tailed Godwit (European) (as animal),Black-tailed Godwit (European),Charadriiformes,Scolopacidae,Limosa,Limosa limosa,Limosa limosa limosa,species,Other,Limosa limosa,Black-tailed Godwit,Charadriiformes
+42,Bird (as animal),Bird,Unspecified,Unspecified,Unspecified,Unspecified,Aves,class,Other,Unspecified,NA,NA
+43,Bewick's Swan (as animal),Bewick's Swan,Anseriformes,Anatidae,Cygnus,Cygnus columbianus bewickii,Cygnus columbianus bewickii,species,Waterfowl,Cygnus columbianus,Tundra Swan,Anseriformes
+44,Bee-eaters (as animal),Bee-eaters,Coraciiformes,Meropidae,Nyctyornis/Meropogon/Merops,Unspecified,Nyctyornis/Meropogon/Merops spp.,genus,Other,Meropidae,Meropidae,Coraciiformes
+45,Baillon's Crake (as animal),Baillon's Crake,Gruiformes,Rallidae,Porzana,Porzana pusilla,Porzana pusilla,species,Other,Zapornia pusilla,Baillon's Crake,Gruiformes
+46,Yellow-legged Gull (atlantis) (as animal),Yellow-legged Gull (atlantis),Charadriiformes,Laridae,Larus,Larus michahellis atlantis,Larus michahellis atlantis,species,Colony-breeding seabirds,Larus michahellis,Yellow-legged Gull,Charadriiformes
+47,Abyssinian Ground Hornbill (as animal),Abyssinian Ground Hornbill,Bucerotiformes,Bucorvidae,Bucorvus,Bucorvus abyssinicus,Bucorvus abyssinicus,species,Other,Bucorvus abyssinicus,Abyssinian Ground Hornbill,Bucerotiformes
+48,Southern Cassowary (as animal),Southern Cassowary,Casuariiformes,Casuariidae,Casuarius,Casuarius casuarius,Casuarius casuarius,species,Other,Casuarius casuarius,Southern Cassowary,Casuariiformes
+49,Yellow-legged Gull (Mediterranean) (as animal),Yellow-legged Gull (Mediterranean),Charadriiformes,Laridae,Larus,Larus michahellis michahellis,Larus michahellis michahellis,species,Colony-breeding seabirds,Larus michahellis,Yellow-legged Gull,Charadriiformes
+50,Accipitriformes (as animal),Accipitriformes,Accipitriformes,Unspecified,Unspecified,Unspecified,Accipitriformes,order,Raptors,Accipitriformes,Accipitriformes,Accipitriformes
+51,"Kites, Hawks and Eagles (as animal)","Kites, Hawks and Eagles",Accipitriformes,Accipitridae,Unspecified,Unspecified,Accipitridae,family,Raptors,Accipitridae,Accipitridae,Accipitriformes
+52,Accipiter (as animal),Accipiter,Accipitriformes,Accipitridae,Accipiter,Unspecified,Accipiter spp.,genus,Raptors,Accipiter spp.,Accipiter spp.,Accipitriformes
+53,Eurasian Sparrowhawk (as animal),Eurasian Sparrowhawk,Accipitriformes,Accipitridae,Accipiter,Accipiter nisus,Accipiter nisus,species,Raptors,Accipiter nisus,Eurasian Sparrowhawk,Accipitriformes
+54,Eurasian Goshawk (as animal),Eurasian Goshawk,Accipitriformes,Accipitridae,Accipiter,Accipiter gentilis,Accipiter gentilis,species,Raptors,Accipiter gentilis,Northern Goshawk,Accipitriformes
+55,Bearded Vulture (as animal),Bearded Vulture,Accipitriformes,Accipitridae,Gypaetus,Gypaetus barbatus,Gypaetus barbatus,species,Raptors,Gypaetus barbatus,Bearded Vulture,Accipitriformes
+56,Griffon Vulture (as animal),Griffon Vulture,Accipitriformes,Accipitridae,Gyps,Gyps fulvus,Gyps fulvus,species,Raptors,Gyps fulvus,Griffon Vulture,Accipitriformes
+57,Rüppell's Vulture (as animal),Rüppell's Vulture,Accipitriformes,Accipitridae,Gyps,Gyps rueppelli,Gyps rueppelli,species,Raptors,Gyps rueppelli,R�ppell's Vulture,Accipitriformes
+58,White-backed Vulture (as animal),White-backed Vulture,Accipitriformes,Accipitridae,Gyps,Gyps africanus,Gyps africanus,species,Raptors,Gyps africanus,White-backed Vulture,Accipitriformes
+59,Pallas's Fish Eagle (as animal),Pallas's Fish Eagle,Accipitriformes,Accipitridae,Haliaeetus,Haliaeetus leucoryphus,Haliaeetus leucoryphus,species,Raptors,Haliaeetus leucoryphus,Pallas's Fish-eagle,Accipitriformes
+60,White-tailed Eagle (as animal),White-tailed Eagle,Accipitriformes,Accipitridae,Haliaeetus,Haliaeetus albicilla,Haliaeetus albicilla,species,Raptors,Haliaeetus albicilla,White-tailed eagle,Accipitriformes
+61,Booted Eagle (as animal),Booted Eagle,Accipitriformes,Accipitridae,Hieraaetus,Hieraaetus pennatus,Hieraaetus pennatus,species,Raptors,Hieraaetus pennatus,Booted Eagle,Accipitriformes
+62,Milvus (as animal),Milvus,Accipitriformes,Accipitridae,Milvus,Unspecified,Milvus spp.,genus,Raptors,Milvus spp.,Milvus spp.,Accipitriformes
+63,Black Kite (as animal),Black Kite,Accipitriformes,Accipitridae,Milvus,Milvus migrans,Milvus migrans,species,Raptors,Milvus migrans,Black Kite,Accipitriformes
+64,Red Kite (as animal),Red Kite,Accipitriformes,Accipitridae,Milvus,Milvus milvus,Milvus milvus,species,Raptors,Milvus milvus,Red Kite,Accipitriformes
+65,Egyptian Vulture (as animal),Egyptian Vulture,Accipitriformes,Accipitridae,Neophron,Neophron percnopterus,Neophron percnopterus,species,Raptors,Neophron percnopterus,Egyptian Vulture,Accipitriformes
+66,Harris's Hawk (as animal),Harris's Hawk,Accipitriformes,Accipitridae,Parabuteo,Parabuteo unicinctus,Parabuteo unicinctus,species,Raptors,Parabuteo unicinctus,Harris's Hawk,Accipitriformes
+67,European Honey Buzzard (as animal),European Honey Buzzard,Accipitriformes,Accipitridae,Pernis,Pernis apivorus,Pernis apivorus,species,Raptors,Pernis apivorus,European Honey-buzzard,Accipitriformes
+68,Crested Honey Buzzard (as animal),Crested Honey Buzzard,Accipitriformes,Accipitridae,Pernis,Pernis ptilorhynchus,Pernis ptilorhynchus,species,Raptors,Pernis ptilorhynchus,Oriental Honey-buzzard,Accipitriformes
+69,Bateleur (as animal),Bateleur,Accipitriformes,Accipitridae,Terathopius,Terathopius ecaudatus,Terathopius ecaudatus,species,Raptors,Terathopius ecaudatus,Bateleur,Accipitriformes
+70,Cinereous Vulture (as animal),Cinereous Vulture,Accipitriformes,Accipitridae,Aegypius,Aegypius monachus,Aegypius monachus,species,Raptors,Aegypius monachus,Cinereous Vulture,Accipitriformes
+71,Aquila (as animal),Aquila,Accipitriformes,Accipitridae,Aquila,Unspecified,Aquila spp.,genus,Raptors,Aquila spp.,Aquila spp.,Accipitriformes
+72,Bonelli's Eagle (as animal),Bonelli's Eagle,Accipitriformes,Accipitridae,Aquila,Aquila fasciata,Aquila fasciata,species,Raptors,Aquila fasciata,Bonelli's Eagle,Accipitriformes
+73,Eastern Imperial Eagle (as animal),Eastern Imperial Eagle,Accipitriformes,Accipitridae,Aquila,Aquila heliaca,Aquila heliaca,species,Raptors,Aquila heliaca,Eastern Imperial Eagle,Accipitriformes
+74,Golden Eagle (as animal),Golden Eagle,Accipitriformes,Accipitridae,Aquila,Aquila chrysaetos,Aquila chrysaetos,species,Raptors,Aquila chrysaetos,Golden Eagle,Accipitriformes
+75,Spanish Imperial Eagle (as animal),Spanish Imperial Eagle,Accipitriformes,Accipitridae,Aquila,Aquila adalberti,Aquila adalberti,species,Raptors,Aquila adalberti,Spanish Imperial Eagle,Accipitriformes
+76,Steppe eagle (as animal),Steppe eagle,Accipitriformes,Accipitridae,Aquila,Aquila nipalensis,Aquila nipalensis,species,Raptors,Aquila nipalensis,Steppe Eagle,Accipitriformes
+77,Buteo (as animal),Buteo,Accipitriformes,Accipitridae,Buteo,Unspecified,Buteo spp.,genus,Raptors,Buteo spp.,Buteo spp.,Accipitriformes
+78,Common Buzzard (as animal),Common Buzzard,Accipitriformes,Accipitridae,Buteo,Buteo buteo,Buteo buteo,species,Raptors,Buteo buteo,Eurasian Buzzard,Accipitriformes
+79,Long-legged Buzzard (as animal),Long-legged Buzzard,Accipitriformes,Accipitridae,Buteo,Buteo rufinus,Buteo rufinus,species,Raptors,Buteo rufinus,Long-legged Buzzard,Accipitriformes
+80,Rough-legged Buzzard (as animal),Rough-legged Buzzard,Accipitriformes,Accipitridae,Buteo,Buteo lagopus,Buteo lagopus,species,Raptors,Buteo lagopus,Rough-legged Buzzard,Accipitriformes
+81,Short-toed Snake Eagle (as animal),Short-toed Snake Eagle,Accipitriformes,Accipitridae,Circaetus,Circaetus gallicus,Circaetus gallicus,species,Raptors,Circaetus gallicus,Short-toed Snake-eagle,Accipitriformes
+82,Circus (as animal),Circus,Accipitriformes,Accipitridae,Circus,Unspecified,Circus spp.,genus,Raptors,Circus spp.,Circus spp.,Accipitriformes
+83,Hen Harrier (as animal),Hen Harrier,Accipitriformes,Accipitridae,Circus,Circus cyaneus,Circus cyaneus,species,Raptors,Circus cyaneus,Hen Harrier,Accipitriformes
+84,Montagu's Harrier (as animal),Montagu's Harrier,Accipitriformes,Accipitridae,Circus,Circus pygargus,Circus pygargus,species,Raptors,Circus pygargus,Montagu's Harrier,Accipitriformes
+85,Western Marsh Harrier (as animal),Western Marsh Harrier,Accipitriformes,Accipitridae,Circus,Circus aeruginosus,Circus aeruginosus,species,Raptors,Circus aeruginosus,Western Marsh-harrier,Accipitriformes
+86,Greater Spotted Eagle (as animal),Greater Spotted Eagle,Accipitriformes,Accipitridae,Clanga,Clanga clanga,Clanga clanga,species,Raptors,Clanga clanga,Greater Spotted Eagle,Accipitriformes
+87,Black-winged Kite (as animal),Black-winged Kite,Accipitriformes,Accipitridae,Elanus,Elanus caeruleus,Elanus caeruleus,species,Raptors,Elanus caeruleus,Black-winged Kite,Accipitriformes
+88,Osprey (as animal),Osprey,Accipitriformes,Pandionidae,Pandion,Pandion haliaetus,Pandion haliaetus,species,Raptors,Pandion haliaetus,Osprey,Accipitriformes
+89,Turkey Vulture (as animal),Turkey Vulture,Cathartiformes,Cathartidae,Cathartes,Cathartes aura,Cathartes aura,species,Other,Cathartes aura,Turkey Vulture,Accipitriformes
+90,Great Spotted Cuckoo (as animal),Great Spotted Cuckoo,Cuculiformes,Cuculidae,Clamator,Clamator glandarius,Clamator glandarius,species,Other,Clamator glandarius,Great Spotted Cuckoo,Cuculiformes
+91,Common Cuckoo (as animal),Common Cuckoo,Cuculiformes,Cuculidae,Cuculus,Cuculus canorus,Cuculus canorus,species,Other,Cuculus canorus,Common Cuckoo,Cuculiformes
+92,Falconiformes (as animal),Falconiformes,Falconiformes,Unspecified,Unspecified,Unspecified,Falconiformes,order,Raptors,Falconiformes,Falconiformes,Falconiformes
+93,Falcons and Caracaras (as animal),Falcons and Caracaras,Falconiformes,Falconidae,Unspecified,Unspecified,Falconidae,family,Raptors,Falconidae,Falconidae,Falconiformes
+94,Falco (as animal),Falco,Falconiformes,Falconidae,Falco,Unspecified,Falco spp.,genus,Raptors,Falco spp.,Falco spp.,Falconiformes
+95,American Kestrel (as animal),American Kestrel,Falconiformes,Falconidae,Falco,Falco sparverius,Falco sparverius,species,Raptors,Falco sparverius,American Kestrel,Falconiformes
+96,Peregrine Falcon (as animal),Peregrine Falcon,Falconiformes,Falconidae,Falco,Falco peregrinus,Falco peregrinus,species,Raptors,Falco peregrinus,Peregrine Falcon,Falconiformes
+97,Red-footed Falcon (as animal),Red-footed Falcon,Falconiformes,Falconidae,Falco,Falco vespertinus,Falco vespertinus,species,Raptors,Falco vespertinus,Red-footed Falcon,Falconiformes
+98,Saker Falcon (as animal),Saker Falcon,Falconiformes,Falconidae,Falco,Falco cherrug,Falco cherrug,species,Raptors,Falco cherrug,Saker Falcon,Falconiformes
+99,Common Kestrel (as animal),Common Kestrel,Falconiformes,Falconidae,Falco,Falco tinnunculus,Falco tinnunculus,species,Raptors,Falco tinnunculus,Common Kestrel,Falconiformes
+100,Eleonora's Falcon (as animal),Eleonora's Falcon,Falconiformes,Falconidae,Falco,Falco eleonorae,Falco eleonorae,species,Raptors,Falco eleonorae,Eleonora's Falcon,Falconiformes
+101,Eurasian Hobby (as animal),Eurasian Hobby,Falconiformes,Falconidae,Falco,Falco subbuteo,Falco subbuteo,species,Raptors,Falco subbuteo,Eurasian Hobby,Falconiformes
+102,Gyrfalcon (as animal),Gyrfalcon,Falconiformes,Falconidae,Falco,Falco rusticolus,Falco rusticolus,species,Raptors,Falco rusticolus,Gyrfalcon,Falconiformes
+103,Lanner Falcon (as animal),Lanner Falcon,Falconiformes,Falconidae,Falco,Falco biarmicus,Falco biarmicus,species,Raptors,Falco biarmicus,Lanner Falcon,Falconiformes
+104,Lesser Kestrel (as animal),Lesser Kestrel,Falconiformes,Falconidae,Falco,Falco naumanni,Falco naumanni,species,Raptors,Falco naumanni,Lesser Kestrel,Falconiformes
+105,Merlin (as animal),Merlin,Falconiformes,Falconidae,Falco,Falco columbarius,Falco columbarius,species,Raptors,Falco columbarius,Merlin,Falconiformes
+106,Galliformes (as animal),Galliformes,Galliformes,Unspecified,Unspecified,Unspecified,Galliformes,order,Other,Galliformes,Galliformes,Galliformes
+107,Helmeted Guineafowl (as animal),Helmeted Guineafowl,Galliformes,Numididae,Numida,Numida meleagris,Numida meleagris,species,Other,Numida meleagris,Helmeted Guineafowl,Galliformes
+108,Guineafowl (as animal),Guineafowl,Galliformes,Numididae,Numida,Numida meleagris,Numida meleagris,species,Other,Numida meleagris,Helmeted Guineafowl,Galliformes
+109,Pheasants and Allies (as animal),Pheasants and Allies,Galliformes,Phasianidae,Unspecified,Unspecified,Phasianidae,family,Other,Phasianidae,Phasianidae,Galliformes
+110,Generic poultry (as animal),Generic poultry,Galliformes,Phasianidae,Unspecified,Unspecified,Phasianidae,family,Other,Phasianidae,Phasianidae,Galliformes
+111,Chukar Partridge (as animal),Chukar Partridge,Galliformes,Phasianidae,Alectoris,Alectoris chukar,Alectoris chukar,species,Other,Alectoris chukar,Chukar,Galliformes
+112,Red-legged Partridge (as animal),Red-legged Partridge,Galliformes,Phasianidae,Alectoris,Alectoris rufa,Alectoris rufa,species,Other,Alectoris rufa,Red-legged Partridge,Galliformes
+113,Rock Partridge (as animal),Rock Partridge,Galliformes,Phasianidae,Alectoris,Alectoris graeca,Alectoris graeca,species,Other,Alectoris graeca,Rock Partridge,Galliformes
+114,Wild Turkey (as animal),Wild Turkey,Galliformes,Phasianidae,Meleagris,Meleagris gallopavo,Meleagris gallopavo,species,Other,Meleagris gallopavo,Wild Turkey,Galliformes
+115,Turkey fattening animal (as animal),Turkey,Galliformes,Phasianidae,Meleagris,Meleagris gallopavo,Meleagris gallopavo,species,Other,Meleagris gallopavo,Wild Turkey,Galliformes
+116,Turkey breeding flock (as animals),Turkey,Galliformes,Phasianidae,Meleagris,Meleagris gallopavo,Meleagris gallopavo,species,Other,Meleagris gallopavo,Wild Turkey,Galliformes
+117,Turkey (as animal),Turkey,Galliformes,Phasianidae,Meleagris,Meleagris gallopavo,Meleagris gallopavo,species,Other,Meleagris gallopavo,Wild Turkey,Galliformes
+118,Indian Peafowl (as animal),Indian Peafowl,Galliformes,Phasianidae,Pavo,Pavo cristatus,Pavo cristatus,species,Other,Pavo cristatus,Peafowl,Galliformes
+119,Perdix (as animal),Perdix,Galliformes,Phasianidae,Perdix,Unspecified,Perdix spp.,genus,Other,Perdix spp.,Perdix spp.,Galliformes
+120,Grey Partridge (as animal),Grey Partridge,Galliformes,Phasianidae,Perdix,Perdix perdix,Perdix perdix,species,Other,Perdix perdix,Grey Partridge,Galliformes
+121,Phasianus (as animal),Pheasants (Phasianus),Galliformes,Phasianidae,Phasianus,Unspecified,Phasianus spp.,genus,Other,Phasianus spp.,Phasianus spp.,Galliformes
+122,Pheasant (as animal),Pheasant,Galliformes,Phasianidae,Phasianus,Phasianus colchicus,Phasianus colchicus,species,Other,Phasianus colchicus,Common Pheasant,Galliformes
+123,Common Pheasant (as animal),Pheasant,Galliformes,Phasianidae,Phasianus,Phasianus colchicus,Phasianus colchicus,species,Other,Phasianus colchicus,Common Pheasant,Galliformes
+124,Western Capercaillie (as animal),Western Capercaillie,Galliformes,Phasianidae,Tetrao,Tetrao urogallus,Tetrao urogallus,species,Other,Tetrao urogallus,Western Capercaillie,Galliformes
+125,Hazel Grouse (as animal),Hazel Grouse,Galliformes,Phasianidae,Tetrastes,Tetrastes bonasia,Tetrastes bonasia,species,Other,Tetrastes bonasia,Hazel Grouse,Galliformes
+126,Common Quail (as animal),Common Quail,Galliformes,Phasianidae,Coturnix,Coturnix coturnix,Coturnix coturnix,species,Other,Coturnix coturnix,Common Quail,Galliformes
+127,Black Francolin (as animal),Black Francolin,Galliformes,Phasianidae,Francolinus,Francolinus francolinus,Francolinus francolinus,species,Other,Francolinus francolinus,Black Francolin,Galliformes
+128,Gallus gallus breeding flock (as animals),Gallus gallus,Galliformes,Phasianidae,Gallus,Gallus gallus,Gallus gallus,species,Other,Gallus gallus,Chicken,Galliformes
+129,Gallus gallus (chicken) (as animal),Gallus gallus,Galliformes,Phasianidae,Gallus,Gallus gallus,Gallus gallus,species,Other,Gallus gallus,Chicken,Galliformes
+130,Rock Ptarmigan (as animal),Rock Ptarmigan,Galliformes,Phasianidae,Lagopus,Lagopus muta,Lagopus muta,species,Other,Lagopus muta,Rock Ptarmigan,Galliformes
+131,Willow Ptarmigan (as animal),Willow Ptarmigan,Galliformes,Phasianidae,Lagopus,Lagopus lagopus,Lagopus lagopus,species,Other,Lagopus lagopus,Willow Grouse,Galliformes
+132,Black Grouse (as animal),Black Grouse,Galliformes,Phasianidae,Lyrurus,Lyrurus tetrix,Lyrurus tetrix,species,Other,Lyrurus tetrix,Black Grouse,Galliformes
+133,Gavia (as animal),Gavia,Gaviiformes,Gaviidae,Gavia,Unspecified,Gavia spp.,genus,Other,Gavia spp.,Gavia spp.,Gaviiformes
+134,Black-throated Loon (as animal),Black-throated Loon,Gaviiformes,Gaviidae,Gavia,Gavia arctica,Gavia arctica,species,Other,Gavia arctica,Arctic Loon,Gaviiformes
+135,Common Loon (as animal),Common Loon,Gaviiformes,Gaviidae,Gavia,Gavia immer,Gavia immer,species,Other,Gavia immer,Common Loon,Gaviiformes
+136,Red-throated Loon (as animal),Red-throated Loon,Gaviiformes,Gaviidae,Gavia,Gavia stellata,Gavia stellata,species,Other,Gavia stellata,Red-throated Loon,Gaviiformes
+137,Gruiformes (as animal),Gruiformes,Gruiformes,Unspecified,Unspecified,Unspecified,Gruiformes,order,Other,Gruiformes,Gruiformes,Gruiformes
+138,Grus (as animal),Grus,Gruiformes,Gruidae,Grus,Unspecified,Grus spp.,genus,Other,Grus spp.,Grus spp.,Gruiformes
+139,Common Crane (as animal),Common Crane,Gruiformes,Gruidae,Grus,Grus grus,Grus grus,species,Other,Grus grus,Common Crane,Gruiformes
+140,"Rails, Crakes and Coots (as animal)","Rails, Crakes and Coots",Gruiformes,Rallidae,Unspecified,Unspecified,Rallidae,family,Other,Rallidae,Rallidae,Gruiformes
+141,Corn Crake (as animal),Corn Crake,Gruiformes,Rallidae,Crex,Crex crex,Crex crex,species,Other,Crex crex,Corncrake,Gruiformes
+142,Eurasian Coot (as animal),Eurasian Coot,Gruiformes,Rallidae,Fulica,Fulica atra,Fulica atra,species,Other,Fulica atra,Common Coot,Gruiformes
+143,Red-knobbed Coot (as animal),Red-knobbed Coot,Gruiformes,Rallidae,Fulica,Fulica cristata,Fulica cristata,species,Other,Fulica cristata,Red-knobbed Coot,Gruiformes
+144,Common Moorhen (as animal),Common Moorhen,Gruiformes,Rallidae,Gallinula,Gallinula chloropus,Gallinula chloropus,species,Other,Gallinula chloropus,Common Moorhen,Gruiformes
+145,Western Swamphen (as animal),Western Swamphen,Gruiformes,Rallidae,Porphyrio,Porphyrio porphyrio,Porphyrio porphyrio,species,Other,Porphyrio porphyrio,Purple Swamphen,Gruiformes
+146,Spotted Crake (as animal),Spotted Crake,Gruiformes,Rallidae,Porzana,Porzana porzana,Porzana porzana,species,Other,Porzana porzana,Spotted Crake,Gruiformes
+147,Water Rail (as animal),Water Rail,Gruiformes,Rallidae,Rallus,Rallus aquaticus,Rallus aquaticus,species,Other,Rallus aquaticus,Western Water Rail,Gruiformes
+148,Great Bustard (as animal),Great Bustard,Otidiformes,Otididae,Otis,Otis tarda,Otis tarda,species,Other,Otis tarda,Great Bustard,Otidiformes
+149,Little Bustard (as animal),Little Bustard,Otidiformes,Otididae,Tetrax,Tetrax tetrax,Tetrax tetrax,species,Other,Tetrax tetrax,Little Bustard,Otidiformes
+150,Passeriformes (as animal),Passeriformes,Passeriformes,Unspecified,Unspecified,Unspecified,Passeriformes,order,Other,Passeriformes,Passeriformes,Passeriformes
+151,"Reed Warblers, Grauer's Warbler and Allies (as animal)","Reed Warblers, Grauer's Warbler and Allies",Passeriformes,Acrocephalidae,Unspecified,Unspecified,Acrocephalidae,family,Other,Acrocephalidae,Acrocephalidae,Passeriformes
+152,Acrocephalus (as animal),Acrocephalus warblers,Passeriformes,Acrocephalidae,Acrocephalus,Unspecified,Acrocephalus spp.,genus,Other,Acrocephalus spp.,Acrocephalus spp.,Passeriformes
+153,Common Reed Warbler (as animal),Common Reed Warbler,Passeriformes,Acrocephalidae,Acrocephalus,Acrocephalus scirpaceus,Acrocephalus scirpaceus,species,Other,Acrocephalus scirpaceus,Common Reed-warbler,Passeriformes
+154,Great Reed Warbler (as animal),Great Reed Warbler,Passeriformes,Acrocephalidae,Acrocephalus,Acrocephalus arundinaceus,Acrocephalus arundinaceus,species,Other,Acrocephalus arundinaceus,Great Reed-warbler,Passeriformes
+155,Marsh Warbler (as animal),Marsh Warbler,Passeriformes,Acrocephalidae,Acrocephalus,Acrocephalus palustris,Acrocephalus palustris,species,Other,Acrocephalus palustris,Marsh Warbler,Passeriformes
+156,Sedge Warbler (as animal),Sedge Warbler,Passeriformes,Acrocephalidae,Acrocephalus,Acrocephalus schoenobaenus,Acrocephalus schoenobaenus,species,Other,Acrocephalus schoenobaenus,Sedge Warbler,Passeriformes
+157,Hippolais (as animal),Hippolais,Passeriformes,Acrocephalidae,Hippolais,Unspecified,Hippolais spp.,genus,Other,Hippolais spp.,Hippolais spp.,Passeriformes
+158,Icterine Warbler (as animal),Icterine Warbler,Passeriformes,Acrocephalidae,Hippolais,Hippolais icterina,Hippolais icterina,species,Other,Hippolais icterina,Icterine Warbler,Passeriformes
+159,Melodious Warbler (as animal),Melodious Warbler,Passeriformes,Acrocephalidae,Hippolais,Hippolais polyglotta,Hippolais polyglotta,species,Other,Hippolais polyglotta,Melodious Warbler,Passeriformes
+160,Zitting Cisticola (as animal),Zitting Cisticola,Passeriformes,Cisticolidae,Cisticola,Cisticola juncidis,Cisticola juncidis,species,Other,Cisticola juncidis,Zitting Cisticola,Passeriformes
+161,Corvids (as animal),Corvids,Passeriformes,Corvidae,Unspecified,Unspecified,Corvidae,family,Other,Corvidae,Corvidae,Passeriformes
+162,Corvus (as animal),Corvus,Passeriformes,Corvidae,Corvus,Unspecified,Corvus spp.,genus,Other,Corvus spp.,Corvus spp.,Passeriformes
+163,Carrion Crow (as animal),Carrion Crow,Passeriformes,Corvidae,Corvus,Corvus corone,Corvus corone,species,Other,Corvus corone,Carrion Crow,Passeriformes
+164,Northern Raven (as animal),Northern Raven,Passeriformes,Corvidae,Corvus,Corvus corax,Corvus corax,species,Other,Corvus corax,Common Raven,Passeriformes
+165,Hooded crow (as animal),Hooded crow,Passeriformes,Corvidae,Corvus,Corvus cornix,Corvus cornix,species,Other,Corvus cornix,Hooded crow ,Passeriformes
+166,Rook (as animal),Rook,Passeriformes,Corvidae,Corvus,Corvus frugilegus,Corvus frugilegus,species,Other,Corvus frugilegus,Rook,Passeriformes
+167,Western Jackdaw (as animal),Western Jackdaw,Passeriformes,Corvidae,Coloeus,Coloeus monedula,Coloeus monedula,species,Other,Coloeus monedula,Eurasian Jackdaw,Passeriformes
+168,Jackdaw (as animal),Jackdaw,Passeriformes,Corvidae,Coloeus,Coloeus monedula,Coloeus monedula,species,Other,Coloeus monedula,Eurasian Jackdaw,Passeriformes
+169,Inca jay (as animal),Inca jay,Passeriformes,Corvidae,Cyanocorax,Cyanocorax yncas,Cyanocorax yncas,species,Other,Cyanocorax yncas,Inca Jay,Passeriformes
+170,Azure-winged Magpie (as animal),Azure-winged Magpie,Passeriformes,Corvidae,Cyanopica,Cyanopica cyanus,Cyanopica cyanus,species,Other,Cyanopica cyanus,Azure-winged Magpie,Passeriformes
+171,Eurasian Jay (as animal),Eurasian Jay,Passeriformes,Corvidae,Garrulus,Garrulus glandarius,Garrulus glandarius,species,Other,Garrulus glandarius,Eurasian Jay,Passeriformes
+172,Spotted Nutcracker (as animal),Spotted Nutcracker,Passeriformes,Corvidae,Nucifraga,Nucifraga caryocatactes,Nucifraga caryocatactes,species,Other,Nucifraga caryocatactes,Northern Nutcracker,Passeriformes
+173,Magpies (as animal),Magpies,Passeriformes,Corvidae,Pica,Unspecified,Pica spp.,genus,Other,Pica spp.,Pica spp.,Passeriformes
+174,Eurasian Magpie (as animal),Eurasian Magpie,Passeriformes,Corvidae,Pica,Pica pica,Pica pica,species,Other,Pica pica,Eurasian Magpie,Passeriformes
+175,Red-billed Chough (as animal),Red-billed Chough,Passeriformes,Corvidae,Pyrrhocorax,Pyrrhocorax pyrrhocorax,Pyrrhocorax pyrrhocorax,species,Other,Pyrrhocorax pyrrhocorax,Red-billed Chough,Passeriformes
+176,Buntings (as animal),Buntings,Passeriformes,Emberizidae,Emberiza,Unspecified,Emberiza spp.,genus,Other,Emberiza spp.,Emberiza spp.,Passeriformes
+177,Common Reed Bunting (as animal),Common Reed Bunting,Passeriformes,Emberizidae,Emberiza,Emberiza schoeniclus,Emberiza schoeniclus,species,Other,Emberiza schoeniclus,Reed Bunting,Passeriformes
+178,Rock Bunting (as animal),Rock Bunting,Passeriformes,Emberizidae,Emberiza,Emberiza cia,Emberiza cia,species,Other,Emberiza cia,Rock Bunting,Passeriformes
+179,Yellowhammer (as animal),Yellowhammer,Passeriformes,Emberizidae,Emberiza,Emberiza citrinella,Emberiza citrinella,species,Other,Emberiza citrinella,Yellowhammer,Passeriformes
+180,Cirl Bunting (as animal),Cirl Bunting,Passeriformes,Emberizidae,Emberiza,Emberiza cirlus,Emberiza cirlus,species,Other,Emberiza cirlus,Cirl Bunting,Passeriformes
+181,Corn Bunting (as animal),Corn Bunting,Passeriformes,Emberizidae,Emberiza,Emberiza calandra,Emberiza calandra,species,Other,Emberiza calandra,Corn Bunting,Passeriformes
+182,Common Waxbill (as animal),Common Waxbill,Passeriformes,Estrildidae,Estrilda,Estrilda astrild,Estrilda astrild,species,Other,Estrilda astrild,Common Waxbill,Passeriformes
+183,Finches (as animal),Finches,Passeriformes,Fringillidae,Unspecified,Unspecified,Fringillidae,family,Other,Fringillidae,Fringillidae,Passeriformes
+184,Common Redpoll (as animal),Common Redpoll,Passeriformes,Fringillidae,Acanthis,Acanthis flammea,Acanthis flammea,species,Other,Acanthis flammea,Redpoll,Passeriformes
+185,Red Crossbill (as animal),Red Crossbill,Passeriformes,Fringillidae,Loxia,Loxia curvirostra,Loxia curvirostra,species,Other,Loxia curvirostra,Red Crossbill,Passeriformes
+186,Pine Grosbeak (as animal),Pine Grosbeak,Passeriformes,Fringillidae,Pinicola,Pinicola enucleator,Pinicola enucleator,species,Other,Pinicola enucleator,Pine Grosbeak,Passeriformes
+187,Eurasian Bullfinch (as animal),Eurasian Bullfinch,Passeriformes,Fringillidae,Pyrrhula,Pyrrhula pyrrhula,Pyrrhula pyrrhula,species,Other,Pyrrhula pyrrhula,Eurasian Bullfinch,Passeriformes
+188,European Serin (as animal),European Serin,Passeriformes,Fringillidae,Serinus,Serinus serinus,Serinus serinus,species,Other,Serinus serinus,European Serin,Passeriformes
+189,Atlantic Canary (as animal),Atlantic Canary,Passeriformes,Fringillidae,Serinus,Serinus canaria,Serinus canaria,species,Other,Serinus canaria,Island Canary,Passeriformes
+190,Eurasian Siskin (as animal),Eurasian Siskin,Passeriformes,Fringillidae,Spinus,Spinus spinus,Spinus spinus,species,Other,Spinus spinus,Eurasian Siskin,Passeriformes
+191,Carduelis (as animal),Carduelis,Passeriformes,Fringillidae,Carduelis,Unspecified,Carduelis spp.,genus,Other,Carduelis spp.,Carduelis spp.,Passeriformes
+192,European Goldfinch (as animal),European Goldfinch,Passeriformes,Fringillidae,Carduelis,Carduelis carduelis,Carduelis carduelis,species,Other,Carduelis carduelis,European Goldfinch,Passeriformes
+193,European greenfinch (as animal),European greenfinch,Passeriformes,Fringillidae,Chloris,Chloris chloris,Chloris chloris,species,Other,Chloris chloris,European Greenfinch,Passeriformes
+194,Hawfinch (as animal),Hawfinch,Passeriformes,Fringillidae,Coccothraustes,Coccothraustes coccothraustes,Coccothraustes coccothraustes,species,Other,Coccothraustes coccothraustes,Hawfinch,Passeriformes
+195,Fringilla (as animal),Fringilla,Passeriformes,Fringillidae,Fringilla,Unspecified,Fringilla spp.,genus,Other,Fringilla spp.,Fringilla spp.,Passeriformes
+196,Brambling (as animal),Brambling,Passeriformes,Fringillidae,Fringilla,Fringilla montifringilla,Fringilla montifringilla,species,Other,Fringilla montifringilla,Brambling,Passeriformes
+197,Eurasian Chaffinch (as animal),Eurasian Chaffinch,Passeriformes,Fringillidae,Fringilla,Fringilla coelebs,Fringilla coelebs,species,Other,Fringilla coelebs,Common Chaffinch,Passeriformes
+198,Common Linnet (as animal),Common Linnet,Passeriformes,Fringillidae,Linaria,Linaria cannabina,Linaria cannabina,species,Other,Linaria cannabina,Common Linnet,Passeriformes
+199,Twite (as animal),Twite,Passeriformes,Fringillidae,Linaria,Linaria flavirostris,Linaria flavirostris,species,Other,Linaria flavirostris,Twite,Passeriformes
+200,Swallows and Martins (as animal),Swallows and Martins,Passeriformes,Hirundinidae,Unspecified,Unspecified,Hirundinidae,family,Other,Hirundinidae,Hirundinidae,Passeriformes
+201,Western House Martin (as animal),Western House Martin,Passeriformes,Hirundinidae,Delichon,Delichon urbicum,Delichon urbicum,species,Other,Delichon urbicum,Northern House Martin,Passeriformes
+202,House Martin (as animal),House Martin,Passeriformes,Hirundinidae,Delichon,Delichon urbicum,Delichon urbicum,species,Other,Delichon urbicum,Northern House Martin,Passeriformes
+203,Barn swallow (as animal),Barn swallow,Passeriformes,Hirundinidae,Hirundo,Hirundo rustica,Hirundo rustica,species,Other,Hirundo rustica,Barn Swallow,Passeriformes
+204,Eurasian Crag Martin (as animal),Eurasian Crag Martin,Passeriformes,Hirundinidae,Ptyonoprogne,Ptyonoprogne rupestris,Ptyonoprogne rupestris,species,Other,Ptyonoprogne rupestris,Eurasian Crag Martin,Passeriformes
+205,Sand Martin (as animal),Sand Martin,Passeriformes,Hirundinidae,Riparia,Riparia riparia,Riparia riparia,species,Other,Riparia riparia,Collared Sand Martin,Passeriformes
+206,Lanius (as animal),Lanius,Passeriformes,Laniidae,Lanius,Unspecified,Lanius spp.,genus,Other,Lanius spp.,Lanius spp.,Passeriformes
+207,Great Grey Shrike (as animal),Great Grey Shrike,Passeriformes,Laniidae,Lanius,Lanius excubitor,Lanius excubitor,species,Other,Lanius excubitor,Great Grey Shrike,Passeriformes
+208,Lesser Grey Shrike (as animal),Lesser Grey Shrike,Passeriformes,Laniidae,Lanius,Lanius minor,Lanius minor,species,Other,Lanius minor,Lesser Grey Shrike,Passeriformes
+209,Red-backed Shrike (as animal),Red-backed Shrike,Passeriformes,Laniidae,Lanius,Lanius collurio,Lanius collurio,species,Other,Lanius collurio,Red-backed Shrike,Passeriformes
+210,Bushtits (as animal),Bushtits,Passeriformes,Aegithalidae,Unspecified,Unspecified,Aegithalidae,family,Other,Aegithalidae,Aegithalidae,Passeriformes
+211,Long-tailed Tit (as animal),Long-tailed Tit,Passeriformes,Aegithalidae,Aegithalos,Aegithalos caudatus,Aegithalos caudatus,species,Other,Aegithalos caudatus,Long-tailed Tit,Passeriformes
+212,Red-billed Leiothrix (as animal),Red-billed Leiothrix,Passeriformes,Leiothrichidae,Leiothrix,Leiothrix lutea,Leiothrix lutea,species,Other,Leiothrix lutea,Red-billed Leiothrix,Passeriformes
+213,Common Grasshopper Warbler (as animal),Common Grasshopper Warbler,Passeriformes,Locustellidae,Locustella,Locustella naevia,Locustella naevia,species,Other,Locustella naevia,Common Grasshopper-warbler,Passeriformes
+214,Tawny Pipit (as animal),Tawny Pipit,Passeriformes,Motacillidae,Anthus,Anthus campestris,Anthus campestris,species,Other,Anthus campestris,Tawny Pipit,Passeriformes
+215,Tree Pipit (as animal),Tree Pipit,Passeriformes,Motacillidae,Anthus,Anthus trivialis,Anthus trivialis,species,Other,Anthus trivialis,Tree Pipit,Passeriformes
+216,Water Pipit (as animal),Water Pipit,Passeriformes,Motacillidae,Anthus,Anthus spinoletta,Anthus spinoletta,species,Other,Anthus spinoletta,Water Pipit,Passeriformes
+217,Meadow Pipit (as animal),Meadow Pipit,Passeriformes,Motacillidae,Anthus,Anthus pratensis,Anthus pratensis,species,Other,Anthus pratensis,Meadow Pipit,Passeriformes
+218,Wagtail (as animal),Wagtails,Passeriformes,Motacillidae,Motacilla,Unspecified,Motacilla spp.,genus,Other,Motacilla spp.,Motacilla spp.,Passeriformes
+219,Grey Wagtail (as animal),Grey Wagtail,Passeriformes,Motacillidae,Motacilla,Motacilla cinerea,Motacilla cinerea,species,Other,Motacilla cinerea,Grey Wagtail,Passeriformes
+220,Western Yellow Wagtail (as animal),Western Yellow Wagtail,Passeriformes,Motacillidae,Motacilla,Motacilla flava,Motacilla flava,species,Other,Motacilla flava,Western Yellow Wagtail,Passeriformes
+221,White Wagtail (as animal),White Wagtail,Passeriformes,Motacillidae,Motacilla,Motacilla alba,Motacilla alba,species,Other,Motacilla alba,White Wagtail,Passeriformes
+222,Flycatchers (as animal),Flycatchers,Passeriformes,Muscicapidae,Unspecified,Unspecified,Muscicapidae,family,Other,Muscicapidae,Muscicapidae,Passeriformes
+223,Blue Rock Thrush (as animal),Blue Rock Thrush,Passeriformes,Muscicapidae,Monticola,Monticola solitarius,Monticola solitarius,species,Other,Monticola solitarius,Blue Rock-thrush,Passeriformes
+224,Muscicapa (as animal),Muscicapa,Passeriformes,Muscicapidae,Muscicapa,Unspecified,Muscicapa spp.,genus,Other,Muscicapa spp.,Muscicapa spp.,Passeriformes
+225,Spotted Flycatcher (as animal),Spotted Flycatcher,Passeriformes,Muscicapidae,Muscicapa,Muscicapa striata,Muscicapa striata,species,Other,Muscicapa striata,Spotted Flycatcher,Passeriformes
+226,Northern Wheatear (as animal),Northern Wheatear,Passeriformes,Muscicapidae,Oenanthe,Oenanthe oenanthe,Oenanthe oenanthe,species,Other,Oenanthe oenanthe,Northern Wheatear,Passeriformes
+227,Phoenicurus (as animal),Phoenicurus,Passeriformes,Muscicapidae,Phoenicurus,Unspecified,Phoenicurus spp.,genus,Other,Phoenicurus spp.,Phoenicurus spp.,Passeriformes
+228,Black Redstart (as animal),Black Redstart,Passeriformes,Muscicapidae,Phoenicurus,Phoenicurus ochruros,Phoenicurus ochruros,species,Other,Phoenicurus ochruros,Black Redstart,Passeriformes
+229,Common Redstart (as animal),Common Redstart,Passeriformes,Muscicapidae,Phoenicurus,Phoenicurus phoenicurus,Phoenicurus phoenicurus,species,Other,Phoenicurus phoenicurus,Common Redstart,Passeriformes
+230,African Stonechat (as animal),African Stonechat,Passeriformes,Muscicapidae,Saxicola,Saxicola torquatus,Saxicola torquatus,species,Other,Saxicola torquatus,Common Stonechat,Passeriformes
+231,White-rumped Shama (as animal),White-rumped Shama,Passeriformes,Muscicapidae,Copsychus,Copsychus malabaricus,Copsychus malabaricus,species,Other,Copsychus malabaricus,White-rumped shama,Passeriformes
+232,Luscinia (as animal),Luscinia,Passeriformes,Muscicapidae,Luscinia,Unspecified,Luscinia spp.,genus,Other,Luscinia spp.,Luscinia spp.,Passeriformes
+233,Bluethroat (as animal),Bluethroat,Passeriformes,Muscicapidae,Luscinia,Luscinia svecica,Luscinia svecica,species,Other,Luscinia svecica,Bluethroat,Passeriformes
+234,European robin (as animal),European robin,Passeriformes,Muscicapidae,Erithacus,Erithacus rubecula,Erithacus rubecula,species,Other,Erithacus rubecula,European Robin,Passeriformes
+235,Ficedula (as animal),Ficedula,Passeriformes,Muscicapidae,Ficedula,Unspecified,Ficedula spp.,genus,Other,Ficedula spp.,Ficedula spp.,Passeriformes
+236,European Pied Flycatcher (as animal),European Pied Flycatcher,Passeriformes,Muscicapidae,Ficedula,Ficedula hypoleuca,Ficedula hypoleuca,species,Other,Ficedula hypoleuca,European Pied Flycatcher,Passeriformes
+237,Common Nightingale (as animal),Common Nightingale,Passeriformes,Muscicapidae,Luscinia,Luscinia megarhynchos,Luscinia megarhynchos,species,Other,Luscinia megarhynchos,Common Nightingale,Passeriformes
+238,Thrush Nightingale (as animal),Thrush Nightingale,Passeriformes,Muscicapidae,Luscinia,Luscinia luscinia,Luscinia luscinia,species,Other,Luscinia luscinia,Thrush Nightingale,Passeriformes
+239,Eurasian Golden Oriole (as animal),Eurasian Golden Oriole,Passeriformes,Oriolidae,Oriolus,Oriolus oriolus,Oriolus oriolus,species,Other,Oriolus oriolus,Eurasian Golden Oriole,Passeriformes
+240,Bearded Reedling (as animal),Bearded Reedling,Passeriformes,Panuridae,Panurus,Panurus biarmicus,Panurus biarmicus,species,Other,Panurus biarmicus,Bearded Reedling,Passeriformes
+241,Eurasian Blue Tit (as animal),Eurasian Blue Tit,Passeriformes,Paridae,Cyanistes,Cyanistes caeruleus,Cyanistes caeruleus,species,Other,Cyanistes caeruleus,Eurasian Blue Tit,Passeriformes
+242,Blue Tit (as animal),Blue Tit,Passeriformes,Paridae,Cyanistes,Cyanistes caeruleus,Cyanistes caeruleus,species,Other,Cyanistes caeruleus,Eurasian Blue Tit,Passeriformes
+243,Crested Tit (as animal),Crested Tit,Passeriformes,Paridae,Lophophanes,Lophophanes cristatus,Lophophanes cristatus,species,Other,Lophophanes cristatus,Crested Tit,Passeriformes
+244,Parus (as animal),Parus,Passeriformes,Paridae,Parus,Unspecified,Parus spp.,genus,Other,Parus spp.,Parus spp.,Passeriformes
+245,Great Tit (as animal),Great Tit,Passeriformes,Paridae,Parus,Parus major,Parus major,species,Other,Parus major,Great Tit,Passeriformes
+246,Coal Tit (as animal),Coal Tit,Passeriformes,Paridae,Periparus,Periparus ater,Periparus ater,species,Other,Periparus ater,Coal Tit,Passeriformes
+247,Willow Tit (as animal),Willow Tit,Passeriformes,Paridae,Poecile,Poecile montanus,Poecile montanus,species,Other,Poecile montanus,Willow Tit,Passeriformes
+248,Woodlark (as animal),Woodlark,Passeriformes,Alaudidae,Lullula,Lullula arborea,Lullula arborea,species,Other,Lullula arborea,Woodlark,Passeriformes
+249,Eurasian Skylark (as animal),Eurasian Skylark,Passeriformes,Alaudidae,Alauda,Alauda arvensis,Alauda arvensis,species,Other,Alauda arvensis,Eurasian Skylark,Passeriformes
+250,New World Sparrows and Bush Tanagers (as animal),New World Sparrows and Bush Tanagers,Passeriformes,Passerellidae,Unspecified,Unspecified,Passerellidae,family,Other,Passerellidae,Passerellidae,Passeriformes
+251,Old World Sparrows and Snowfinches (as animal),Old World Sparrows and Snowfinches,Passeriformes,Passeridae,Unspecified,Unspecified,Passeridae,family,Other,Passeridae,Passeridae,Passeriformes
+252,Passer (as animal),Passer,Passeriformes,Passeridae,Passer,Unspecified,Passer spp.,genus,Other,Passer spp.,Passer spp.,Passeriformes
+253,Eurasian Tree Sparrow (as animal),Eurasian Tree Sparrow,Passeriformes,Passeridae,Passer,Passer montanus,Passer montanus,species,Other,Passer montanus,Eurasian Tree Sparrow,Passeriformes
+254,House Sparrow (as animal),House Sparrow,Passeriformes,Passeridae,Passer,Passer domesticus,Passer domesticus,species,Other,Passer domesticus,House Sparrow,Passeriformes
+255,Spanish Sparrow (as animal),Spanish Sparrow,Passeriformes,Passeridae,Passer,Passer hispaniolensis,Passer hispaniolensis,species,Other,Passer hispaniolensis,Spanish Sparrow,Passeriformes
+256,Leaf warblers (as animal),Leaf warblers,Passeriformes,Phylloscopidae,Phylloscopus,Unspecified,Phylloscopus spp.,genus,Other,Phylloscopus spp.,Phylloscopus spp.,Passeriformes
+257,Iberian Chiffchaff (as animal),Iberian Chiffchaff,Passeriformes,Phylloscopidae,Phylloscopus,Phylloscopus ibericus,Phylloscopus ibericus,species,Other,Phylloscopus ibericus,Iberian Chiffchaff,Passeriformes
+258,Willow Warbler (as animal),Willow Warbler,Passeriformes,Phylloscopidae,Phylloscopus,Phylloscopus trochilus,Phylloscopus trochilus,species,Other,Phylloscopus trochilus,Willow Warbler,Passeriformes
+259,Wood Warbler (as animal),Wood Warbler,Passeriformes,Phylloscopidae,Phylloscopus,Phylloscopus sibilatrix,Phylloscopus sibilatrix,species,Other,Phylloscopus sibilatrix,Wood Warbler,Passeriformes
+260,Common Chiffchaff (as animal),Common Chiffchaff,Passeriformes,Phylloscopidae,Phylloscopus,Phylloscopus collybita,Phylloscopus collybita,species,Other,Phylloscopus collybita,Common Chiffchaff,Passeriformes
+261,Accentors (as animal),Accentors,Passeriformes,Prunellidae,Prunella,Unspecified,Prunella spp.,genus,Other,Prunella spp.,Prunella spp.,Passeriformes
+262,Dunnock (as animal),Dunnock,Passeriformes,Prunellidae,Prunella,Prunella modularis,Prunella modularis,species,Other,Prunella modularis,Dunnock,Passeriformes
+263,Common Firecrest (as animal),Common Firecrest,Passeriformes,Regulidae,Regulus,Regulus ignicapilla,Regulus ignicapilla,species,Other,Regulus ignicapilla,Common Firecrest,Passeriformes
+264,Goldcrest (as animal),Goldcrest,Passeriformes,Regulidae,Regulus,Regulus regulus,Regulus regulus,species,Other,Regulus regulus,Goldcrest,Passeriformes
+265,Eurasian Nuthatch (as animal),Eurasian Nuthatch,Passeriformes,Sittidae,Sitta,Sitta europaea,Sitta europaea,species,Other,Sitta europaea,Eurasian Nuthatch,Passeriformes
+266,Bohemian Waxwing (as animal),Bohemian Waxwing,Passeriformes,Bombycillidae,Bombycilla,Bombycilla garrulus,Bombycilla garrulus,species,Other,Bombycilla garrulus,Bohemian Waxwing,Passeriformes
+267,Starlings (as animal),Starlings,Passeriformes,Sturnidae,Unspecified,Unspecified,Sturnidae,family,Other,Sturnidae,Sturnidae,Passeriformes
+268,Daurian Starling (as animal),Daurian Starling,Passeriformes,Sturnidae,Agropsar,Agropsar sturninus,Agropsar sturninus,species,Other,Agropsar sturninus,Purple-backed Starling,Passeriformes
+269,Rosy starling (as animal),Rosy starling,Passeriformes,Sturnidae,Pastor,Pastor roseus,Pastor roseus,species,Other,Pastor roseus,Rosy Starling,Passeriformes
+270,Sturnus (as animal),Sturnus,Passeriformes,Sturnidae,Sturnus,Unspecified,Sturnus spp.,genus,Other,Sturnus spp.,Sturnus spp.,Passeriformes
+271,Common Starling (as animal),Common Starling,Passeriformes,Sturnidae,Sturnus,Sturnus vulgaris,Sturnus vulgaris,species,Other,Sturnus vulgaris,Common Starling,Passeriformes
+272,Spotless Starling (as animal),Spotless Starling,Passeriformes,Sturnidae,Sturnus,Sturnus unicolor,Sturnus unicolor,species,Other,Sturnus unicolor,Spotless Starling,Passeriformes
+273,Typical warblers (as animal),Typical warblers,Passeriformes,Sylviidae,Unspecified,Unspecified,Sylviidae,family,Other,Sylviidae,Sylviidae,Passeriformes
+274,Sylviidae (as animal),Sylviidae,Passeriformes,Sylviidae,Unspecified,Unspecified,Sylviidae,family,Other,Sylviidae,Sylviidae,Passeriformes
+275,Eurasian Blackcap (as animal),Eurasian Blackcap,Passeriformes,Sylviidae,Sylvia,Sylvia atricapilla,Sylvia atricapilla,species,Other,Sylvia atricapilla,Eurasian Blackcap,Passeriformes
+276,Garden Warbler (as animal),Garden Warbler,Passeriformes,Sylviidae,Sylvia,Sylvia borin,Sylvia borin,species,Other,Sylvia borin,Garden Warbler,Passeriformes
+277,Sardinian Warbler (as animal),Sardinian Warbler,Passeriformes,Sylviidae,Curruca,Curruca melanocephala,Curruca melanocephala,species,Other,Curruca melanocephala,Sardinian Warbler,Passeriformes
+278,Common Whitethroat (as animal),Common Whitethroat,Passeriformes,Sylviidae (Currucidae),Curruca,Curruca communis,Curruca communis,species,Other,Curruca communis,Common Whitethroat,Passeriformes
+279,Lesser Whitethroat (as animal),Lesser Whitethroat,Passeriformes,Sylviidae,Curruca,Curruca curruca,Curruca curruca,species,Other,Curruca curruca,Lesser Whitethroat,Passeriformes
+280,Wrens (as animal),Wrens,Passeriformes,Troglodytidae,Troglodytes,Unspecified,Troglodytes spp.,genus,Other,Troglodytes spp.,Troglodytes spp.,Passeriformes
+281,Eurasian wren (as animal),Eurasian wren,Passeriformes,Troglodytidae,Troglodytes,Troglodytes troglodytes,Troglodytes troglodytes,species,Other,Troglodytes troglodytes,Northern Wren,Passeriformes
+282,Turdus (as animal),Turdus,Passeriformes,Turdidae,Turdus,Unspecified,Turdus spp.,genus,Other,Turdus spp.,Turdus spp.,Passeriformes
+283,Song Thrush (as animal),Song Thrush,Passeriformes,Turdidae,Turdus,Turdus philomelos,Turdus philomelos,species,Other,Turdus philomelos,Song Thrush,Passeriformes
+284,Common blackbird (as animal),Common blackbird,Passeriformes,Turdidae,Turdus,Turdus merula,Turdus merula,species,Other,Turdus merula,Eurasian Blackbird,Passeriformes
+285,Fieldfare (as animal),Fieldfare,Passeriformes,Turdidae,Turdus,Turdus pilaris,Turdus pilaris,species,Other,Turdus pilaris,Fieldfare,Passeriformes
+286,Mistle Thrush (as animal),Mistle Thrush,Passeriformes,Turdidae,Turdus,Turdus viscivorus,Turdus viscivorus,species,Other,Turdus viscivorus,Mistle Thrush,Passeriformes
+287,Redwing (as animal),Redwing,Passeriformes,Turdidae,Turdus,Turdus iliacus,Turdus iliacus,species,Other,Turdus iliacus,Redwing,Passeriformes
+288,Snow Bunting (as animal),Snow Bunting,Passeriformes,Calcariidae,Plectrophenax,Plectrophenax nivalis,Plectrophenax nivalis,species,Other,Plectrophenax nivalis,Snow Bunting,Passeriformes
+289,Eurasian Treecreeper (as animal),Eurasian Treecreeper,Passeriformes,Certhiidae,Certhia,Certhia familiaris,Certhia familiaris,species,Other,Certhia familiaris,Eurasian Treecreeper,Passeriformes
+290,Short-toed Treecreeper (as animal),Short-toed Treecreeper,Passeriformes,Certhiidae,Certhia,Certhia brachydactyla,Certhia brachydactyla,species,Other,Certhia brachydactyla,Short-toed Treecreeper,Passeriformes
+291,Cetti's Warbler (as animal),Cetti's Warbler,Passeriformes,Cettiidae,Cettia,Cettia cetti,Cettia cetti,species,Other,Cettia cetti,Cetti's Warbler,Passeriformes
+292,Pelecaniformes (as animal),Pelecaniformes,Pelecaniformes,Unspecified,Unspecified,Unspecified,Pelecaniformes,order,Other,Pelecaniformes,Pelecaniformes,Pelecaniformes
+293,Herons and Bitterns (as animal),Herons and Bitterns,Pelecaniformes,Ardeidae,Unspecified,Unspecified,Ardeidae,family,Other,Ardeidae,Ardeidae,Pelecaniformes
+294,Ardea (as animal),Ardea,Pelecaniformes,Ardeidae,Ardea,Unspecified,Ardea spp.,genus,Other,Ardea spp.,Ardea spp.,Pelecaniformes
+295,Great White Egret (as animal),Great White Egret,Pelecaniformes,Ardeidae,Ardea,Ardea alba,Ardea alba,species,Other,Ardea alba,Great White Egret,Pelecaniformes
+296,Great Egret (as animal),Great Egret,Pelecaniformes,Ardeidae,Ardea,Ardea alba,Ardea alba,species,Other,Ardea alba,Great White Egret,Pelecaniformes
+297,Grey Heron (as animal),Grey Heron,Pelecaniformes,Ardeidae,Ardea,Ardea cinerea,Ardea cinerea,species,Other,Ardea cinerea,Grey Heron,Pelecaniformes
+298,Purple Heron (as animal),Purple Heron,Pelecaniformes,Ardeidae,Ardea,Ardea purpurea,Ardea purpurea,species,Other,Ardea purpurea,Purple Heron,Pelecaniformes
+299,Great Bittern (as animal),Great Bittern,Pelecaniformes,Ardeidae,Botaurus,Botaurus stellaris,Botaurus stellaris,species,Other,Botaurus stellaris,Eurasian Bittern,Pelecaniformes
+300,Eurasian Bittern (as animal),Eurasian Bittern,Pelecaniformes,Ardeidae,Botaurus,Botaurus stellaris,Botaurus stellaris,species,Other,Botaurus stellaris,Eurasian Bittern,Pelecaniformes
+301,Western Cattle Egret (as animal),Western Cattle Egret,Pelecaniformes,Ardeidae,Bubulcus,Bubulcus ibis,Bubulcus ibis,species,Other,Bubulcus ibis,Cattle Egret,Pelecaniformes
+302,Cattle Egret (as animal),Cattle Egret,Pelecaniformes,Ardeidae,Bubulcus,Bubulcus ibis,Bubulcus ibis,species,Other,Bubulcus ibis,Cattle Egret,Pelecaniformes
+303,Striated Heron (as animal),Striated Heron,Pelecaniformes,Ardeidae,Butorides,Butorides striata,Butorides striata,species,Other,Butorides striata,Green-backed Heron,Pelecaniformes
+304,Egretta (as animal),Egretta,Pelecaniformes,Ardeidae,Egretta,Unspecified,Egretta spp.,genus,Other,Egretta spp.,Egretta spp.,Pelecaniformes
+305,Little Egret (as animal),Little Egret,Pelecaniformes,Ardeidae,Egretta,Egretta garzetta,Egretta garzetta,species,Other,Egretta garzetta,Little Egret,Pelecaniformes
+306,Little Bittern (as animal),Little Bittern,Pelecaniformes,Ardeidae,Ixobrychus,Ixobrychus minutus,Ixobrychus minutus,species,Other,Ixobrychus minutus,Common Little Bittern,Pelecaniformes
+307,Black-crowned Night Heron (as animal),Black-crowned Night Heron,Pelecaniformes,Ardeidae,Nycticorax,Nycticorax nycticorax,Nycticorax nycticorax,species,Other,Nycticorax nycticorax,Black-crowned Night-heron,Pelecaniformes
+308,Pelecanus (as animal),Pelecanus,Pelecaniformes,Pelecanidae,Pelecanus,Unspecified,Pelecanus spp.,genus,Colony-breeding seabirds,Pelecanus spp.,Pelecanus spp.,Pelecaniformes
+309,Dalmatian Pelican (as animal),Dalmatian Pelican,Pelecaniformes,Pelecanidae,Pelecanus,Pelecanus crispus,Pelecanus crispus,species,Colony-breeding seabirds,Pelecanus crispus,Dalmatian Pelican,Pelecaniformes
+310,Great White Pelican (as animal),Great White Pelican,Pelecaniformes,Pelecanidae,Pelecanus,Pelecanus onocrotalus,Pelecanus onocrotalus,species,Colony-breeding seabirds,Pelecanus onocrotalus,Great White Pelican,Pelecaniformes
+311,Ibises and Spoonbills (as animal),Ibises and Spoonbills,Pelecaniformes,Threskiornithidae,Unspecified,Unspecified,Threskiornithidae,family,Other,Threskiornithidae,Threskiornithidae,Pelecaniformes
+312,Scarlet Ibis (as animal),Scarlet Ibis,Pelecaniformes,Threskiornithidae,Eudocimus,Eudocimus ruber,Eudocimus ruber,species,Other,Eudocimus ruber,Scarlet ibis,Pelecaniformes
+313,Northern Bald Ibis (as animal),Northern Bald Ibis,Pelecaniformes,Threskiornithidae,Geronticus,Geronticus eremita,Geronticus eremita,species,Other,Geronticus eremita,Northern Bald Ibis,Pelecaniformes
+314,Eurasian Spoonbill (as animal),Eurasian Spoonbill,Pelecaniformes,Threskiornithidae,Platalea,Platalea leucorodia,Platalea leucorodia,species,Other,Platalea leucorodia,Eurasian Spoonbill,Pelecaniformes
+315,Roseate Spoonbill (as animal),Roseate Spoonbill,Pelecaniformes,Threskiornithidae,Platalea,Platalea ajaja,Platalea ajaja,species,Other,Platalea ajaja,Roseate Spoonbill,Pelecaniformes
+316,Glossy Ibis (as animal),Glossy Ibis,Pelecaniformes,Threskiornithidae,Plegadis,Plegadis falcinellus,Plegadis falcinellus,species,Other,Plegadis falcinellus,Glossy Ibis,Pelecaniformes
+317,African Sacred Ibis (as animal),African Sacred Ibis,Pelecaniformes,Threskiornithidae,Threskiornis,Threskiornis aethiopicus,Threskiornis aethiopicus,species,Other,Threskiornis aethiopicus,African Sacred Ibis,Pelecaniformes
+318,Tropicbirds (as animal),Tropicbirds,Phaethontiformes,Phaethontidae,Phaethon,Phaethon aethereus,Phaethon aethereus,species,Other,Phaethon aethereus,Red-billed Tropicbird,Phaethontiformes
+319,Phoenicopteriformes (as animal),Phoenicopteriformes,Phoenicopteriformes,Unspecified,Unspecified,Unspecified,Phoenicopteriformes,order,Other,Phoenicopteriformes,Phoenicopteriformes,Phoenicopteriformes
+320,Flamingos (as animal),Flamingos,Phoenicopteriformes,Phoenicopteridae,Unspecified,Unspecified,Phoenicopteridae,family,Other,Phoenicopteridae,Phoenicopteridae,Phoenicopteriformes
+321,Lesser Flamingo (as animal),Lesser Flamingo,Phoenicopteriformes,Phoenicopteridae,Phoeniconaias,Phoeniconaias minor,Phoeniconaias minor,species,Other,Phoeniconaias minor,Lesser Flamingo,Phoenicopteriformes
+322,American Flamingo (as animal),American Flamingo,Phoenicopteriformes,Phoenicopteridae,Phoenicopterus,Phoenicopterus ruber,Phoenicopterus ruber,species,Other,Phoenicopterus ruber,American Flamingo,Phoenicopteriformes
+323,Greater Flamingo (as animal),Greater Flamingo,Phoenicopteriformes,Phoenicopteridae,Phoenicopterus,Phoenicopterus roseus,Phoenicopterus roseus,species,Other,Phoenicopterus roseus,Greater Flamingo,Phoenicopteriformes
+324,Chilean Flammingo (as animal),Chilean Flammingo,Phoenicopteriformes,Phoenicopteridae,Phoenicopterus,Phoenicopterus chilensis,Phoenicopterus chilensis,species,Other,Phoenicopterus chilensis,Chilean Flamingo,Phoenicopteriformes
+325,Anseriformes (as animal),Anseriformes,Anseriformes,Unspecified,Unspecified,Unspecified,Anseriformes,order,Waterfowl,Anseriformes,Anseriformes,Anseriformes
+326,"Swans, Geese and Ducks (as animal)","Swans, Geese and Ducks",Anseriformes,Anatidae,Unspecified,Unspecified,Anatidae,family,Waterfowl,Anatidae,Anatidae,Anseriformes
+327,Duck fattening animal (as animal),Duck,Anseriformes,Anatidae,Unspecified,Unspecified,Anatidae,family,Waterfowl,Anatidae,Anatidae,Anseriformes
+328,Duck breeding flock (as animals),Duck,Anseriformes,Anatidae,Unspecified,Unspecified,Anatidae,family,Waterfowl,Anatidae,Anatidae,Anseriformes
+329,Duck (as animal),Duck,Anseriformes,Anatidae,Unspecified,Unspecified,Anatidae,family,Waterfowl,Anatidae,Anatidae,Anseriformes
+330,Mandarin Duck (as animal),Mandarin Duck,Anseriformes,Anatidae,Aix,Aix galericulata,Aix galericulata,species,Waterfowl,Aix galericulata,Mandarin Duck,Anseriformes
+331,Wood Duck (as animal),Wood Duck,Anseriformes,Anatidae,Aix,Aix sponsa,Aix sponsa,species,Waterfowl,Aix sponsa,Wood Duck,Anseriformes
+332,Long-tailed Duck (as animal),Long-tailed Duck,Anseriformes,Anatidae,Clangula,Clangula hyemalis,Clangula hyemalis,species,Waterfowl,Clangula hyemalis,Long-tailed Duck,Anseriformes
+333,Cygnus (as animal),Cygnus,Anseriformes,Anatidae,Cygnus,Unspecified,Cygnus spp.,genus,Waterfowl,Cygnus spp.,Cygnus spp.,Anseriformes
+334,Black Swan (as animal),Black Swan,Anseriformes,Anatidae,Cygnus,Cygnus atratus,Cygnus atratus,species,Waterfowl,Cygnus atratus,Black Swan,Anseriformes
+335,Mute Swan (as animal),Mute Swan,Anseriformes,Anatidae,Cygnus,Cygnus olor,Cygnus olor,species,Waterfowl,Cygnus olor,Mute Swan,Anseriformes
+336,Tundra swan (as animal),Tundra swan,Anseriformes,Anatidae,Cygnus,Cygnus columbianus,Cygnus columbianus,species,Waterfowl,Cygnus columbianus,Tundra Swan,Anseriformes
+337,Whooper Swan (as animal),Whooper Swan,Anseriformes,Anatidae,Cygnus,Cygnus cygnus,Cygnus cygnus,species,Waterfowl,Cygnus cygnus,Whooper Swan,Anseriformes
+338,Fulvous Whistling Duck (as animal),Fulvous Whistling Duck,Anseriformes,Anatidae,Dendrocygna,Dendrocygna bicolor,Dendrocygna bicolor,species,Waterfowl,Dendrocygna bicolor,Fulvous Whistling-duck,Anseriformes
+339,Hooded Merganser (as animal),Hooded Merganser,Anseriformes,Anatidae,Lophodytes,Lophodytes cucullatus,Lophodytes cucullatus,species,Waterfowl,Lophodytes cucullatus,Hooded Merganser,Anseriformes
+340,Eurasian Wigeon (as animal),Eurasian Wigeon,Anseriformes,Anatidae,Mareca,Mareca penelope,Mareca penelope,species,Waterfowl,Mareca penelope,Eurasian Wigeon,Anseriformes
+341,Gadwall (as animal),Gadwall,Anseriformes,Anatidae,Mareca,Mareca strepera,Mareca strepera,species,Waterfowl,Mareca strepera,Gadwall,Anseriformes
+342,Marbled Duck (as animal),Marbled Duck,Anseriformes,Anatidae,Marmaronetta,Marmaronetta angustirostris,Marmaronetta angustirostris,species,Waterfowl,Marmaronetta angustirostris,Marbled Teal,Anseriformes
+343,Common Scoter (as animal),Common Scoter,Anseriformes,Anatidae,Melanitta,Melanitta nigra,Melanitta nigra,species,Waterfowl,Melanitta nigra,Common Scoter,Anseriformes
+344,Velvet Scoter (as animal),Velvet Scoter,Anseriformes,Anatidae,Melanitta,Melanitta fusca,Melanitta fusca,species,Waterfowl,Melanitta fusca,Velvet Scoter,Anseriformes
+345,Smew (as animal),Smew,Anseriformes,Anatidae,Mergellus,Mergellus albellus,Mergellus albellus,species,Waterfowl,Mergellus albellus,Smew,Anseriformes
+346,Egyptian Goose (as animal),Egyptian Goose,Anseriformes,Anatidae,Alopochen,Alopochen aegyptiaca,Alopochen aegyptiaca,species,Waterfowl,Alopochen aegyptiaca,Egyptian Goose,Anseriformes
+347,Mergus (as animal),Mergus,Anseriformes,Anatidae,Mergus,Unspecified,Mergus spp.,genus,Waterfowl,Mergus spp.,Mergus spp.,Anseriformes
+348,Common Merganser (as animal),Common Merganser,Anseriformes,Anatidae,Mergus,Mergus merganser,Mergus merganser,species,Waterfowl,Mergus merganser,Goosander,Anseriformes
+349,Red-breasted Merganser (as animal),Red-breasted Merganser,Anseriformes,Anatidae,Mergus,Mergus serrator,Mergus serrator,species,Waterfowl,Mergus serrator,Red-breasted Merganser,Anseriformes
+350,Red-crested Pochard (as animal),Red-crested Pochard,Anseriformes,Anatidae,Netta,Netta rufina,Netta rufina,species,Waterfowl,Netta rufina,Red-crested Pochard,Anseriformes
+351,White-headed Duck (as animal),White-headed Duck,Anseriformes,Anatidae,Oxyura,Oxyura leucocephala,Oxyura leucocephala,species,Waterfowl,Oxyura leucocephala,White-headed Duck,Anseriformes
+352,Common Eider (as animal),Common Eider,Anseriformes,Anatidae,Somateria,Somateria mollissima,Somateria mollissima,species,Waterfowl,Somateria mollissima,Common Eider,Anseriformes
+353,Garganey (as animal),Garganey,Anseriformes,Anatidae,Spatula,Spatula querquedula,Spatula querquedula,species,Waterfowl,Spatula querquedula,Garganey,Anseriformes
+354,Northern Shoveler (as animal),Northern Shoveler,Anseriformes,Anatidae,Spatula,Spatula clypeata,Spatula clypeata,species,Waterfowl,Spatula clypeata,Northern Shoveler,Anseriformes
+355,Cinnamon Teal (as animal),Cinnamon Teal,Anseriformes,Anatidae,Spatula,Spatula cyanoptera,Spatula cyanoptera,species,Waterfowl,Spatula cyanoptera,Cinnamon Teal,Anseriformes
+356,Common Shelduck (as animal),Common Shelduck,Anseriformes,Anatidae,Tadorna,Tadorna tadorna,Tadorna tadorna,species,Waterfowl,Tadorna tadorna,Common Shelduck,Anseriformes
+357,Ruddy Shelduck (as animal),Ruddy Shelduck,Anseriformes,Anatidae,Tadorna,Tadorna ferruginea,Tadorna ferruginea,species,Waterfowl,Tadorna ferruginea,Ruddy Shelduck,Anseriformes
+358,Anas (as animal),Dabbling ducks (Anas),Anseriformes,Anatidae,Anas,Unspecified,Anas spp.,genus,Waterfowl,Anas spp.,Anas spp.,Anseriformes
+359,Eurasian Teal (as animal),Eurasian Teal,Anseriformes,Anatidae,Anas,Anas crecca,Anas crecca,species,Waterfowl,Anas crecca,Common Teal,Anseriformes
+360,Common Teal (as animal),Common Teal,Anseriformes,Anatidae,Anas,Anas crecca,Anas crecca,species,Waterfowl,Anas crecca,Common Teal,Anseriformes
+361,Mallard (platyrhynchos) (as animal),Mallard (platyrhynchos),Anseriformes,Anatidae,Anas,Anas platyrhynchos,Anas platyrhynchos,species,Waterfowl,Anas platyrhynchos,Mallard,Anseriformes
+362,Mallard (as animal),Mallard,Anseriformes,Anatidae,Anas,Anas platyrhynchos,Anas platyrhynchos,species,Waterfowl,Anas platyrhynchos,Mallard,Anseriformes
+363,Northern Pintail (as animal),Northern Pintail,Anseriformes,Anatidae,Anas,Anas acuta,Anas acuta,species,Waterfowl,Anas acuta,Northern Pintail,Anseriformes
+364,Yellow-billed Duck (as animal),Yellow-billed Duck,Anseriformes,Anatidae,Anas,Anas undulata,Anas undulata,species,Waterfowl,Anas undulata,Yellow-billed Duck,Anseriformes
+365,Chloephaga (as animal),Chloephaga,Anseriformes,Anatidae,Chloephaga,Unspecified,Chloephaga spp.,genus,Waterfowl,Chloephaga spp.,Chloephaga spp.,Anseriformes
+366,Anser (as animal),Anser,Anseriformes,Anatidae,Anser,Unspecified,Anser spp.,genus,Waterfowl,Anser spp.,Anser spp.,Anseriformes
+367,Bar-headed Goose (as animal),Bar-headed Goose,Anseriformes,Anatidae,Anser,Anser indicus,Anser indicus,species,Waterfowl,Anser indicus,Bar-headed Goose,Anseriformes
+368,Taiga Bean Goose (as animal),Taiga Bean Goose,Anseriformes,Anatidae,Anser,Anser fabalis,Anser fabalis,species,Waterfowl,Anser fabalis,Bean Goose,Anseriformes
+369,Greater White-fronted Goose (as animal),Greater White-fronted Goose,Anseriformes,Anatidae,Anser,Anser albifrons,Anser albifrons,species,Waterfowl,Anser albifrons,Greater White-fronted Goose,Anseriformes
+370,Greylag Goose (as animal),Greylag Goose,Anseriformes,Anatidae,Anser,Anser anser,Anser anser,species,Waterfowl,Anser anser,Greylag Goose,Anseriformes
+371,Lesser White-fronted Goose (as animal),Lesser White-fronted Goose,Anseriformes,Anatidae,Anser,Anser erythropus,Anser erythropus,species,Waterfowl,Anser erythropus,Lesser White-fronted Goose,Anseriformes
+372,Pink-footed Goose (as animal),Pink-footed Goose,Anseriformes,Anatidae,Anser,Anser brachyrhynchus,Anser brachyrhynchus,species,Waterfowl,Anser brachyrhynchus,Pink-footed Goose,Anseriformes
+373,Snow Goose (as animal),Snow Goose,Anseriformes,Anatidae,Anser,Anser caerulescens,Anser caerulescens,species,Waterfowl,Anser caerulescens,Snow Goose,Anseriformes
+374,Swan Goose (as animal),Swan Goose,Anseriformes,Anatidae,Anser,Anser cygnoides,Anser cygnoides,species,Waterfowl,Anser cygnoides,Swan Goose,Anseriformes
+375,Common Pochard (as animal),Common Pochard,Anseriformes,Anatidae,Aythya,Aythya ferina,Aythya ferina,species,Waterfowl,Aythya ferina,Common Pochard,Anseriformes
+376,Ferruginous Duck (as animal),Ferruginous Duck,Anseriformes,Anatidae,Aythya,Aythya nyroca,Aythya nyroca,species,Waterfowl,Aythya nyroca,Ferruginous Duck,Anseriformes
+377,Greater Scaup (as animal),Greater Scaup,Anseriformes,Anatidae,Aythya,Aythya marila,Aythya marila,species,Waterfowl,Aythya marila,Greater Scaup,Anseriformes
+378,Redhead (as animal),Redhead,Anseriformes,Anatidae,Aythya,Aythya americana,Aythya americana,species,Waterfowl,Aythya americana,Redhead,Anseriformes
+379,Tufted Duck (as animal),Tufted Duck,Anseriformes,Anatidae,Aythya,Aythya fuligula,Aythya fuligula,species,Waterfowl,Aythya fuligula,Tufted Duck,Anseriformes
+380,Branta (as animal),Branta,Anseriformes,Anatidae,Branta,Unspecified,Branta spp.,genus,Waterfowl,Branta spp.,Branta spp.,Anseriformes
+381,Barnacle Goose (as animal),Barnacle Goose,Anseriformes,Anatidae,Branta,Branta leucopsis,Branta leucopsis,species,Waterfowl,Branta leucopsis,Barnacle Goose,Anseriformes
+382,Brant Goose (as animal),Brant Goose,Anseriformes,Anatidae,Branta,Branta bernicla,Branta bernicla,species,Waterfowl,Branta bernicla,Brent Goose,Anseriformes
+383,Canada Goose (as animal),Canada Goose,Anseriformes,Anatidae,Branta,Branta canadensis,Branta canadensis,species,Waterfowl,Branta canadensis,Canada Goose,Anseriformes
+384,Red-breasted Goose (as animal),Red-breasted Goose,Anseriformes,Anatidae,Branta,Branta ruficollis,Branta ruficollis,species,Waterfowl,Branta ruficollis,Red-breasted Goose,Anseriformes
+385,Common Goldeneye (as animal),Common Goldeneye,Anseriformes,Anatidae,Bucephala,Bucephala clangula,Bucephala clangula,species,Waterfowl,Bucephala clangula,Common Goldeneye,Anseriformes
+386,Muscovy Duck (as animal),Muscovy Duck,Anseriformes,Anatidae,Cairina,Cairina moschata,Cairina moschata,species,Waterfowl,Cairina moschata,Muscovy duck,Anseriformes
+387,Piciformes (as animal),Piciformes,Piciformes,Unspecified,Unspecified,Unspecified,Piciformes,order,Other,Piciformes,Piciformes,Piciformes
+388,Woodpeckers (as animal),Woodpeckers,Piciformes,Picidae,Unspecified,Unspecified,Picidae,family,Other,Picidae,Picidae,Piciformes
+389,Great Spotted Woodpecker (as animal),Great Spotted Woodpecker,Piciformes,Picidae,Dendrocopos,Dendrocopos major,Dendrocopos major,species,Other,Dendrocopos major,Great Spotted Woodpecker,Piciformes
+390,Syrian Woodpecker (as animal),Syrian Woodpecker,Piciformes,Picidae,Dendrocopos,Dendrocopos syriacus,Dendrocopos syriacus,species,Other,Dendrocopos syriacus,Syrian Woodpecker,Piciformes
+391,White-backed Woodpecker (as animal),White-backed Woodpecker,Piciformes,Picidae,Dendrocopos,Dendrocopos leucotos,Dendrocopos leucotos,species,Other,Dendrocopos leucotos,White-backed Woodpecker,Piciformes
+392,Lesser Spotted Woodpecker (as animal),Lesser Spotted Woodpecker,Piciformes,Picidae,Dryobates,Dryobates minor,Dryobates minor,species,Other,Dryobates minor,Lesser Spotted Woodpecker,Piciformes
+393,Black Woodpecker (as animal),Black Woodpecker,Piciformes,Picidae,Dryocopus,Dryocopus martius,Dryocopus martius,species,Other,Dryocopus martius,Black Woodpecker,Piciformes
+394,Eurasian Wryneck (as animal),Eurasian Wryneck,Piciformes,Picidae,Jynx,Jynx torquilla,Jynx torquilla,species,Other,Jynx torquilla,Eurasian Wryneck,Piciformes
+395,Middle Spotted Woodpecker (as animal),Middle Spotted Woodpecker,Piciformes,Picidae,Dendrocoptes,Dendrocoptes medius,Dendrocoptes medius,species,Other,Dendrocoptes medius,Middle Spotted Woodpecker,Piciformes
+396,Eurasian three-toed woodpecker (as animal),Eurasian three-toed woodpecker,Piciformes,Picidae,Picoides,Picoides tridactylus,Picoides tridactylus,species,Other,Picoides tridactylus,Three-toed Woodpecker,Piciformes
+397,European Green Woodpecker (as animal),European Green Woodpecker,Piciformes,Picidae,Picus,Picus viridis,Picus viridis,species,Other,Picus viridis,Eurasian Green Woodpecker,Piciformes
+398,Grey-headed Woodpecker (as animal),Grey-headed Woodpecker,Piciformes,Picidae,Picus,Picus canus,Picus canus,species,Other,Picus canus,Grey-faced Woodpecker,Piciformes
+399,Iberian Green Woodpecker (as animal),Iberian Green Woodpecker,Piciformes,Picidae,Picus,Picus sharpei,Picus sharpei,species,Other,Picus sharpei,Iberian Green Woodpecker,Piciformes
+400,Podiceps (as animal),Podiceps ,Podicipediformes,Podicipedidae,Podiceps,Unspecified,Podiceps spp.,genus,Other,Podiceps spp.,Podiceps spp.,Podicipediformes
+401,Black-necked grebe (as animal),Black-necked grebe,Podicipediformes,Podicipedidae,Podiceps,Podiceps nigricollis,Podiceps nigricollis,species,Other,Podiceps nigricollis,Black-necked Grebe,Podicipediformes
+402,Great Crested Grebe (as animal),Great Crested Grebe,Podicipediformes,Podicipedidae,Podiceps,Podiceps cristatus,Podiceps cristatus,species,Other,Podiceps cristatus,Great Crested Grebe,Podicipediformes
+403,Horned Grebe (as animal),Horned Grebe,Podicipediformes,Podicipedidae,Podiceps,Podiceps auritus,Podiceps auritus,species,Other,Podiceps auritus,Horned Grebe,Podicipediformes
+404,Red-necked Grebe (as animal),Red-necked Grebe,Podicipediformes,Podicipedidae,Podiceps,Podiceps grisegena,Podiceps grisegena,species,Other,Podiceps grisegena,Red-necked Grebe,Podicipediformes
+405,Tachybaptus (as animal),Tachybaptus,Podicipediformes,Podicipedidae,Tachybaptus,Unspecified,Tachybaptus spp.,genus,Other,Tachybaptus spp.,Tachybaptus spp.,Podicipediformes
+406,Little Grebe (as animal),Little Grebe,Podicipediformes,Podicipedidae,Tachybaptus,Tachybaptus ruficollis,Tachybaptus ruficollis,species,Other,Tachybaptus ruficollis,Little Grebe,Podicipediformes
+407,Procellariiformes (as animal),Procellariiformes,Procellariiformes,Unspecified,Unspecified,Unspecified,Procellariiformes,order,Colony-breeding seabirds,Procellariiformes,Procellariiformes,Procellariiformes
+408,European Storm Petrel (as animal),European Storm Petrel,Procellariiformes,Hydrobatidae,Hydrobates,Hydrobates pelagicus,Hydrobates pelagicus,species,Colony-breeding seabirds,Hydrobates pelagicus,European Storm-petrel,Procellariiformes
+409,Leach's Storm Petrel (as animal),Leach's Storm Petrel,Procellariiformes,Hydrobatidae,Hydrobates,Hydrobates leucorhous,Hydrobates leucorhous,species,Colony-breeding seabirds,Hydrobates leucorhous,Leach's Storm-petrel,Procellariiformes
+410,Petrels and Shearwaters (as animal),Petrels and Shearwaters,Procellariiformes,Procellariidae,Unspecified,Unspecified,Procellariidae,family,Colony-breeding seabirds,Procellariidae,Procellariidae,Procellariiformes
+411,Great Shearwater (as animal),Great Shearwater,Procellariiformes,Procellariidae,Ardenna,Ardenna gravis,Ardenna gravis,species,Colony-breeding seabirds,Ardenna gravis,Great Shearwater,Procellariiformes
+412,Sooty Shearwater (as animal),Sooty Shearwater,Procellariiformes,Procellariidae,Ardenna (ex Puffinus),Ardenna grisea,Ardenna grisea,species,Colony-breeding seabirds,Ardenna grisea,Sooty Shearwater,Procellariiformes
+413,Bulwer's Petrel (as animal),Bulwer's Petrel,Procellariiformes,Procellariidae,Bulweria,Bulweria bulwerii,Bulweria bulwerii,species,Colony-breeding seabirds,Bulweria bulwerii,Bulwer's Petrel,Procellariiformes
+414,Cory's Shearwater (as animal),Cory's Shearwater,Procellariiformes,Procellariidae,Calonectris,Calonectris borealis,Calonectris borealis,species,Colony-breeding seabirds,Calonectris borealis,Cory's Shearwater,Procellariiformes
+415,Scopoli's Shearwater (as animal),Scopoli's Shearwater,Procellariiformes,Procellariidae,Calonectris,Calonectris diomedea,Calonectris diomedea,species,Colony-breeding seabirds,Calonectris diomedea,Scopoli's Shearwater,Procellariiformes
+416,Northern Fulmar (as animal),Northern Fulmar,Procellariiformes,Procellariidae,Fulmarus,Fulmarus glacialis,Fulmarus glacialis,species,Colony-breeding seabirds,Fulmarus glacialis,Northern Fulmar,Procellariiformes
+417,Puffinus (as animal),Puffinus,Procellariiformes,Procellariidae,Puffinus,Unspecified,Puffinus spp.,genus,Colony-breeding seabirds,Puffinus spp.,Puffinus spp.,Procellariiformes
+418,Balearic shearwater (as animal),Balearic shearwater,Procellariiformes,Procellariidae,Puffinus,Puffinus mauretanicus,Puffinus mauretanicus,species,Colony-breeding seabirds,Puffinus mauretanicus,Balearic Shearwater,Procellariiformes
+419,Manx Shearwater (as animal),Manx Shearwater,Procellariiformes,Procellariidae,Puffinus,Puffinus puffinus,Puffinus puffinus,species,Colony-breeding seabirds,Puffinus puffinus,Manx Shearwater,Procellariiformes
+420,Psittaciformes (as animal),Psittaciformes,Psittaciformes,Unspecified,Unspecified,Unspecified,Psittaciformes,order,Other,Psittaciformes,Psittaciformes,Psittaciformes
+421,African and New World Parrots (as animal),African and New World Parrots,Psittaciformes,Psittacidae,Unspecified,Unspecified,Psittacidae,family,Other,Psittacidae,Psittacidae,Psittaciformes
+422,Amazon Parrots (as animal),Amazon Parrots,Psittaciformes,Psittacidae,Amazona,Unspecified,Amazona spp.,genus,Other,Amazona spp.,Amazona spp.,Psittaciformes
+423,Monk Parakeet (as animal),Monk Parakeet,Psittaciformes,Psittacidae,Myiopsitta,Myiopsitta monachus,Myiopsitta monachus,species,Other,Myiopsitta monachus,Monk Parakeet,Psittaciformes
+424,Grey Parrot (as animal),Grey Parrot,Psittaciformes,Psittacidae,Psittacus,Psittacus erithacus,Psittacus erithacus,species,Other,Psittacus erithacus,Grey Parrot,Psittaciformes
+425,Budgerigar (as animal),Budgerigar,Psittaciformes,Psittaculidae,Melopsittacus,Melopsittacus undulatus,Melopsittacus undulatus,species,Other,Melopsittacus undulatus,Budgerigar,Psittaciformes
+426,Rose-ringed parakeet (as animal),Rose-ringed parakeet,Psittaciformes,Psittaculidae,Psittacula,Psittacula krameri,Psittacula krameri,species,Other,Psittacula krameri,Rose-ringed Parakeet,Psittaciformes
+427,Sphenisciformes (as animal),Sphenisciformes,Sphenisciformes,Spheniscidae,Unspecified,Unspecified,Spheniscidae,family,Colony-breeding seabirds,Spheniscidae,Spheniscidae,Sphenisciformes
+428,African Penguin (as animal),African Penguin,Sphenisciformes,Spheniscidae,Spheniscus,Spheniscus demersus,Spheniscus demersus,species,Colony-breeding seabirds,Spheniscus demersus,African penguin,Sphenisciformes
+429,Southern Rockhopper Penguin (as animal),Southern Rockhopper Penguin,Sphenisciformes,Spheniscidae,Eudyptes,Eudyptes chrysocome,Eudyptes chrysocome,species,Colony-breeding seabirds,Eudyptes chrysocome,Southern Rockhopper Penguin,Sphenisciformes
+430,Strigiformes (as animal),Strigiformes,Strigiformes,Unspecified,Unspecified,Unspecified,Strigiformes,order,Raptors,Strigiformes,Strigiformes,Strigiformes
+431,True owls (as animal),True owls,Strigiformes,Strigidae,Unspecified,Unspecified,Strigidae,family,Raptors,Strigidae,Strigidae,Strigiformes
+432,Boreal Owl (as animal),Boreal Owl,Strigiformes,Strigidae,Aegolius,Aegolius funereus,Aegolius funereus,species,Raptors,Aegolius funereus,Boreal Owl,Strigiformes
+433,Asio (as animal),Owls (Asio),Strigiformes,Strigidae,Asio,Unspecified,Asio spp.,genus,Raptors,Asio spp.,Asio spp.,Strigiformes
+434,Long-eared Owl (as animal),Long-eared Owl,Strigiformes,Strigidae,Asio,Asio otus,Asio otus,species,Raptors,Asio otus,Northern Long-eared Owl,Strigiformes
+435,Short-eared Owl (as animal),Short-eared Owl,Strigiformes,Strigidae,Asio,Asio flammeus,Asio flammeus,species,Raptors,Asio flammeus,Short-eared Owl,Strigiformes
+436,Little Owl (as animal),Little Owl,Strigiformes,Strigidae,Athene,Athene noctua,Athene noctua,species,Raptors,Athene noctua,Little Owl,Strigiformes
+437,Eurasian Eagle-Owl (as animal),Eurasian Eagle-Owl,Strigiformes,Strigidae,Bubo,Bubo bubo,Bubo bubo,species,Raptors,Bubo bubo,Eurasian Eagle-owl,Strigiformes
+438,Snowy Owl (as animal),Snowy Owl,Strigiformes,Strigidae,Bubo,Bubo scandiacus,Bubo scandiacus,species,Raptors,Bubo scandiacus,Snowy Owl,Strigiformes
+439,Eurasian Pygmy Owl (as animal),Eurasian Pygmy Owl,Strigiformes,Strigidae,Glaucidium,Glaucidium passerinum,Glaucidium passerinum,species,Raptors,Glaucidium passerinum,Eurasian Pygmy-owl,Strigiformes
+440,Eurasian Scops Owl (as animal),Eurasian Scops Owl,Strigiformes,Strigidae,Otus,Otus scops,Otus scops,species,Raptors,Otus scops,Eurasian Scops-owl,Strigiformes
+441,Strix (as animal),Strix,Strigiformes,Strigidae,Strix,Unspecified,Strix spp.,genus,Raptors,Strix spp.,Strix spp.,Strigiformes
+442,Great Grey Owl (as animal),Great Grey Owl,Strigiformes,Strigidae,Strix,Strix nebulosa,Strix nebulosa,species,Raptors,Strix nebulosa,Great Grey Owl,Strigiformes
+443,Tawny Owl (as animal),Tawny Owl,Strigiformes,Strigidae,Strix,Strix aluco,Strix aluco,species,Raptors,Strix aluco,Tawny Owl,Strigiformes
+444,Ural Owl (as animal),Ural Owl,Strigiformes,Strigidae,Strix,Strix uralensis,Strix uralensis,species,Raptors,Strix uralensis,Ural Owl,Strigiformes
+445,Northern Hawk-Owl (as animal),Northern Hawk-Owl,Strigiformes,Strigidae,Surnia,Surnia ulula,Surnia ulula,species,Raptors,Surnia ulula,Northern Hawk-owl,Strigiformes
+446,Western Barn Owl (as animal),Western Barn Owl,Strigiformes,Tytonidae,Tyto,Tyto alba,Tyto alba,species,Raptors,Tyto alba,Common Barn-owl,Strigiformes
+447,Barn Owls (as animal),Barn owls,Strigiformes,Tytonidae,Tyto,Tyto alba,Tyto alba,species,Raptors,Tyto alba,Common Barn-owl,Strigiformes
+448,Ostrich (as animal),Ostrich,Struthioniformes,Struthionidae,Struthio,Struthio camelus,Struthio camelus,species,Other,Struthio camelus,Ostrich,Struthioniformes
+449,Common Ostrich (as animal),Common Ostrich,Struthioniformes,Struthionidae,Struthio,Struthio camelus,Struthio camelus,species,Other,Struthio camelus,Ostrich,Struthioniformes
+450,Suliformes (as animal),Suliformes,Suliformes,Unspecified,Unspecified,Unspecified,Suliformes,order,Other,Suliformes,Suliformes,Suliformes
+451,Cormorants and Shags (as animal),Cormorants and Shags,Suliformes,Phalacrocoracidae,Unspecified,Unspecified,Phalacrocoracidae,family,Colony-breeding seabirds,Phalacrocoracidae,Phalacrocoracidae,Suliformes
+452,Pygmy Cormorant (as animal),Pygmy Cormorant,Suliformes,Phalacrocoracidae,Microcarbo,Microcarbo pygmaeus,Microcarbo pygmaeus,species,Colony-breeding seabirds,Microcarbo pygmaeus,Pygmy Cormorant,Suliformes
+453,Phalacrocorax (as animal),Phalacrocorax,Suliformes,Phalacrocoracidae,Phalacrocorax,Unspecified,Phalacrocorax spp.,genus,Colony-breeding seabirds,Phalacrocorax spp.,Phalacrocorax spp.,Suliformes
+454,Great Cormorant (as animal),Great Cormorant,Suliformes,Phalacrocoracidae,Phalacrocorax,Phalacrocorax carbo,Phalacrocorax carbo,species,Colony-breeding seabirds,Phalacrocorax carbo,Great Cormorant,Suliformes
+455,European Shag (as animal),European Shag,Suliformes,Phalacrocoracidae,Gulosus,Gulosus aristotelis,Gulosus aristotelis,species,Colony-breeding seabirds,Gulosus aristotelis,European Shag,Suliformes
+456,Cape Gannet (as animal),Cape Gannet,Suliformes,Sulidae,Morus,Morus capensis,Morus capensis,species,Colony-breeding seabirds,Morus capensis,Cape Gannet,Suliformes
+457,Northern Gannet (as animal),Northern Gannet,Suliformes,Sulidae,Morus,Morus bassanus,Morus bassanus,species,Colony-breeding seabirds,Morus bassanus,Northern Gannet,Suliformes
+458,Sula (as animal),Boobies (Sula),Suliformes,Sulidae,Sula,Unspecified,Sula spp.,genus,Colony-breeding seabirds,Sula spp.,Sula spp.,Suliformes
+459,Red-footed Booby (as animal),Red-footed Booby,Suliformes,Sulidae,Sula,Sula sula,Sula sula,species,Colony-breeding seabirds,Sula sula,Red-footed Booby,Suliformes
+460,Greater Rhea (as animal),Greater Rhea,Rheiformes,Rheidae,Rhea,Rhea americana,Rhea americana,species,Other,Rhea americana,Greater Rhea,Rheiformes
+461,Swifts (as animal),Swifts,Apodiformes,Apodidae,Apus,Unspecified,Apus spp.,genus,Other,Apus spp.,Apus spp.,Apodiformes
+462,Common Swift (as animal),Common Swift,Apodiformes,Apodidae,Apus,Apus apus,Apus apus,species,Other,Apus apus,Common Swift,Apodiformes
+463,Pallid Swift (as animal),Pallid Swift,Apodiformes,Apodidae,Apus,Apus pallidus,Apus pallidus,species,Other,Apus pallidus,Pallid Swift,Apodiformes
+464,Alpine Swift (as animal),Alpine Swift,Apodiformes,Apodidae,Tachymarptis,Tachymarptis melba,Tachymarptis melba,species,Other,Tachymarptis melba,Alpine Swift,Apodiformes
+465,Bucerotiformes (as animal),Bucerotiformes,Bucerotiformes,Unspecified,Unspecified,Unspecified,Bucerotiformes,order,Other,Bucerotiformes,Bucerotiformes,Bucerotiformes
+466,Hoopoes (as animal),Hoopoes,Bucerotiformes,Upupidae,Upupa,Unspecified,Upupa spp.,genus,Other,Upupa spp.,Upupa spp.,Bucerotiformes
+467,Eurasian Hoopoe (as animal),Eurasian Hoopoe,Bucerotiformes,Upupidae,Upupa,Upupa epops,Upupa epops,species,Other,Upupa epops,Common Hoopoe,Bucerotiformes
+468,Nightjars (as animal),Nightjars,Caprimulgiformes,Caprimulgidae,Unspecified,Unspecified,Caprimulgidae,family,Other,Caprimulgidae,Caprimulgidae,Caprimulgiformes
+469,European Nightjar (as animal),European Nightjar,Caprimulgiformes,Caprimulgidae,Caprimulgus,Caprimulgus europaeus,Caprimulgus europaeus,species,Other,Caprimulgus europaeus,European Nightjar,Caprimulgiformes
+470,Red-necked Nightjar (as animal),Red-necked Nightjar,Caprimulgiformes,Caprimulgidae,Caprimulgus,Caprimulgus ruficollis,Caprimulgus ruficollis,species,Other,Caprimulgus ruficollis,Red-necked Nightjar,Caprimulgiformes
+471,Charadriiformes (as animal),Charadriiformes,Charadriiformes,Unspecified,Unspecified,Unspecified,Charadriiformes,order,Other,Charadriiformes,Charadriiformes,Charadriiformes
+472,Razorbill (as animal),Razorbill,Charadriiformes,Alcidae,Alca,Alca torda,Alca torda,species,Colony-breeding seabirds,Alca torda,Razorbill,Charadriiformes
+473,Little Auk (as animal),Little Auk,Charadriiformes,Alcidae,Alle,Alle alle,Alle alle,species,Colony-breeding seabirds,Alle alle,Little Auk,Charadriiformes
+474,Black Guillemot (as animal),Black Guillemot,Charadriiformes,Alcidae,Cepphus,Cepphus grylle,Cepphus grylle,species,Colony-breeding seabirds,Cepphus grylle,Black Guillemot,Charadriiformes
+475,Atlantic Puffin (as animal),Atlantic Puffin,Charadriiformes,Alcidae,Fratercula,Fratercula arctica,Fratercula arctica,species,Colony-breeding seabirds,Fratercula arctica,Atlantic Puffin,Charadriiformes
+476,Uria (as animal),Uria,Charadriiformes,Alcidae,Uria,Unspecified,Uria spp.,genus,Colony-breeding seabirds,Uria spp.,Uria spp.,Charadriiformes
+477,Common Murre (as animal),Common Murre,Charadriiformes,Alcidae,Uria,Uria aalge,Uria aalge,species,Colony-breeding seabirds,Uria aalge,Common Murre,Charadriiformes
+478,Thick-billed Murre (as animal),Thick-billed Murre,Charadriiformes,Alcidae,Uria,Uria lomvia,Uria lomvia,species,Colony-breeding seabirds,Uria lomvia,Thick-billed Murre,Charadriiformes
+479,Stone-curlews (as animal),Stone-curlews,Charadriiformes,Burhinidae,Burhinus,Unspecified,Burhinus spp.,genus,Other,Burhinus spp.,Burhinus spp.,Charadriiformes
+480,Eurasian Stone-curlew (as animal),Eurasian Stone-curlew,Charadriiformes,Burhinidae,Burhinus,Burhinus oedicnemus,Burhinus oedicnemus,species,Other,Burhinus oedicnemus,Eurasian Thick-knee,Charadriiformes
+481,Charadrius (as animal),Charadrius ,Charadriiformes,Charadriidae,Charadrius,Unspecified,Charadrius spp.,genus,Other,Charadrius spp.,Charadrius spp.,Charadriiformes
+482,Common Ringed Plover (as animal),Common Ringed Plover,Charadriiformes,Charadriidae,Charadrius,Charadrius hiaticula,Charadrius hiaticula,species,Other,Charadrius hiaticula,Common Ringed Plover,Charadriiformes
+483,Kentish Plover (as animal),Kentish Plover,Charadriiformes,Charadriidae,Charadrius,Charadrius alexandrinus,Charadrius alexandrinus,species,Other,Charadrius alexandrinus,Kentish Plover,Charadriiformes
+484,Little Ringed Plover (as animal),Little Ringed Plover,Charadriiformes,Charadriidae,Charadrius,Charadrius dubius,Charadrius dubius,species,Other,Charadrius dubius,Little Ringed Plover,Charadriiformes
+485,Eurasian Dotterel (as animal),Eurasian Dotterel,Charadriiformes,Charadriidae,Eudromias,Eudromias morinellus,Eudromias morinellus,species,Other,Eudromias morinellus,Eurasian Dotterel,Charadriiformes
+486,European Golden Plover (as animal),European Golden Plover,Charadriiformes,Charadriidae,Pluvialis,Pluvialis apricaria,Pluvialis apricaria,species,Other,Pluvialis apricaria,Eurasian Golden Plover,Charadriiformes
+487,Grey Plover (as animal),Grey Plover,Charadriiformes,Charadriidae,Pluvialis,Pluvialis squatarola,Pluvialis squatarola,species,Other,Pluvialis squatarola,Grey Plover,Charadriiformes
+488,Vanellus (as animal),Vanellus,Charadriiformes,Charadriidae,Vanellus,Unspecified,Vanellus spp.,genus,Other,Vanellus spp.,Vanellus spp.,Charadriiformes
+489,Northern Lapwing (as animal),Northern Lapwing,Charadriiformes,Charadriidae,Vanellus,Vanellus vanellus,Vanellus vanellus,species,Other,Vanellus vanellus,Northern Lapwing,Charadriiformes
+490,Spur-winged Lapwing (as animal),Spur-winged Lapwing,Charadriiformes,Charadriidae,Vanellus,Vanellus spinosus,Vanellus spinosus,species,Other,Vanellus spinosus,Spur-winged Lapwing,Charadriiformes
+491,Collared Pratincole (as animal),Collared Pratincole,Charadriiformes,Glareolidae,Glareola,Glareola pratincola,Glareola pratincola,species,Other,Glareola pratincola,Collared Pratincole,Charadriiformes
+492,Oystercatchers (as animal),Oystercatchers,Charadriiformes,Haematopodidae,Haematopus,Unspecified,Haematopus spp.,genus,Other,Haematopus spp.,Haematopus spp.,Charadriiformes
+493,Eurasian Oystercatcher (as animal),Eurasian Oystercatcher,Charadriiformes,Haematopodidae,Haematopus,Haematopus ostralegus,Haematopus ostralegus,species,Other,Haematopus ostralegus,Eurasian Oystercatcher,Charadriiformes
+494,"Gulls, Terns and Skimmers (as animal)","Gulls, Terns and Skimmers",Charadriiformes,Laridae,Unspecified,Unspecified,Laridae,family,Colony-breeding seabirds,Laridae,Laridae,Charadriiformes
+495,Black-legged Kittiwake (as animal),Black-legged Kittiwake,Charadriiformes,Laridae,Rissa,Rissa tridactyla,Rissa tridactyla,species,Colony-breeding seabirds,Rissa tridactyla,Black-legged Kittiwake,Charadriiformes
+496,Sterna (as animal),Sterna,Charadriiformes,Laridae,Sterna,Unspecified,Sterna spp.,genus,Colony-breeding seabirds,Sterna spp.,Sterna spp.,Charadriiformes
+497,Arctic Tern (as animal),Arctic Tern,Charadriiformes,Laridae,Sterna,Sterna paradisaea,Sterna paradisaea,species,Colony-breeding seabirds,Sterna paradisaea,Arctic Tern,Charadriiformes
+498,Common Tern (as animal),Common Tern,Charadriiformes,Laridae,Sterna,Sterna hirundo,Sterna hirundo,species,Colony-breeding seabirds,Sterna hirundo,Common Tern,Charadriiformes
+499,Roseate Tern (as animal),Roseate Tern,Charadriiformes,Laridae,Sterna,Sterna dougallii,Sterna dougallii,species,Colony-breeding seabirds,Sterna dougallii,Roseate Tern,Charadriiformes
+500,South American Tern (as animal),South American Tern,Charadriiformes,Laridae,Sterna,Sterna hirundinacea,Sterna hirundinacea,species,Colony-breeding seabirds,Sterna hirundinacea,South American Tern,Charadriiformes
+501,Little Tern (as animal),Little Tern,Charadriiformes,Laridae,Sternula,Sternula albifrons,Sternula albifrons,species,Colony-breeding seabirds,Sternula albifrons,Little Tern,Charadriiformes
+502,Sandwich Tern (as animal),Sandwich Tern,Charadriiformes,Laridae,Thalasseus,Thalasseus sandvicensis,Thalasseus sandvicensis,species,Colony-breeding seabirds,Thalasseus sandvicensis,Sandwich Tern,Charadriiformes
+503,Mediterranean Gull (as animal),Mediterranean Gull,Charadriiformes,Laridae,Ichthyaetus,Ichthyaetus melanocephalus,Ichthyaetus melanocephalus,species,Colony-breeding seabirds,Ichthyaetus melanocephalus,Mediterranean Gull,Charadriiformes
+504,Audouin's Gull (as animal),Audouin's Gull,Charadriiformes,Laridae,Ichthyaetus,Ichthyaetus audouinii,Ichthyaetus audouinii,species,Colony-breeding seabirds,Ichthyaetus audouinii,Audouin's Gull,Charadriiformes
+505,Chlidonias (as animal),Chlidonias,Charadriiformes,Laridae,Chlidonias,Unspecified,Chlidonias spp.,genus,Colony-breeding seabirds,Chlidonias spp.,Chlidonias spp.,Charadriiformes
+506,Black Tern (as animal),Black Tern,Charadriiformes,Laridae,Chlidonias,Chlidonias niger,Chlidonias niger,species,Colony-breeding seabirds,Chlidonias niger,Black Tern,Charadriiformes
+507,Whiskered Tern (as animal),Whiskered Tern,Charadriiformes,Laridae,Chlidonias,Chlidonias hybrida,Chlidonias hybrida,species,Colony-breeding seabirds,Chlidonias hybrida,Whiskered Tern,Charadriiformes
+508,Chroicocephalus (as animal),Gulls (Chroicocephalus),Charadriiformes,Laridae,Chroicocephalus,Unspecified,Chroicocephalus spp.,genus,Colony-breeding seabirds,Chroicocephalus spp.,Chroicocephalus spp.,Charadriiformes
+509,Slender-billed Gull (as animal),Slender-billed Gull,Charadriiformes,Laridae,Chroicocephalus,Chroicocephalus genei,Chroicocephalus genei,species,Colony-breeding seabirds,Chroicocephalus genei,Slender-billed Gull,Charadriiformes
+510,Black-headed Gull (as animal),Black-headed Gull,Charadriiformes,Laridae,Chroicocephalus,Chroicocephalus ridibundus,Chroicocephalus ridibundus,species,Colony-breeding seabirds,Chroicocephalus ridibundus,Black-headed Gull,Charadriiformes
+511,Gull-billed Tern (as animal),Gull-billed Tern,Charadriiformes,Laridae,Gelochelidon,Gelochelidon nilotica,Gelochelidon nilotica,species,Colony-breeding seabirds,Gelochelidon nilotica,Common Gull-billed Tern,Charadriiformes
+512,Little Gull (as animal),Little Gull,Charadriiformes,Laridae,Hydrocoloeus,Hydrocoloeus minutus,Hydrocoloeus minutus,species,Colony-breeding seabirds,Hydrocoloeus minutus,Little Gull,Charadriiformes
+513,Caspian Tern (as animal),Caspian Tern,Charadriiformes,Laridae,Hydroprogne,Hydroprogne caspia,Hydroprogne caspia,species,Colony-breeding seabirds,Hydroprogne caspia,Caspian Tern,Charadriiformes
+514,Larus (as animal),Larus,Charadriiformes,Laridae,Larus,Unspecified,Larus spp.,genus,Colony-breeding seabirds,Larus spp.,Larus spp.,Charadriiformes
+515,Great Black-backed Gull (as animal),Great Black-backed Gull,Charadriiformes,Laridae,Larus,Larus marinus,Larus marinus,species,Colony-breeding seabirds,Larus marinus,Great Black-backed Gull,Charadriiformes
+516,Lesser Black-backed Gull (as animal),Lesser Black-backed Gull,Charadriiformes,Laridae,Larus,Larus fuscus,Larus fuscus,species,Colony-breeding seabirds,Larus fuscus,Lesser Black-backed Gull,Charadriiformes
+517,Common Gull (as animal),Common Gull,Charadriiformes,Laridae,Larus,Larus canus,Larus canus,species,Colony-breeding seabirds,Larus canus,Mew Gull,Charadriiformes
+518,Yellow-legged Gull (as animal),Yellow-legged Gull,Charadriiformes,Laridae,Larus,Larus michahellis,Larus michahellis,species,Colony-breeding seabirds,Larus michahellis,Yellow-legged Gull,Charadriiformes
+519,Caspian Gull (as animal),Caspian Gull,Charadriiformes,Laridae,Larus,Larus cachinnans,Larus cachinnans,species,Colony-breeding seabirds,Larus cachinnans,Caspian Gull,Charadriiformes
+520,European Herring Gull (as animal),European Herring Gull,Charadriiformes,Laridae,Larus,Larus argentatus,Larus argentatus,species,Colony-breeding seabirds,Larus argentatus,European Herring Gull,Charadriiformes
+521,Glaucous Gull (as animal),Glaucous Gull,Charadriiformes,Laridae,Larus,Larus hyperboreus,Larus hyperboreus,species,Colony-breeding seabirds,Larus hyperboreus,Glaucous Gull,Charadriiformes
+522,Black-winged Stilt (as animal),Black-winged Stilt,Charadriiformes,Recurvirostridae,Himantopus,Himantopus himantopus,Himantopus himantopus,species,Other,Himantopus himantopus,Black-winged Stilt,Charadriiformes
+523,Pied Avocet (as animal),Pied Avocet,Charadriiformes,Recurvirostridae,Recurvirostra,Recurvirostra avosetta,Recurvirostra avosetta,species,Other,Recurvirostra avosetta,Pied Avocet,Charadriiformes
+524,Sandpipers and Snipes (as animal),Sandpipers and Snipes,Charadriiformes,Scolopacidae,Unspecified,Scolopacidae,Scolopacidae,family,Other,Scolopacidae,Scolopacidae,Charadriiformes
+525,Common Sandpiper (as animal),Common Sandpiper,Charadriiformes,Scolopacidae,Actitis,Actitis hypoleucos,Actitis hypoleucos,species,Other,Actitis hypoleucos,Common Sandpiper,Charadriiformes
+526,Red phalarope (as animal),Red phalarope,Charadriiformes,Scolopacidae,Phalaropus,Phalaropus fulicarius,Phalaropus fulicarius,species,Other,Phalaropus fulicarius,Red Phalarope,Charadriiformes
+527,Eurasian Woodcock (as animal),Eurasian Woodcock,Charadriiformes,Scolopacidae,Scolopax,Scolopax rusticola,Scolopax rusticola,species,Other,Scolopax rusticola,Eurasian Woodcock,Charadriiformes
+528,Tringa (as animal),Tringa,Charadriiformes,Scolopacidae,Tringa,Unspecified,Tringa spp.,genus,Other,Tringa spp.,Tringa spp.,Charadriiformes
+529,Common Greenshank (as animal),Common Greenshank,Charadriiformes,Scolopacidae,Tringa,Tringa nebularia,Tringa nebularia,species,Other,Tringa nebularia,Common Greenshank,Charadriiformes
+530,Wood Sandpiper (as animal),Wood Sandpiper,Charadriiformes,Scolopacidae,Tringa,Tringa glareola,Tringa glareola,species,Other,Tringa glareola,Wood Sandpiper,Charadriiformes
+531,Common Redshank (as animal),Common Redshank,Charadriiformes,Scolopacidae,Tringa,Tringa totanus,Tringa totanus,species,Other,Tringa totanus,Common Redshank,Charadriiformes
+532,Green Sandpiper (as animal),Green Sandpiper,Charadriiformes,Scolopacidae,Tringa,Tringa ochropus,Tringa ochropus,species,Other,Tringa ochropus,Green Sandpiper,Charadriiformes
+533,Marsh Sandpiper (as animal),Marsh Sandpiper,Charadriiformes,Scolopacidae,Tringa,Tringa stagnatilis,Tringa stagnatilis,species,Other,Tringa stagnatilis,Marsh Sandpiper,Charadriiformes
+534,Ruddy Turnstone (as animal),Ruddy Turnstone,Charadriiformes,Scolopacidae,Arenaria,Arenaria interpres,Arenaria interpres,species,Other,Arenaria interpres,Ruddy Turnstone,Charadriiformes
+535,Calidris (as animal),Calidris,Charadriiformes,Scolopacidae,Calidris,Unspecified,Calidris spp.,genus,Other,Calidris spp.,Calidris spp.,Charadriiformes
+536,Purple Sandpiper (as animal),Purple Sandpiper,Charadriiformes,Scolopacidae,Calidris,Calidris maritima,Calidris maritima,species,Other,Calidris maritima,Purple Sandpiper,Charadriiformes
+537,Red Knot (as animal),Red Knot,Charadriiformes,Scolopacidae,Calidris,Calidris canutus,Calidris canutus,species,Other,Calidris canutus,Red Knot,Charadriiformes
+538,Reeve (as animal),Ruff,Charadriiformes,Scolopacidae,Calidris,Calidris pugnax,Calidris pugnax,species,Other,Calidris pugnax,Ruff,Charadriiformes
+539,Sanderling (as animal),Sanderling,Charadriiformes,Scolopacidae,Calidris,Calidris alba,Calidris alba,species,Other,Calidris alba,Sanderling,Charadriiformes
+540,Temminck's Stint (as animal),Temminck's Stint,Charadriiformes,Scolopacidae,Calidris,Calidris temminckii,Calidris temminckii,species,Other,Calidris temminckii,Temminck's Stint,Charadriiformes
+541,Curlew Sandpiper (as animal),Curlew Sandpiper,Charadriiformes,Scolopacidae,Calidris,Calidris ferruginea,Calidris ferruginea,species,Other,Calidris ferruginea,Curlew Sandpiper,Charadriiformes
+542,Dunlin (as animal),Dunlin,Charadriiformes,Scolopacidae,Calidris,Calidris alpina,Calidris alpina,species,Other,Calidris alpina,Dunlin,Charadriiformes
+543,Common Snipe (as animal),Common Snipe,Charadriiformes,Scolopacidae,Gallinago,Gallinago gallinago,Gallinago gallinago,species,Other,Gallinago gallinago,Common Snipe,Charadriiformes
+544,Great Snipe (as animal),Great Snipe,Charadriiformes,Scolopacidae,Gallinago,Gallinago media,Gallinago media,species,Other,Gallinago media,Great Snipe,Charadriiformes
+545,Bar-tailed Godwit (as animal),Bar-tailed Godwit,Charadriiformes,Scolopacidae,Limosa,Limosa lapponica,Limosa lapponica,species,Other,Limosa lapponica,Bar-tailed Godwit,Charadriiformes
+546,Black-tailed Godwit (as animal),Black-tailed Godwit,Charadriiformes,Scolopacidae,Limosa,Limosa limosa,Limosa limosa,species,Other,Limosa limosa,Black-tailed Godwit,Charadriiformes
+547,Jack Snipe (as animal),Jack Snipe,Charadriiformes,Scolopacidae,Lymnocryptes,Lymnocryptes minimus,Lymnocryptes minimus,species,Other,Lymnocryptes minimus,Jack Snipe,Charadriiformes
+548,Numenius (as animal),Numenius,Charadriiformes,Scolopacidae,Numenius,Unspecified,Numenius spp.,genus,Other,Numenius spp.,Numenius spp.,Charadriiformes
+549,Eurasian Curlew (as animal),Eurasian Curlew,Charadriiformes,Scolopacidae,Numenius,Numenius arquata,Numenius arquata,species,Other,Numenius arquata,Eurasian Curlew,Charadriiformes
+550,Eurasian Whimbrel (as animal),Eurasian Whimbrel,Charadriiformes,Scolopacidae,Numenius,Numenius phaeopus,Numenius phaeopus,species,Other,Numenius phaeopus,Whimbrel,Charadriiformes
+551,Stercorarius (as animal),Stercorarius,Charadriiformes,Stercorariidae,Stercorarius,Unspecified,Stercorarius spp.,genus,Colony-breeding seabirds,Stercorarius spp.,Stercorarius spp.,Charadriiformes
+552,Skuas (as animal),Skuas,Charadriiformes,Stercorariidae,Stercorarius,Unspecified,Stercorarius spp.,genus,Colony-breeding seabirds,Stercorarius spp.,Stercorarius spp.,Charadriiformes
+553,Parasitic Jaeger (as animal),Parasitic Jaeger,Charadriiformes,Stercorariidae,Stercorarius,Stercorarius parasiticus,Stercorarius parasiticus,species,Colony-breeding seabirds,Stercorarius parasiticus,Arctic Jaeger,Charadriiformes
+554,Pomarine Jaeger (as animal),Pomarine Jaeger,Charadriiformes,Stercorariidae,Stercorarius,Stercorarius pomarinus,Stercorarius pomarinus,species,Colony-breeding seabirds,Stercorarius pomarinus,Pomarine Jaeger,Charadriiformes
+555,Great Skua (as animal),Great Skua,Charadriiformes,Stercorariidae,Stercorarius,Stercorarius skua,Stercorarius skua,species,Colony-breeding seabirds,Stercorarius skua,Great Skua,Charadriiformes
+556,Ciconia (as animal),Ciconia,Ciconiiformes,Ciconiidae,Ciconia,Unspecified,Ciconia spp.,genus,Other,Ciconia spp.,Ciconia spp.,Ciconiiformes
+557,Black Stork (as animal),Black Stork,Ciconiiformes,Ciconiidae,Ciconia,Ciconia nigra,Ciconia nigra,species,Other,Ciconia nigra,Black Stork,Ciconiiformes
+558,White Stork (as animal),White Stork,Ciconiiformes,Ciconiidae,Ciconia,Ciconia ciconia,Ciconia ciconia,species,Other,Ciconia ciconia,White Stork,Ciconiiformes
+559,Columbiformes (as animal),Columbiformes,Columbiformes,Unspecified,Unspecified,Unspecified,Columbiformes,order,Other,Columbiformes,Columbiformes,Columbiformes
+560,Pigeons and Doves (as animal),Pigeons and Doves,Columbiformes,Columbidae,Unspecified,Unspecified,Columbidae,family,Other,Columbidae,Columbidae,Columbiformes
+561,Columba (as animal),Columba,Columbiformes,Columbidae,Columba,Unspecified,Columba spp.,genus,Other,Columba spp.,Columba spp.,Columbiformes
+562,Common Wood Pigeon (as animal),Common Wood Pigeon,Columbiformes,Columbidae,Columba,Columba palumbus,Columba palumbus,species,Other,Columba palumbus,Common Woodpigeon,Columbiformes
+563,Stock Dove (as animal),Stock Dove,Columbiformes,Columbidae,Columba,Columba oenas,Columba oenas,species,Other,Columba oenas,Stock Dove,Columbiformes
+564,Streptopelia (as animal),Streptopelia,Columbiformes,Columbidae,Streptopelia,Unspecified,Streptopelia spp.,genus,Other,Streptopelia spp.,Streptopelia spp.,Columbiformes
+565,Eurasian Collared Dove (as animal),Eurasian Collared Dove,Columbiformes,Columbidae,Streptopelia,Streptopelia decaocto,Streptopelia decaocto,species,Other,Streptopelia decaocto,Eurasian Collared-dove,Columbiformes
+566,European Turtle Dove (as animal),European Turtle Dove,Columbiformes,Columbidae,Streptopelia,Streptopelia turtur,Streptopelia turtur,species,Other,Streptopelia turtur,European Turtle-dove,Columbiformes
+567,Coraciiformes (as animal),Coraciiformes,Coraciiformes,Unspecified,Unspecified,Unspecified,Coraciiformes,order,Other,Coraciiformes,Coraciiformes,Coraciiformes
+568,Common Kingfisher (as animal),Common Kingfisher,Coraciiformes,Alcedinidae,Alcedo,Alcedo atthis,Alcedo atthis,species,Other,Alcedo atthis,Common Kingfisher,Coraciiformes
+569,European Roller (as animal),European Roller,Coraciiformes,Coraciidae,Coracias,Coracias garrulus,Coracias garrulus,species,Other,Coracias garrulus,European Roller,Coraciiformes
+570,Merops (as animal),Merops,Coraciiformes,Meropidae,Merops,Unspecified,Merops spp.,genus,Other,Merops spp.,Merops spp.,Coraciiformes
+571,European Bee-eater (as animal),European Bee-eater,Coraciiformes,Meropidae,Merops,Merops apiaster,Merops apiaster,species,Other,Merops apiaster,European Bee-eater,Coraciiformes
+572,Wolf (as animal),Wolf,Carnivora,Canidae,Canis,Canis lupus,Canis lupus,species,Mammals,Canis lupus,Wolf,Carnivora
+573,Wild cat (as animal),Wildcat,Carnivora,Felidae,Felis,Felis silvestris,Felis silvestris,species,Mammals,Felis catus,Cat,Carnivora
+574,Wild boar (as animal),Wild boar,Artiodactyla,Suidae,Sus,Sus scrofa,Sus scrofa,species,Mammals,Sus scrofa,Wild boar,Artiodactyla
+575,Whales (as animal),Whales,Artiodactyla,Unspecified,Unspecified,Unspecified,Mysticeti/Odontoceti,parvorder,Mammals,Artiodactyla,Artiodactyla,Artiodactyla
+576,Weasel (as animal),Weasel,Carnivora,Mustelidae,Mustela,Mustela nivalis,Mustela nivalis,species,Mammals,Mustela nivalis,Weasel,Carnivora
+577,Wallaby (as animal),Wallaby,Diprotodontia,Macropodidae,Unspecified,Unspecified,Macropodinae,subfamily,Mammals,Macropodinae,Wallaby,Diprotodontia
+578,Voles (as animal),Voles,Rodentia,Cricetidae,Unspecified,Unspecified,Arvicolinae,subfamily,Mammals,Arvicolinae,Voles,Rodentia
+579,Stoat (as animal),Stoat,Carnivora,Mustelidae,Mustela,Mustela erminea,Mustela erminea,species,Mammals,Mustela erminea,Stoat,Carnivora
+580,Squirrels (as animal),Squirrels,Rodentia,Sciuridae,Unspecified,Unspecified,Sciuridae,family,Mammals,Sciuridae,Sciuridae,Rodentia
+581,Sowerby's beaked whale (as animal),Sowerby's beaked whale,Artiodactyla,Ziphiidae,Mesoplodon,Mesoplodon bidens,Mesoplodon bidens,species,Mammals,Mesoplodon bidens,Sowerby's beaked whale,Artiodactyla
+582,Sika deer (as animal),Sika deer,Artiodactyla,Cervidae,Cervus,Cervus nippon,Cervus nippon,species,Mammals,Cervus nippon,Sika deer,Artiodactyla
+583,Sheep (as animal),Sheep,Artiodactyla,Bovidae,Ovis,Ovis aries,Ovis aries,species,Mammals,Ovis aries,Sheep,Artiodactyla
+584,Seals (as animal),Seals,Carnivora,Phocidae/Otariidae,Phoca/Zalophus,Unspecified,Phoca/Zalophus spp.,genus,Mammals,Carnivora,Carnivora,Carnivora
+585,Sea lions (as animal),Sea lions,Carnivora,Otariidae,Unspecified,Unspecified,Otariidae,family,Mammals,Otariidae,Otariidae,Carnivora
+586,Roe deer (as animal),Roe deer,Artiodactyla,Cervidae,Capreolus,Capreolus capreolus,Capreolus capreolus,species,Mammals,Capreolus capreolus,Roe deer,Artiodactyla
+587,Rhesus monkey (as animal),Rhesus monkey,Primates,Cercopithecidae,Macaca,Macaca mulatta,Macaca mulatta,species,Mammals,Macaca mulatta,Rhesus monkey,Primates
+588,Red fox (as animal),Red fox,Carnivora,Canidae,Vulpes,Vulpes vulpes,Vulpes vulpes,species,Mammals,Vulpes vulpes,Red fox,Carnivora
+589,Red Deer (as animal),Red deer,Artiodactyla,Cervidae,Cervus,Cervus elaphus,Cervus elaphus,species,Mammals,Cervus elaphus,Red deer,Artiodactyla
+590,Rat (as animal),Rat,Rodentia,Muridae,Rattus,Unspecified,Rattus spp.,genus,Mammals,Rattus spp.,Rattus spp.,Rodentia
+591,Raccoons (as animal),Raccoons,Carnivora,Procyonidae,Procyon,Procyon lotor,Procyon lotor,species,Mammals,Procyon lotor,Raccoon,Carnivora
+592,Raccoon dog (as animal),Raccoon dog,Carnivora,Canidae,Nyctereutes,Nyctereutes procyonoides,Nyctereutes procyonoides,species,Mammals,Nyctereutes procyonoides,Raccoon dog,Carnivora
+593,Rabbit (as animal),Rabbit,Lagomorpha,Leporidae,Unspecified,Unspecified,Leporidae,family,Mammals,Leporidae,Leporidae,Lagomorpha
+594,Porpoise (as animal),Porpoises,Cetacea,Phocoenidae,Phocoena,Unspecified,Phocoena spp.,genus,Mammals,Phocoena spp.,Phocoena spp.,Cetacea
+595,Polar bear (as animal),Polar bear,Carnivora,Ursidae,Ursus,Ursus maritimus,Ursus maritimus,species,Mammals,Ursus maritimus,Polar bear,Carnivora
+596,Pig (as animal),Pig,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,Sus scrofa domesticus,species,Mammals,Sus domesticus,Pig,Artiodactyla
+597,Peccari (collared) (as animal),Peccari (collared),Artiodactyla,Tayassuidae,Dicotyles,Dicotyles tajacu,Dicotyles tajacu,species,Mammals,Dicotyles tajacu,Peccari (collared),Artiodactyla
+598,Pale spear-nosed bat (as animal),Pale spear-nosed bat,Chiroptera,Phyllostomidae,Phyllostomus,Phyllostomus discolor,Phyllostomus discolor,species,Mammals,Phyllostomus discolor,Pale spear-nosed bat,Chiroptera
+599,Otters (as animal),Otters,Carnivora,Mustelidae,Unspecified,Unspecified,Lutrinae,subfamily,Mammals,Lutrinae,Otters,Carnivora
+600,Mustelidae (as animal),Mustelids,Carnivora,Mustelidae,Unspecified,Unspecified,Mustelidae,family,Mammals,Mustelidae,Mustelidae,Carnivora
+601,Martens (as animal),Martens,Carnivora,Mustelidae,Martes,Unspecified,Martes spp.,genus,Mammals,Martes spp.,Martes spp.,Carnivora
+602,Lynx (as animal),Lynx,Carnivora,Felidae,Lynx,Lynx lynx,Lynx lynx,species,Mammals,Lynx lynx,Lynx,Carnivora
+603,Kangaroo (as animal),Kangaroo,Diprotodontia,Macropodidae,Macropus,Unspecified,Macropus spp.,genus,Mammals,Macropus spp.,Macropus spp.,Diprotodontia
+604,Jackals (as animal),Jackals,Carnivora,Canidae,Canis,Canis aureus,Canis aureus,species,Mammals,Canis aureus,Jackals,Carnivora
+605,House mouse (as animal),House Mouse,Rodentia,Muridae,Mus,Mus musculus,Mus musculus,species,Mammals,Mus musculus,House Mouse,Rodentia
+606,Horse (as animal),Horse,Perissodactyla,Equidae,Equus,Equus caballus,Equus caballus,species,Mammals,Equus caballus,Horse,Perissodactyla
+607,Hare (as animal),Hare,Lagomorpha,Leporidae,Lepus,Unspecified,Lepus spp.,genus,Mammals,Lepus spp.,Lepus spp.,Lagomorpha
+608,Harbour seal (as animal),Harbour seal,Carnivora,Phocidae,Phoca,Phoca vitulina,Phoca vitulina,species,Mammals,Phoca vitulina,Harbour seal,Carnivora
+609,Hamster (as animal),Hamster,Rodentia,Cricetidae,Unspecified,Unspecified,Cricetinae,subfamily,Mammals,Cricetinae,Hamster,Rodentia
+610,Guinea pig (as animal),Guinea pig,Rodentia,Caviidae,Cavia,Cavia porcellus,Cavia porcellus,species,Mammals,Cavia porcellus,Guinea pig,Rodentia
+611,Goat (as animal),Goat,Artiodactyla,Bovidae,Capra,Capra hircus,Capra hircus,species,Mammals,Capra hircus,Goat,Artiodactyla
+612,Foxes (as animal),Foxes,Carnivora,Canidae,Vulpes,Unspecified,Vulpes spp.,genus,Mammals,Vulpes spp.,Vulpes spp.,Carnivora
+613,Ferret (as animal),Ferret,Carnivora,Mustelidae,Mustela,Mustela putorius,Mustela putorius,species,Mammals,Mustela putorius,European polecat,Carnivora
+614,Fallow deer (as animal),Fallow deer,Artiodactyla,Cervidae,Dama,Dama dama,Dama dama,species,Mammals,Dama dama,Fallow deer,Artiodactyla
+615,European pine marten (as animal),European pine marten,Carnivora,Mustelidae,Martes,Martes martes,Martes martes,species,Mammals,Martes martes,European pine marten,Carnivora
+616,European mink (as animal),European mink,Carnivora,Mustelidae,Mustela,Mustela lutreola,Mustela lutreola,species,Mammals,Mustela lutreola,European mink,Carnivora
+617,European badger (as animal),European badger,Carnivora,Mustelidae,Meles,Meles meles,Meles meles,species,Mammals,Meles meles,European badger,Carnivora
+618,Eurasian otter (as animal),Eurasian otter,Carnivora,Mustelidae,Lutra,Lutra lutra,Lutra lutra,species,Mammals,Lutra lutra,Eurasian otter,Carnivora
+619,Dog (as animal),Domestic dog,Carnivora,Canidae,Canis,Canis lupus familiaris,Canis lupus familiaris,species,Mammals,Canis familiaris,Dog,Carnivora
+620,Cat (as animal),Domestic cat,Carnivora,Felidae,Felis,Felis catus,Felis catus,species,Mammals,Felis catus,Cat,Carnivora
+621,Dolphins (as animal),Dolphins,Artiodactyla,Unspecified,Unspecified,Unspecified,Odontoceti,parvorder,Mammals,Odontoceti,Odontoceti,Artiodactyla
+622,Canidae (as animal),Dogs,Carnivora,Canidae,Unspecified,Unspecified,Canidae,family,Mammals,Canidae,Canidae,Carnivora
+623,Coypu (as animal),Coypu,Rodentia,Echimyidae,Myocastor,Myocastor coypus,Myocastor coypus,species,Mammals,Myocastor coypus,Coypu,Rodentia
+624,Chipmunk (as animal),Chipmunk,Rodentia,Sciuridae,Tamias,Unspecified,Tamias spp.,genus,Mammals,Tamias spp.,Tamias spp.,Rodentia
+625,Cheetahs (as animal),Cheetah,Carnivora,Felidae,Acinonyx,Acinonyx jubatus,Acinonyx jubatus,species,Mammals,Acinonyx jubatus,Cheetah,Carnivora
+626,Cattle (as animal),Cattle,Artiodactyla,Bovidae,Bos,Bos taurus,Bos taurus,species,Mammals,Bos taurus,Cattle,Artiodactyla
+627,Felidae (as animal),Cats,Carnivora,Felidae,Unspecified,Unspecified,Felidae,family,Mammals,Felidae,Felidae,Carnivora
+628,Buffalo (as animal),Buffalo,Artiodactyla,Bovidae,Syncerus,Syncerus caffer,Syncerus caffer,species,Mammals,Syncerus caffer,Buffalo,Artiodactyla
+629,Brown Bear (as animal),Brown bear,Carnivora,Ursidae,Ursus,Ursus arctos,Ursus arctos,species,Mammals,Ursus arctos,Brown bear,Carnivora
+630,Beech Marten (as animal),Beech marten,Carnivora,Mustelidae,Martes,Martes foina,Martes foina,species,Mammals,Martes foina,Beech marten,Carnivora
+631,Beavers (as animal),Beavers,Rodentia,Castoridae,Castor,Unspecified,Castor spp.,genus,Mammals,Castor spp.,Castor spp.,Rodentia
+632,Bears (as animal),Bears,Carnivora,Ursidae,Unspecified,Unspecified,Ursidae,family,Mammals,Ursidae,Ursidae,Carnivora
+633,Badgers (as animal),Badgers,Carnivora,Mustelidae,Artonyx/Mellivora/Meles/Melogale/Taxidea,Unspecified,Artonyx/Mellivora/Meles/Melogale/Taxidea spp.,genus,Mammals,Mustelidae,Mustelidae,Carnivora
+634,Armadillos (as animal),Armadillos,Cingulata,Dasypodidae/Chlamyphoridae,Unspecified,Unspecified,Dasypodidae/Chlamyphoridae,family,Mammals,Cingulata,Cingulata,Cingulata
+635,Arctic fox (as animal),Arctic fox,Carnivora,Canidae,Vulpes,Vulpes lagopus,Vulpes lagopus,species,Mammals,Vulpes lagopus,Arctic fox,Carnivora
+636,American Mink (as animal),American Mink,Carnivora,Mustelidae,Neogale,Neogale vison,Neogale vison,species,Mammals,Neogale vison,American Mink,Carnivora
+637,Alpaca (as animal),Alpaca,Artiodactyla,Camelidae,Vicugna,Vicugna pacos,Vicugna pacos,species,Mammals,Vicugna pacos,Alpaca,Artiodactyla
+638,Dairy cows (as animal),Cattle,Artiodactyla,Bovidae,Bos,Bos taurus,Bos taurus,species,Mammals,Bos taurus,Cattle,Artiodactyla
+639,Reindeer (as animal),Reindeer,Artiodactyla,Cervidae,Rangifer,Rangifer tarandus,Rangifer tarandus,species,Mammals,Rangifer tarandus,Reindeer,Artiodactyla

@@ -1,0 +1,300 @@
+sampmatcode_fpurpose,sampmatcode_source,poultry_category_old,poultry_category
+Breeding purpose,Gallus gallus (chicken) (as animal),Breeding chicken,Breeding chickens
+Breeding purpose,Gallus gallus breeding flock (as animals),Breeding chicken,Breeding chickens
+Breeding purpose,Gallus gallus broiler (as animal),Breeding chicken,Breeding chickens
+Egg production purpose,Gallus gallus breeding flock (as animals),Breeding chicken,Breeding chickens
+Germinal production purpose,Gallus gallus (chicken) (as animal),Breeding chicken,Breeding chickens
+Meat production purpose,Gallus gallus breeding flock (as animals),Breeding chicken,Breeding chickens
+Not Available,Gallus gallus breeding flock (as animals),Breeding chicken,Breeding chickens
+Breeding purpose,Duck (as animal),Breeding ducks,Breeding ducks and geese
+Breeding purpose,Duck breeding flock (as animals),Breeding ducks,Breeding ducks and geese
+Breeding purpose,Goose (as animal),Breeding geese,Breeding ducks and geese
+Breeding purpose,Mallard (as animal),Breeding ducks,Breeding ducks and geese
+Breeding purpose,Muscovy Duck (as animal),Breeding ducks,Breeding ducks and geese
+Germinal production purpose,Duck (as animal),Breeding ducks,Breeding ducks and geese
+Germinal production purpose,Goose (as animal),Breeding geese,Breeding ducks and geese
+Not Available,Duck breeding flock (as animals),Breeding ducks,Breeding ducks and geese
+Not Available,Goose breeding flock (as animals),Breeding geese,Breeding ducks and geese
+Breeding purpose,Duck fattening animal (as animal),,Breeding ducks and geese
+Germinal production purpose,Mallard (as animal),,Breeding ducks and geese
+Breeding purpose,Turkey (as animal),Breeding turkeys,Breeding turkeys
+Breeding purpose,Turkey breeding flock (as animals),Breeding turkeys,Breeding turkeys
+Breeding purpose,Wild Turkey (as animal),Breeding turkeys,Breeding turkeys
+Germinal production purpose,Turkey (as animal),Breeding turkeys,Breeding turkeys
+Not Available,Turkey breeding flock (as animals),Breeding turkeys,Breeding turkeys
+Germinal production purpose,Wild Turkey (as animal),,Breeding turkeys
+Meat production purpose,Gallus gallus (chicken) (as animal),Broiler,Broilers
+Meat production purpose,Gallus gallus broiler (as animal),Broiler,Broilers
+Not Available,Gallus gallus broiler (as animal),Broiler,Broilers
+Meat production purpose,Duck (as animal),Fattening ducks,Fattening ducks and geese
+Meat production purpose,Duck fattening animal (as animal),Fattening ducks,Fattening ducks and geese
+Meat production purpose,Goose (as animal),Fattening geese,Fattening ducks and geese
+Meat production purpose,Goose fattening animal (as animal),Fattening geese,Fattening ducks and geese
+Meat production purpose,Mallard (as animal),Fattening ducks,Fattening ducks and geese
+Meat production purpose,Muscovy Duck (as animal),Fattening ducks,Fattening ducks and geese
+Not Available,Duck fattening animal (as animal),Fattening ducks,Fattening ducks and geese
+Not Available,Goose fattening animal (as animal),Fattening geese,Fattening ducks and geese
+Egg production purpose,Duck fattening animal (as animal),,Fattening ducks and geese
+Meat production purpose,Turkey (as animal),Fattening turkeys,Fattening turkeys
+Meat production purpose,Turkey fattening animal (as animal),Fattening turkeys,Fattening turkeys
+Meat production purpose,Wild Turkey (as animal),Fattening turkeys,Fattening turkeys
+Not Available,Turkey fattening animal (as animal),Fattening turkeys,Fattening turkeys
+Foie gras production purpose,Duck (as animal),Foie gras (geese and ducks),Foie gras ducks and geese
+Foie gras production purpose,Goose (as animal),Foie gras (geese and ducks),Foie gras ducks and geese
+For own consumption,Anseriformes (as animal),For own consumption,For own consumption
+For own consumption,Duck (as animal),For own consumption,For own consumption
+For own consumption,Emu (as animal),For own consumption,For own consumption
+For own consumption,Gallus gallus (chicken) (as animal),For own consumption,For own consumption
+For own consumption,Gallus gallus laying hens (as animal),For own consumption,For own consumption
+For own consumption,Generic poultry (as animal),For own consumption,For own consumption
+For own consumption,Goose (as animal),For own consumption,For own consumption
+For own consumption,Guineafowl (as animal),For own consumption,For own consumption
+For own consumption,Helmeted Guineafowl (as animal),For own consumption,For own consumption
+For own consumption,Mallard (as animal),For own consumption,For own consumption
+For own consumption,Muscovy Duck (as animal),For own consumption,For own consumption
+For own consumption,Ostrich (as animal),For own consumption,For own consumption
+For own consumption,Partridge (as animal),For own consumption,For own consumption
+For own consumption,Pheasant (as animal),For own consumption,For own consumption
+For own consumption,Pigeon (as animal),For own consumption,For own consumption
+For own consumption,Quail (as animal),For own consumption,For own consumption
+For own consumption,Turkey (as animal),For own consumption,For own consumption
+For own consumption,Wild Turkey (as animal),For own consumption,For own consumption
+For own consumption,Rock Dove (as animal),For own consumption,For own consumption
+For own consumption,Common Pheasant (as animal),,For own consumption
+For own consumption,Common Ostrich (as animal),,For own consumption
+Game purpose,Common Pheasant (as animal),Game (galliformes),Game galliformes
+Game purpose,Galliformes (as animal),Game (galliformes),Game galliformes
+Game purpose,Gallus gallus (chicken) (as animal),Game (galliformes),Game galliformes
+Game purpose,Partridge (as animal),Game (galliformes),Game galliformes
+Game purpose,Pheasant (as animal),Game (galliformes),Game galliformes
+Game purpose,Quail (as animal),Game (galliformes),Game galliformes
+Game purpose,Anseriformes (as animal),Game (waterfowl),Game waterfowl
+Game purpose,Duck (as animal),Game (waterfowl),Game waterfowl
+Game purpose,Mallard (as animal),Game (waterfowl),Game waterfowl
+Game purpose,Mallard (platyrhynchos) (as animal),Game (waterfowl),Game waterfowl
+Growers,Duck (as animal),Growers (all species),Growers all species
+Growers,Gallus gallus (chicken) (as animal),Growers (all species),Growers all species
+Growers,Generic poultry (as animal),Growers (all species),Growers all species
+Growers,Goose (as animal),Growers (all species),Growers all species
+Growers,Helmeted Guineafowl (as animal),Growers (all species),Growers all species
+Growers,Ostrich (as animal),Growers (all species),Growers all species
+Growers,Quail (as animal),Growers (all species),Growers all species
+Growers,Turkey (as animal),Growers (all species),Growers all species
+Growers,Wild Turkey (as animal),Growers (all species),Growers all species
+Growers,Common Pheasant (as animal),,Growers all species
+Growers,Emu (as animal),,Growers all species
+Growers,Common Ostrich (as animal),,Growers all species
+Growers,Rock Dove (as animal),,Growers all species
+Growers,Greater Rhea (as animal),,Growers all species
+Egg production purpose,Gallus gallus (chicken) (as animal),Laying hens,Laying hens
+Egg production purpose,Gallus gallus laying hens (as animal),Laying hens,Laying hens
+Not Available,Gallus gallus laying hens (as animal),Laying hens,Laying hens
+Breeding purpose,Galliformes (as animal),Other,Other
+Breeding purpose,Helmeted Guineafowl (as animal),Other,Other
+Breeding purpose,Ostrich (as animal),Other,Other
+Breeding purpose,Partridge (as animal),Other,Other
+Breeding purpose,Pheasant (as animal),Other,Other
+Breeding purpose,Pigeon (as animal),Other,Other
+Breeding purpose,Quail (as animal),Other,Other
+Breeding purpose,Rock Dove (as animal),Other,Other
+Egg production purpose,Duck (as animal),Other,Other
+Egg production purpose,Emu (as animal),Other,Other
+Egg production purpose,Goose (as animal),Other,Other
+Egg production purpose,Helmeted Guineafowl (as animal),Other,Other
+Egg production purpose,Mallard (as animal),Other,Other
+Egg production purpose,Muscovy Duck (as animal),Other,Other
+Egg production purpose,Ostrich (as animal),Other,Other
+Egg production purpose,Partridge (as animal),Other,Other
+Egg production purpose,Pheasant (as animal),Other,Other
+Egg production purpose,Pigeon (as animal),Other,Other
+Egg production purpose,Quail (as animal),Other,Other
+Egg production purpose,Turkey (as animal),Other,Other
+Egg production purpose,Wild Turkey (as animal),Other,Other
+Feather animal,Duck (as animal),Other,Other
+Feather animal,Gallus gallus (chicken) (as animal),Other,Other
+Feather animal,Goose (as animal),Other,Other
+Feather animal,Helmeted Guineafowl (as animal),Other,Other
+Feather animal,Ostrich (as animal),Other,Other
+Feather animal,Partridge (as animal),Other,Other
+Feather animal,Pheasant (as animal),Other,Other
+Feather animal,Pigeon (as animal),Other,Other
+Feather animal,Quail (as animal),Other,Other
+Feather animal,Turkey (as animal),Other,Other
+Game purpose,Peregrine Falcon (as animal),Other,Other
+Game purpose,Pigeon (as animal),Other,Other
+Germinal production purpose,Ostrich (as animal),Other,Other
+Germinal production purpose,Partridge (as animal),Other,Other
+Germinal production purpose,Pheasant (as animal),Other,Other
+Germinal production purpose,Pigeon (as animal),Other,Other
+Germinal production purpose,Quail (as animal),Other,Other
+Laboratory animals,Duck (as animal),Other,Other
+Laboratory animals,Gallus gallus (chicken) (as animal),Other,Other
+Laboratory animals,Goose (as animal),Other,Other
+Laboratory animals,Helmeted Guineafowl (as animal),Other,Other
+Laboratory animals,Ostrich (as animal),Other,Other
+Laboratory animals,Partridge (as animal),Other,Other
+Laboratory animals,Pheasant (as animal),Other,Other
+Laboratory animals,Pigeon (as animal),Other,Other
+Laboratory animals,Quail (as animal),Other,Other
+Laboratory animals,Rock Ptarmigan (as animal),Other,Other
+Laboratory animals,Turkey (as animal),Other,Other
+Meat production purpose,Common Ostrich (as animal),Other,Other
+Meat production purpose,Galliformes (as animal),Other,Other
+Meat production purpose,Greater Rhea (as animal),Other,Other
+Meat production purpose,Helmeted Guineafowl (as animal),Other,Other
+Meat production purpose,Ostrich (as animal),Other,Other
+Meat production purpose,Partridge (as animal),Other,Other
+Meat production purpose,Pheasant (as animal),Other,Other
+Meat production purpose,Pigeon (as animal),Other,Other
+Meat production purpose,Quail (as animal),Other,Other
+Meat production purpose,Common Pheasant (as animal),Other,Other
+Meat production purpose,Rock Dove (as animal),Other,Other
+Mixed purposes,Duck (as animal),Other,Other
+Mixed purposes,Gallus gallus (chicken) (as animal),Other,Other
+Mixed purposes,Generic poultry (as animal),Other,Other
+Mixed purposes,Goose (as animal),Other,Other
+Mixed purposes,Helmeted Guineafowl (as animal),Other,Other
+Mixed purposes,Ostrich (as animal),Other,Other
+Mixed purposes,Pheasant (as animal),Other,Other
+Mixed purposes,Pigeon (as animal),Other,Other
+Mixed purposes,Quail (as animal),Other,Other
+Mixed purposes,Turkey (as animal),Other,Other
+Mixed purposes,Common Ostrich (as animal),Other,Other
+Not Available,African Penguin (as animal),Other,Other
+Not Available,American Flamingo (as animal),Other,Other
+Not Available,Indian Peafowl (as animal),Other,Other
+Not Available,Black-crowned Night Heron (as animal),Other,Other
+Not Available,Carrion Crow (as animal),Other,Other
+Not Available,Common Ostrich (as animal),Other,Other
+Not Available,Domestic Pigeon (as animal),Other,Other
+Not Available,Emu (as animal),Other,Other
+Not Available,Eurasian Eagle-Owl (as animal),Other,Other
+Not Available,Falco (as animal),Other,Other
+Not Available,Generic poultry (as animal),Other,Other
+Not Available,Greater Rhea (as animal),Other,Other
+Not Available,Kingfishers (as animal),Other,Other
+Not Available,"Kites, Hawks and Eagles (as animal)",Other,Other
+Not Available,Magpies (as animal),Other,Other
+Not Available,Merops (as animal),Other,Other
+Not Available,Mute Swan (as animal),Other,Other
+Not Available,Ostrich (as animal),Other,Other
+Not Available,Peregrine Falcon (as animal),Other,Other
+Not Available,Pigeon (as animal),Other,Other
+Not Available,Psittaciformes (as animal),Other,Other
+Not Available,Rock Dove (as animal),Other,Other
+Not Available,Snowy Owl (as animal),Other,Other
+Not Available,Southern Cassowary (as animal),Other,Other
+Not Available,Sphenisciformes (as animal),Other,Other
+Not Available,Streptopelia (as animal),Other,Other
+Not Available,Tropicbirds (as animal),Other,Other
+Not Available,Western Barn Owl (as animal),Other,Other
+Not Available,Yellow-legged Gull (as animal),Other,Other
+Not Available,Yellow-legged Gull (Mediterranean) (as animal),Other,Other
+Zoo animal,Accipitriformes (as animal),Other,Other
+Zoo animal,Anser (as animal),Other,Other
+Zoo animal,Anseriformes (as animal),Other,Other
+Zoo animal,Bird (as animal),Other,Other
+Zoo animal,Black Swan (as animal),Other,Other
+Zoo animal,Black-crowned Night Heron (as animal),Other,Other
+Zoo animal,Bucerotiformes (as animal),Other,Other
+Zoo animal,Budgerigar (as animal),Other,Other
+Zoo animal,Canada Goose (as animal),Other,Other
+Zoo animal,Charadriiformes (as animal),Other,Other
+Zoo animal,Common Merganser (as animal),Other,Other
+Zoo animal,Common Pheasant (as animal),Other,Other
+Zoo animal,Common Starling (as animal),Other,Other
+Zoo animal,Coraciiformes (as animal),Other,Other
+Zoo animal,Duck (as animal),Other,Other
+Zoo animal,Emu (as animal),Other,Other
+Zoo animal,Falco (as animal),Other,Other
+Zoo animal,Flamingos (as animal),Other,Other
+Zoo animal,Gallus gallus (chicken) (as animal),Other,Other
+Zoo animal,Game or wild bird (as animal),Other,Other
+Zoo animal,Golden Eagle (as animal),Other,Other
+Zoo animal,Goose (as animal),Other,Other
+Zoo animal,Greater Rhea (as animal),Other,Other
+Zoo animal,Gruiformes (as animal),Other,Other
+Zoo animal,Guineafowl (as animal),Other,Other
+Zoo animal,Guineafowl (as animal),Other,Other
+Zoo animal,Helmeted Guineafowl (as animal),Other,Other
+Zoo animal,Herring/ Caspian/ Yellow-legged Gull (as animal),Other,Other
+Zoo animal,Hooded Merganser (as animal),Other,Other
+Zoo animal,Indian Peafowl (as animal),Other,Other
+Zoo animal,Mallard (as animal),Other,Other
+Zoo animal,Northern Hawk-Owl (as animal),Other,Other
+Zoo animal,Ostrich (as animal),Other,Other
+Zoo animal,Partridge (as animal),Other,Other
+Zoo animal,Passeriformes (as animal),Other,Other
+Zoo animal,Peregrine Falcon (as animal),Other,Other
+Zoo animal,Pheasant (as animal),Other,Other
+Zoo animal,Piciformes (as animal),Other,Other
+Zoo animal,Pigeon (as animal),Other,Other
+Zoo animal,Quail (as animal),Other,Other
+Zoo animal,Rock Ptarmigan (as animal),Other,Other
+Zoo animal,Roseate Spoonbill (as animal),Other,Other
+Zoo animal,Rose-ringed parakeet (as animal),Other,Other
+Zoo animal,Strigiformes (as animal),Other,Other
+Zoo animal,Strix (as animal),Other,Other
+Zoo animal,Tawny Owl (as animal),Other,Other
+Zoo animal,Turkey (as animal),Other,Other
+Zoo animal,Violet Turaco (as animal),Other,Other
+Zoo animal,Western Barn Owl (as animal),Other,Other
+Zoo animal,Willow Ptarmigan (as animal),Other,Other
+Not Available,Black Swan (as animal),Other,Other
+Egg production purpose,Goose fattening animal (as animal),,Other
+Meat production purpose,Emu (as animal),,Other
+Germinal production purpose,Common Ostrich (as animal),,Other
+Mixed purposes,Turkey fattening animal (as animal),,Other
+Breeding purpose,Goose fattening animal (as animal),,Other
+Germinal production purpose,Emu (as animal),,Other
+Germinal production purpose,Greater Rhea (as animal),,Other
+Mixed purposes,Goose fattening animal (as animal),,Other
+Mixed purposes,Duck fattening animal (as animal),,Other
+Egg production purpose,Common Pheasant (as animal),,Other
+Mixed purposes,Wild Turkey (as animal),,Other
+Mixed purposes,Greater Rhea (as animal),,Other
+Mixed purposes,Rock Dove (as animal),,Other
+Mixed purposes,Emu (as animal),,Other
+Mixed purposes,Common Pheasant (as animal),,Other
+Mixed purposes,Partridge (as animal),,Other
+Egg production purpose,Common Ostrich (as animal),,Other
+Egg production purpose,Rock Dove (as animal),,Other
+Feather animal,Wild Turkey (as animal),,Other
+Germinal production purpose,Rock Dove (as animal),,Other
+Game purpose,Rock Dove (as animal),,Other
+Breeding purpose,Common Pheasant (as animal),,Other
+Feather animal,Rock Dove (as animal),,Other
+Feather animal,Common Pheasant (as animal),,Other
+Breeding purpose,Common Ostrich (as animal),,Other
+Zoo animal,Common Ostrich (as animal),,Other
+Zoo animal,Wild Turkey (as animal),,Other
+Feather animal,Common Ostrich (as animal),,Other
+Zoo animal,Rock Dove (as animal),,Other
+Laboratory animals,Common Pheasant (as animal),,Other
+Laboratory animals,Common Ostrich (as animal),,Other
+Laboratory animals,Wild Turkey (as animal),,Other
+Germinal production purpose,Common Pheasant (as animal),,Other
+Laboratory animals,Rock Dove (as animal),,Other
+Zoo animal,Muscovy Duck (as animal),,Other
+Breeding purpose,Anseriformes (as animal),,Other
+Germinal production purpose,Helmeted Guineafowl (as animal),,Other
+Mixed purposes,Mallard (as animal),,Other
+Not Available,Common Pheasant (as animal),Other,Unknown galliformes
+Not Available,Common Quail (as animal),Other,Unknown galliformes
+Not Available,Galliformes (as animal),Other,Unknown galliformes
+Not Available,Gallus gallus (chicken) (as animal),Other,Unknown galliformes
+Not Available,Guineafowl (as animal),Other,Unknown galliformes
+Not Available,Helmeted Guineafowl (as animal),Other,Unknown galliformes
+Not Available,Partridge (as animal),Other,Unknown galliformes
+Not Available,Grey Partridge (as animal),Other,Unknown galliformes
+Not Available,Pheasant (as animal),Other,Unknown galliformes
+Not Available,Quail (as animal),Other,Unknown galliformes
+Not Available,Rock Partridge (as animal),Other,Unknown galliformes
+Not Available,Turkey (as animal),Other,Unknown galliformes
+Not Available,Wild Turkey (as animal),Other,Unknown galliformes
+Not Available,Anser (as animal),Other,Unknown waterfowl
+Not Available,Anseriformes (as animal),Other,Unknown waterfowl
+Not Available,Duck (as animal),Other,Unknown waterfowl
+Not Available,Goose (as animal),Other,Unknown waterfowl
+Not Available,Mallard (as animal),Other,Unknown waterfowl
+Not Available,Mallard (platyrhynchos) (as animal),Other,Unknown waterfowl

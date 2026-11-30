@@ -1,0 +1,119 @@
+Subtype_wb_samp_event,Recode,Color
+H5Nx,A(H5),#FA6B09
+H5N2 - H5Nx - H7N7 - H7Nx - H8Nx - HxN2 - HxN4,A(H5) and A(H7) and others,#f1ded2
+H5N2 - H5Nx - H7N7 - H7Nx - H8Nx - HxN4,A(H5) and A(H7) and others,#f1ded2
+H5Nx - H7Nx - HxN1,A(H5) and A(H7) and others,#f1ded2
+H10N2 - H11N9 - H11Nx - H3Nx - H4N6 - H5N3 - H5N9 - H5Nx - H6N1 - H6Nx - H9Nx - HxN2 - HxN3 - HxN4 - HxN8,A(H5) and others,#FA6B09
+H10N2 - H11N9 - H3Nx - H4N6 - H5N3 - H5N9 - H5Nx - H6N1 - H6Nx - H9Nx - HxN2 - HxN3 - HxN4 - HxN8,A(H5) and others,#FA6B09
+H11Nx - H4N6 - H5Nx,A(H5) and others,#FA6B09
+H11Nx - H5Nx,A(H5) and others,#FA6B09
+H12N2 - H5Nx - H9N2,A(H5) and others,#FA6B09
+H3N4 - H3N8 - H5N3,A(H5) and others,#FA6B09
+H3N4 - H3N8 - H5N3 - H5Nx,A(H5) and others,#FA6B09
+H3N8 - H5N2 - H6Nx - HxN8,A(H5) and others,#FA6B09
+H3N8 - H5N3,A(H5) and others,#FA6B09
+H3N8 - H5N3 - H5Nx,A(H5) and others,#FA6B09
+H4Nx - H5Nx,A(H5) and others,#FA6B09
+H5N2 - H5N3 - H5Nx - HxN3,A(H5) and others,#FA6B09
+H5N2 - H5N3 - HxN2 - HxN3,A(H5) and others,#FA6B09
+H5N3 - H5N4,A(H5) and others,#FA6B09
+H5N3 - H5N4 - H5Nx,A(H5) and others,#FA6B09
+H5N3 - H5Nx - HxN2 - HxN3,A(H5) and others,#FA6B09
+H5Nx - H6N2,A(H5) and others,#FA6B09
+H5N1,A(H5N1),#EE0011
+H5N1 - H5Nx,A(H5N1),#EE0011
+H5N1 - H5Nx - HxN1,A(H5N1),#EE0011
+H5N1 - HxN1,A(H5N1),#EE0011
+H5Nx - HxN1,A(H5N1),#EE0011
+H10N1 - H5N1,A(H5N1) and others,#EE0011
+H10N1 - H5N1 - H5Nx,A(H5N1) and others,#EE0011
+H10Nx - H11Nx - H4N6 - H5N1 - H5Nx - HxN3 - HxN4 - HxN6 - HxN9,A(H5N1) and others,#EE0011
+H11N9 - H4N6 - H5N1 - H5N3 - H5N4 - H5Nx - H6N1,A(H5N1) and others,#EE0011
+H13Nx - H5N1,A(H5N1) and others,#EE0011
+H1N1 - H5N1,A(H5N1) and others,#EE0011
+H1N1 - H5N1 - H5Nx,A(H5N1) and others,#EE0011
+H4N6 - H5N1,A(H5N1) and others,#EE0011
+H4N6 - H5N1 - H5Nx,A(H5N1) and others,#EE0011
+H5N1 - H5N4 - H5Nx,A(H5N1) and others,#EE0011
+H11N9 - H4N6 - H5N1 - H5N3 - H5N4 - H6N1,A(H5N1) and others,#EE0011
+H5N2,A(H5N2),#2a8b38
+H5Nx - HxN2,A(H5N2),#2a8b38
+H5N3,A(H5N3),#FA6B09
+H5N3 - H5Nx,A(H5N3),#FA6B09
+H5N4,A(H5N4),#FEC10B
+H5N4 - H5Nx,A(H5N4),#FEC10B
+H5N5,A(H5N5),#149BED
+H5N6,A(H5N6),#f6b9f5
+H5N8,A(H5N8),#FEC10B
+H6N1,A(H6),#FEC10B
+H6N2,A(H6),#FEC10B
+H6N2 - H6N6,A(H6),#FEC10B
+H6N5,A(H6),#FEC10B
+H6N8,A(H6),#FEC10B
+H10N2 - H6N2,A(H6) and others,#FEC10B
+H11Nx - H3Nx - H6N2 - HxN8,A(H6) and others,#FEC10B
+H1N2 - H1N5 - H3N8 - H6N2,A(H6) and others,#FEC10B
+H3N2 - H6N5,A(H6) and others,#FEC10B
+H3Nx - H6Nx - HxN2 - HxN8,A(H6) and others,#FEC10B
+H4N6 - H4Nx - H6N2 - H6Nx - HxN2,A(H6) and others,#FEC10B
+H4Nx - H6N2 - H6Nx - HxN2 - HxN6,A(H6) and others,#FEC10B
+H4Nx - H6Nx - HxN6,A(H6) and others,#FEC10B
+H7Nx,A(H7),#FEC10B
+H6N9 - H6Nx - H7N6 - H7N7 - H7Nx - HxN3 - HxN7 - HxN8 - HxN9,A(H7) and others,#FEC10B
+H6N9 - H7N7 - H7Nx - HxN3 - HxN8,A(H7) and others,#FEC10B
+H6N9 - H7N6 - H7N7 - H7Nx - HxN3 - HxN7 - HxN8,A(H7) and others,#FEC10B
+H7N1,A(H7N1),#3db9a4
+H7N3,A(H7N3),#3db9a4
+H7N6,A(H7N6),#FEC10B
+H7N7,A(H7N7),#FEC10B
+H7N7 - H7Nx,A(H7N7),#FEC10B
+H9Nx,A(H9),#FEC10B
+H9N2,A(H9N2),#FEC10B
+H9N2 - HxN2,A(H9N2),#FEC10B
+H6N1 - H9N2,A(H9N2) and others,#FEC10B
+HxN1,A(Hx),#cae5ff
+HxN2,A(Hx),#cae5ff
+HxN3,A(Hx),#cae5ff
+HxN4,A(Hx),#cae5ff
+HxN5,A(Hx),#cae5ff
+HxN6,A(Hx),#cae5ff
+HxN8,A(Hx),#cae5ff
+Untyped,A(Hx),#cae5ff
+H10N2,A(non-H5/H6/H7/H9),#FEC10B
+H11N2,A(non-H5/H6/H7/H9),#FEC10B
+H11N9,A(non-H5/H6/H7/H9),#FEC10B
+H12N2,A(non-H5/H6/H7/H9),#FEC10B
+H12N5,A(non-H5/H6/H7/H9),#FEC10B
+H12Nx,A(non-H5/H6/H7/H9),#FEC10B
+H13N2,A(non-H5/H6/H7/H9),#FEC10B
+H13N6,A(non-H5/H6/H7/H9),#FEC10B
+H13Nx,A(non-H5/H6/H7/H9),#FEC10B
+H16N3,A(non-H5/H6/H7/H9),#FEC10B
+H1N1,A(non-H5/H6/H7/H9),#FEC10B
+H1N2,A(non-H5/H6/H7/H9),#FEC10B
+H2N3,A(non-H5/H6/H7/H9),#FEC10B
+H2N7,A(non-H5/H6/H7/H9),#FEC10B
+H3N2,A(non-H5/H6/H7/H9),#FEC10B
+H3N8,A(non-H5/H6/H7/H9),#FEC10B
+H3N8 - H8Nx - HxN4 - HxN5,A(non-H5/H6/H7/H9),#FEC10B
+H4N6,A(non-H5/H6/H7/H9),#FEC10B
+H4N7,A(non-H5/H6/H7/H9),#FEC10B
+H8N4,A(non-H5/H6/H7/H9),#FEC10B
+H10N1 - H1N1,multiple A(non-H5/H6/H7/H9),#FEC10B
+H10N2 - H8Nx,multiple A(non-H5/H6/H7/H9),#FEC10B
+H11N2 - HxN2,multiple A(non-H5/H6/H7/H9),#FEC10B
+H12N2 - H3N2 - H3N8,multiple A(non-H5/H6/H7/H9),#FEC10B
+H12N5 - H12Nx - H2Nx - H3N8 - H3Nx - HxN7 - HxN8,multiple A(non-H5/H6/H7/H9),#FEC10B
+H12N5 - H12Nx - H3Nx - HxN2 - HxN8,multiple A(non-H5/H6/H7/H9),#FEC10B
+H12N5 - H3N8,multiple A(non-H5/H6/H7/H9),#FEC10B
+H12N6,multiple A(non-H5/H6/H7/H9),#FEC10B
+H12N8 - H2Nx - H4N6 - HxN5 - HxN7 - HxN8,multiple A(non-H5/H6/H7/H9),#FEC10B
+H12Nx - H3N8 - H3Nx - HxN4 - HxN5 - HxN8,multiple A(non-H5/H6/H7/H9),#FEC10B
+H12Nx - H3N8 - H3Nx - HxN8,multiple A(non-H5/H6/H7/H9),#FEC10B
+H12Nx - H3Nx - H8Nx - HxN4 - HxN5,multiple A(non-H5/H6/H7/H9),#FEC10B
+H12Nx - H8Nx - HxN4,multiple A(non-H5/H6/H7/H9),#FEC10B
+H16N3 - HxN3,multiple A(non-H5/H6/H7/H9),#FEC10B
+H2N3 - H2Nx - HxN3,multiple A(non-H5/H6/H7/H9),#FEC10B
+H2N3 - HxN1,multiple A(non-H5/H6/H7/H9),#FEC10B
+H4N2 - HxN2,multiple A(non-H5/H6/H7/H9),#FEC10B
+H10N1,A(non-H5/H6/H7/H9),#FEC10B
