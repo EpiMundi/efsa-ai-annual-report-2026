@@ -1,12 +1,9 @@
 ################################################################################
 # Annonymising data
 #
-# PURPOSE: cleaning the AIDC (lab) dataset
+
 
 # Created by: Camille Delavenne
-# Last modified by: Anne Meyer
-# Last modified on: 2026-04-21
-
 ################################################################################
 
 
@@ -101,16 +98,87 @@ pop <- readRDS("rds/pop_wb_records.rds")
 write_xlsx(pop, "data/pop_wb_records.xlsx")
 
 # 5. Anonymise ADIS Birds Data
-adis_birds <- readRDS("rds/adis_birds.rds")
+adis_birds <- readRDS("rds/adis_birds.rds") |> select (-1, -2)
 
 adis_birds <- adis_birds  |> 
-  filter (as.numeric(format(as.Date(epicurvedate,"%Y-%m-%d"),"%Y")) == analysis_year) |> 
-  mutate(
-    latitude = round(as.numeric(latitude), 2),
-    longitude = round(as.numeric(longitude), 2)
+  filter (as.numeric(format(as.Date(epicurvedate,"%m/%d/%Y"),"%Y")) == analysis_year) |> 
+  select ( -most_likely_source, -cases_outbreak, -cases_outbreak_correctedms, - dead_outbreak, -dead_outbreak_correctedms, -killed_outbreak,-killed_outbreak_correctedms,
+          -slaughtered_outbreak, -slaughtered_outbreak_correctedms, -csp_m_nett, -csp_u_nett, -csp_de_nett, -csp_dfw_nett ) |>  #removing sensitive data no used in the analysis
+  mutate(across(any_of(c("reference")), hash_value)) # removing sensitive data no used in the analysis
+
+# reference file: detailed layer of NUTS3
+Nuts3D <- st_read (dsn=paste0 ("shapefiles/NUTS_RG_03M_2024_4326.shp"), layer ="NUTS_RG_03M_2024_4326")
+Nuts3D <- subset(Nuts3D, LEVL_CODE == 3)
+
+data_to_repair_sf <- adis_birds  |>
+  filter(is.na(nuts3)) |>
+  filter(!is.na(longitude) &  !is.na(latitude)) |>
+  mutate (longitude1 = longitude, 
+          latitude1 =  latitude)
+
+nrow(data_to_repair_sf)
+summary(data_to_repair_sf$longitude)
+summary(data_to_repair_sf$latitude)
+
+data_to_repair_sf$latitude1 <- ifelse(data_to_repair_sf$latitude1==41799742,41.799742,data_to_repair_sf$latitude1) # latitude,format issue
+summary(data_to_repair_sf$latitude1)
+
+data_to_repair_sf<- st_as_sf(data_to_repair_sf,  coords = c("longitude1","latitude1"))
+st_crs(data_to_repair_sf) <- 4326
+
+# Exact matching (point inside polygon)
+data_to_repair_sf  <- st_join(data_to_repair_sf , Nuts3D, join= st_within)|> 
+  mutate(nuts3 = NUTS_ID) |>
+  st_drop_geometry()
+
+table(data_to_repair_sf$nuts3, useNA="ifany")
+
+adis_birds <-  adis_birds |>
+  filter(!is.na(nuts3))  |> 
+  bind_rows(data_to_repair_sf |>
+              select(names(adis_birds)))
+
+# Someoutbreaks are located outside of the polygons (all just out of the coast line) => find the closest polygon instead for those
+data_to_repair_sf <- adis_birds |>
+  filter(is.na(nuts3)) |>
+  filter(!is.na(longitude) | !is.na(latitude)) |>
+  mutate (longitude1 = longitude, 
+          latitude1 =  latitude)
+nrow(data_to_repair_sf)
+table(data_to_repair_sf$species_type)
+data_to_repair_sf<- st_as_sf(data_to_repair_sf,  coords = c("longitude1","latitude1"))
+st_crs(data_to_repair_sf) <- 4326
+
+
+nearest_idx <- st_nearest_feature(data_to_repair_sf, Nuts3D)
+data_to_repair_sf$nuts3 <- Nuts3D$NUTS_ID[nearest_idx]
+table(data_to_repair_sf$nuts3, useNA="ifany")
+
+# Check that the matching has worked in the case of neighbouring countries 
+## Warning if keeping the Northern Ireland outbreaks => not in NUTS shapefile
+data_to_repair_sf |>
+  st_drop_geometry() |>
+  mutate(nuts_start=str_sub(nuts3,1,2)) |>
+  select(nuts_start, country_territory) |>
+  unique() |>
+  arrange(nuts_start)
+
+
+data_to_repair_sf <- data_to_repair_sf |> 
+  mutate (nuts3 = case_when (country_territory %in% c("United Kingdom", "United Kingdom (Northern Ireland)** (2021- )", "Moldova", "Ukraine", "Bosnia and Herzegovina") ~ NA, 
+                              .default = nuts3))
+
+adis_birds <-  adis_birds |>
+  filter(!is.na(nuts3))  |> 
+  bind_rows(data_to_repair_sf |>
+              st_drop_geometry()
   ) |> 
-  select (-most_likely_source, -cases_outbreak, -cases_outbreak_correctedms, - dead_outbreak, -dead_outbreak_correctedms, -killed_outbreak,-killed_outbreak_correctedms,
-          -slaughtered_outbreak, -slaughtered_outbreak_correctedms, -csp_m_nett, -csp_u_nett, -csp_de_nett, -csp_dfw_nett ) # removing sensitive data no used in the analysis
+  mutate(across(any_of(c("nuts3")), hash_value)) |> 
+  mutate(
+    latitude = 0,
+    longitude = 0
+  ) 
+
 
 write_xlsx(adis_birds, "data/adis_birds.xlsx")
 
@@ -120,8 +188,8 @@ adis_mammals <- readRDS("rds/adis_mammals.rds")
 adis_mammals <- adis_mammals |> 
   filter (as.numeric(format(as.Date(suspicion.start.date,"%Y-%m-%d"),"%Y")) == analysis_year) |> 
   mutate(
-    latitude = round(as.numeric(latitude), 2),
-    longitude = round(as.numeric(longitude), 2)
+    latitude = 0,
+    longitude = 0
   ) |> 
   select(-any_of(c(
     "relatedreferencenumber",
@@ -137,7 +205,7 @@ adis_mammals <- adis_mammals |>
     "killed",
     "report.number", 
     "national.reference",
-    "nuts3", "nuts2", "nuts1", "region", "province", "municipality"
+    "nuts3","nuts2", "nuts1", "region", "province", "municipality"
   ))) |>  #removing sensitive data no used in the analysis
   mutate(across(any_of(c("efsa_id")), hash_value)) 
 

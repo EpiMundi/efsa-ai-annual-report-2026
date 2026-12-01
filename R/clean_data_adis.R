@@ -161,80 +161,6 @@ nrow(clean_data |> filter(is.na(nuts_code)))
 table(clean_data$nuts_code, useNA='ifany')
 unique(nchar(clean_data$nuts_code))
 
-# reference file: detailed layer of NUTS3
-Nuts3D <- st_read (dsn=paste0 ("shapefiles/NUTS_RG_03M_2024_4326.shp"), layer ="NUTS_RG_03M_2024_4326")
-Nuts3D <- subset(Nuts3D, LEVL_CODE == 3)
-
-data_to_repair_sf <- clean_data |>
-  filter(is.na(nuts_code)) |>
-  filter(!is.na(longitude) &  !is.na(latitude)) |>
-  mutate (longitude1 = longitude, 
-          latitude1 =  latitude)
-
-nrow(data_to_repair_sf)
-summary(data_to_repair_sf$longitude)
-summary(data_to_repair_sf$latitude)
-
-data_to_repair_sf$latitude1 <- ifelse(data_to_repair_sf$latitude1==41799742,41.799742,data_to_repair_sf$latitude1) # latitude,format issue
-summary(data_to_repair_sf$latitude1)
-
-data_to_repair_sf<- st_as_sf(data_to_repair_sf,  coords = c("longitude1","latitude1"))
-st_crs(data_to_repair_sf) <- 4326
-
-#ggplot() +
-#  geom_sf(data = data_to_repair_sf, fill="white", color = "black", linewidth = 0.2) +
-#  geom_sf(data = Nuts3D, color = "grey" ,linewidth = 0.2) +
-#  theme_void() +
-#  coord_sf(xlim = c(-25,38), ylim = c(35, 80))
-
-# Exact matching (point inside polygon)
-data_to_repair_sf  <- st_join(data_to_repair_sf , Nuts3D, join= st_within)|> 
-  mutate(nuts_code = NUTS_ID) |>
-  st_drop_geometry()
-
-table(data_to_repair_sf$nuts_code, useNA="ifany")
-
-clean_data <-  clean_data |>
-  filter(!is.na(nuts_code))  |> 
-  bind_rows(data_to_repair_sf |>
-              select(names(clean_data)))
-
-# Someoutbreaks are located outside of the polygons (all just out of the coast line) => find the closest polygon instead for those
-data_to_repair_sf <- clean_data |>
-  filter(is.na(nuts_code)) |>
-  filter(!is.na(longitude) | !is.na(latitude)) |>
-  mutate (longitude1 = longitude, 
-          latitude1 =  latitude)
-nrow(data_to_repair_sf)
-table(data_to_repair_sf$species_type)
-data_to_repair_sf<- st_as_sf(data_to_repair_sf,  coords = c("longitude1","latitude1"))
-st_crs(data_to_repair_sf) <- 4326
-
-#ggplot() +
-#  geom_sf(data = data_to_repair_sf, fill="white", color = "black", linewidth = 0.2) +
-#  geom_sf(data = Nuts3D, color = "grey" ,linewidth = 0.2) +
-#  theme_void() +
-#  coord_sf(xlim = c(-25,38), ylim = c(35, 80))
-
-nearest_idx <- st_nearest_feature(data_to_repair_sf, Nuts3D)
-data_to_repair_sf$nuts_code <- Nuts3D$NUTS_ID[nearest_idx]
-table(data_to_repair_sf$nuts_code, useNA="ifany")
-
-# Check that the matching has worked in the case of neighbouring countries 
-## Warning if keeping the Northern Ireland outbreaks => not in NUTS shapefile
-data_to_repair_sf |>
-  st_drop_geometry() |>
-  mutate(nuts_start=str_sub(nuts_code,1,2)) |>
-  select(nuts_start, country_name) |>
-  unique() |>
-  arrange(nuts_start)
-  
-clean_data <-  clean_data |>
-  filter(!is.na(nuts_code))  |> 
-  bind_rows(data_to_repair_sf |>
-              st_drop_geometry()
-  )
-
 nrow(clean_data)
 nrow(clean_data |> filter(is.na(nuts_code)))
 table(clean_data$nuts_code, useNA='ifany')
@@ -249,7 +175,7 @@ clean_data <- clean_data |>
   group_by(date_event, country_name, longitude, latitude, nuts_code, scientific_name, species_group, species_type, species_nett, species_outbreak) |>
   mutate(
     event_id=cur_group_id(),
-    event_id=ifelse(species_type=="Domestic birds", NA, event_id) # event identifier for wild birds only
+    event_id=ifelse(species_type=="Domestic birds", NA, event_id) # event identifier for wild birds only - this does not work with the anonymised data
   )|>
   ungroup()
 

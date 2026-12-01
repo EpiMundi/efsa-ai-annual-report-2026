@@ -3087,7 +3087,7 @@ figure_list[["figure_map10"]]
 
 <!-- Table 4 -->
 ::: {custom-style="EFSA_Table title"}
-**Number of reported sampling events and animals sampled in non-human mammals by country, by host and analytical method in EU and non-EU reporting countries in `r reporting_year`**. Values in each cell correspond to the number of sampling events, with the number of animals sampled reported in parentheses. *Data source: AIDC and the EU4Health surveillance data.*.
+**Number of reported sampling events and animals sampled in non-human mammals by country, by host and analytical method in EU and non-EU reporting countries in `r reporting_year`**. Values in each cell correspond to the number of sampling events, with the number of animals sampled reported in parentheses. *Data source: AIDC and the EU4Health surveillance data*.
 :::
 
 ```{r table4, fig.width=8, fig.height=7, dpi = 400, fig.lp = "", tab.cap.style="(ref:captable4)"}

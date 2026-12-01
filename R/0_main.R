@@ -100,13 +100,13 @@ analysis_year <- 2025
 # - File names and formats
 # - Column mappings and data standards
 # Using mappings allows us to update configuration without changing code
-# global_mappings <- load_mappings_object(getwd())
-# key_data <- c("pop","sentinel","ohs","aidc","adis_birds","adis_mammals", "pop_wb_records", "pop_wb_events")
-# lapply(key_data,load_and_save_dataset)
-# rm(key_data)
-
-# Script to anonymise the data
-source("R/anonymise.R")
+#  global_mappings <- load_mappings_object(getwd())
+#  key_data <- c("pop","sentinel","ohs","aidc","adis_birds","adis_mammals", "pop_wb_records", "pop_wb_events")
+#  lapply(key_data,load_and_save_dataset)
+#  rm(key_data)
+# # # 
+# # # # Script to anonymise the data
+#   source("R/anonymise.R")
 
 # Script loading anonymised data to run analysis
 source("R/create_rds.R")

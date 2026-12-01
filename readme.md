@@ -97,7 +97,7 @@ To generate the choropleth maps, you must download the official NUTS and Country
 2. Open the R project or set your working directory to the root folder.
 3. Open `0_main.R`. 
 4. The script is designed to run end-to-end. The raw data ingestion steps have been configured to load the anonymised Excel files, convert them to RDS, and push them through the aggregation scripts automatically.
-5. Execute `0_main.R`. The script will populate the `figures/` and `Output/` directories and finally compile the Word document using `Write_report.Rmd`.
+5. Execute `0_main.R`. The script will populate the `figures/` and `Output/` directories and finally compile the Word document using `Write_report.Rmd`. The figures mapping the outbreaks will presentt differences to the published figure due to the anonymisation step which rounded the geocoordinates.  
 
 
 *(Be careful, the datasets are heavy and appropriate memory size must be available for data to load into R and the script to run).*
@@ -117,7 +117,7 @@ To fast-track figure generation:
 
 
 ## Data Exploration and Validation
-Three scripts in the `R/` folder where used for diverse investigation such matching between ADIS and EFSA surveillance datasets, or look up specific anomalies. These can be run independently *after* the `clean_data_*.R` scripts have generated the aggregated data in your `clean_data/` folder. They will output CSV summaries to the `Output/` folder comparing surveillance records with ADIS/WAHIS-WOAH outbreak reports.
+Three scripts in the `R/` folder where used for diverse investigation such matching between ADIS and EFSA surveillance datasets, or look up specific anomalies. These can be run independently *after* the `clean_data_*.R` scripts have generated the aggregated data in your `clean_data/` folder. They will output CSV summaries to the `Output/` folder comparing surveillance records with ADIS/WAHIS-WOAH outbreak reports. These explorations were done on the non-anonymised dataset, and results or comparison may not be relevant anymore after anonymisation 
 
 *   `explore_data_domestic_birds.R`
 *   `explore_data_wild_birds.R`
